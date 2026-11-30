@@ -1414,5 +1414,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0060",
+    "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
+    "pair": "AUD/CHF",
+    "side": "BUY",
+    "direction": 1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-11-30 11:30:00",
+    "entry": 0.5551,
+    "stop": 0.55494,
+    "tp1": 0.555755,
+    "tp2": 0.55641,
+    "rr1": 4.093749999998503,
+    "rr2": 8.187499999997007,
+    "candle_time": "2026-11-30 11:00:00",
+    "signal_sent": "2026-11-30T11:13:15.542486+00:00",
+    "session": "London",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "CISD"
   }
 ]
