@@ -1558,5 +1558,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "BRK"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0066",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "XAU/USD",
+    "side": "BUY",
+    "direction": 1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-11-30 20:30:00",
+    "entry": 3628.64945,
+    "stop": 3626.0618871428574,
+    "tp1": 3636.18645,
+    "tp2": 3643.72345,
+    "rr1": 2.9127794825140763,
+    "rr2": 5.825558965027977,
+    "candle_time": "2026-11-30 19:15:00",
+    "signal_sent": "2026-11-30T20:02:11.665013+00:00",
+    "session": "New York",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
