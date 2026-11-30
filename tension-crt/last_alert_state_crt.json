@@ -775,50 +775,7 @@
     "fired:CRT 1H\u21925m CONTINUATION CISD|GBP/USD|-1|2026-11-30 17:00|CISD|entry:130320": "CRT 1H\u21925m CONTINUATION CISD|GBP/USD|2026-11-30 17:00:00|-1|CISD|entry:130320",
     "fired:CRT 1H\u21925m CONTINUATION TS|GBP/USD|-1|2026-11-30 17:00|TS|entry:130320": "CRT 1H\u21925m CONTINUATION TS|GBP/USD|2026-11-30 17:00:00|-1|TS|entry:130320"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u21925m CLASSIC BRK",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0065",
-      "message_id": 2588,
-      "message_ids": {
-        "-1004423692487": 2588,
-        "6937879685": 4905,
-        "7080941387": 4906
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.08645,
-      "stop": 1.08628,
-      "tp1": 1.087235,
-      "tp2": 1.08802,
-      "rr1": 4.6176470588236445,
-      "rr2": 9.235294117647289,
-      "risk_pips": 1.7000000000000348,
-      "tp1_pips": 7.850000000000357,
-      "tp2_pips": 15.700000000000713,
-      "prop_stop": 1.08598,
-      "prop_risk_pips": 4.699999999999704,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.08802,
-      "crl": 1.08645,
-      "mid": 1.087235,
-      "candle_time": "2026-11-30 17:55:00",
-      "c2_time": "2026-11-30 17:00:00",
-      "signal_sent": "2026-11-30T18:02:16.353155+00:00",
-      "session": "New York",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "BRK",
-      "candle_key": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-11-30 17:00:00|1|BRK",
-      "setup_uid": "EUR/USD|1|2026-11-30 17:00|1.08802|1.08645",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-11-30 18:10:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -830,7 +787,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-11-30T18:23:20.194888+00:00",
+  "last_scan_utc": "2026-11-30T18:27:07.917017+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
