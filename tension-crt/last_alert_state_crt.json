@@ -725,50 +725,7 @@
     "setup_entry:EUR/USD|1|2026-11-30 08:00|1.09193|1.09118|entry:109118": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-11-30 08:00:00|1|PLAIN|entry:109118",
     "setup_core:EUR/USD|1|2026-11-30 08:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-11-30 08:00:00|1|PLAIN|entry:109118"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0059",
-      "message_id": 2576,
-      "message_ids": {
-        "-1004423692487": 2576,
-        "6937879685": 4881,
-        "7080941387": 4882
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.09118,
-      "stop": 1.09103,
-      "tp1": 1.091555,
-      "tp2": 1.09193,
-      "rr1": 2.49999999999852,
-      "rr2": 4.99999999999704,
-      "risk_pips": 1.500000000000945,
-      "tp1_pips": 3.750000000000142,
-      "tp2_pips": 7.500000000000284,
-      "prop_stop": 1.09073,
-      "prop_risk_pips": 4.500000000000615,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.09193,
-      "crl": 1.09118,
-      "mid": 1.091555,
-      "candle_time": "2026-11-30 08:30:00",
-      "c2_time": "2026-11-30 08:00:00",
-      "signal_sent": "2026-11-30T09:02:13.211891+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-11-30 08:00:00|1|PLAIN",
-      "setup_uid": "EUR/USD|1|2026-11-30 08:00|1.09193|1.09118",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 397,
-      "last_checked_time": "2026-11-30 08:30:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -780,7 +737,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-11-30T09:03:14.258548+00:00",
+  "last_scan_utc": "2026-11-30T09:07:07.450593+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
