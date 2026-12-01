@@ -870,8 +870,8 @@
       "setup_uid": "USD/JPY|-1|2026-12-01 11:00|159.83906|159.72055",
       "status": "ACTIVE",
       "tp1_hit": false,
-      "last_checked_index": 495,
-      "last_checked_time": "2026-12-01 11:40:00"
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-01 11:55:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -885,7 +885,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-12-01T12:03:12.178859+00:00",
+  "last_scan_utc": "2026-12-01T12:07:10.165359+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
