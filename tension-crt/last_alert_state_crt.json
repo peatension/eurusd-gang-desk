@@ -833,50 +833,7 @@
     "setup_entry:XAU/USD|-1|2026-12-01 14:00|3658.31352|3646.13076|entry:3658314": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|XAU/USD|2026-12-01 14:00:00|-1|PLAIN|entry:3658314",
     "setup_core:XAU/USD|-1|2026-12-01 14:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|XAU/USD|2026-12-01 14:00:00|-1|PLAIN|entry:3658314"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "XAU/USD",
-      "ticket_id": "#TTD-0072",
-      "message_id": 2602,
-      "message_ids": {
-        "-1004423692487": 2602,
-        "6937879685": 4932,
-        "7080941387": 4933
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 3658.31352,
-      "stop": 3660.7514300000003,
-      "tp1": 3652.22214,
-      "tp2": 3646.13076,
-      "rr1": 2.4986074137273504,
-      "rr2": 4.997214827454514,
-      "risk_pips": 243.79100000001017,
-      "tp1_pips": 609.1380000000299,
-      "tp2_pips": 1218.2760000000144,
-      "prop_stop": 3661.0514300000004,
-      "prop_risk_pips": 273.79100000002836,
-      "prop_buffer_pips": 30.0,
-      "crh": 3658.31352,
-      "crl": 3646.13076,
-      "mid": 3652.22214,
-      "candle_time": "2026-12-01 14:45:00",
-      "c2_time": "2026-12-01 14:00:00",
-      "signal_sent": "2026-12-01T15:02:16.350726+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|XAU/USD|2026-12-01 14:00:00|-1|PLAIN",
-      "setup_uid": "XAU/USD|-1|2026-12-01 14:00|3658.31352|3646.13076",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-01 14:45:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -888,7 +845,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-12-01T15:18:14.714500+00:00",
+  "last_scan_utc": "2026-12-01T15:23:13.155823+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}

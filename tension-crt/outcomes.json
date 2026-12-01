@@ -1702,5 +1702,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "CISD"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0072",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "XAU/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-01 15:00:00",
+    "entry": 3658.31352,
+    "stop": 3660.7514300000003,
+    "tp1": 3652.22214,
+    "tp2": 3646.13076,
+    "rr1": 2.4986074137273504,
+    "rr2": 4.997214827454514,
+    "candle_time": "2026-12-01 14:45:00",
+    "signal_sent": "2026-12-01T15:02:16.350726+00:00",
+    "session": "London/NY Overlap",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
