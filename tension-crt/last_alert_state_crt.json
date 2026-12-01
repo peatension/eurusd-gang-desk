@@ -899,7 +899,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-01 20:00:00"
+      "last_checked_time": "2026-12-01 20:05:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC BRK",
@@ -941,7 +941,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-01 20:00:00"
+      "last_checked_time": "2026-12-01 20:05:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -955,7 +955,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-12-01T20:13:16.301811+00:00",
+  "last_scan_utc": "2026-12-01T20:18:09.270318+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
