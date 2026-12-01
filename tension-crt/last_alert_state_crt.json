@@ -877,7 +877,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-01 16:25:00"
+      "last_checked_time": "2026-12-01 16:30:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -891,7 +891,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-12-01T16:38:11.316502+00:00",
+  "last_scan_utc": "2026-12-01T16:43:19.410925+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
