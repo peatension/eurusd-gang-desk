@@ -1678,5 +1678,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0071",
+    "stream": "CRT 1H\u21925m DOUBLE_PURGE CISD",
+    "pair": "USD/JPY",
+    "side": "SELL",
+    "direction": -1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-01 12:55:00",
+    "entry": 159.83906,
+    "stop": 159.86748999999998,
+    "tp1": 159.779805,
+    "tp2": 159.72055,
+    "rr1": 2.0842419978898423,
+    "rr2": 4.168483995780684,
+    "candle_time": "2026-12-01 11:40:00",
+    "signal_sent": "2026-12-01T12:02:13.084857+00:00",
+    "session": "London",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "CISD"
   }
 ]
