@@ -902,49 +902,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-01 21:05:00"
-    },
-    {
-      "stream": "CRT 1H\u21925m CLASSIC BRK",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0074",
-      "message_id": 2605,
-      "message_ids": {
-        "-1004423692487": 2605,
-        "6937879685": 4938,
-        "7080941387": 4939
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.08596,
-      "stop": 1.08557,
-      "tp1": 1.086795,
-      "tp2": 1.08763,
-      "rr1": 2.1410256410248163,
-      "rr2": 4.282051282050202,
-      "risk_pips": 3.900000000001125,
-      "tp1_pips": 8.349999999999191,
-      "tp2_pips": 16.700000000000603,
-      "prop_stop": 1.08527,
-      "prop_risk_pips": 6.900000000000794,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.08763,
-      "crl": 1.08596,
-      "mid": 1.086795,
-      "candle_time": "2026-12-01 18:25:00",
-      "c2_time": "2026-12-01 17:00:00",
-      "signal_sent": "2026-12-01T18:36:06.831765+00:00",
-      "session": "New York",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "BRK",
-      "candle_key": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-01 17:00:00|1|BRK",
-      "setup_uid": "EUR/USD|1|2026-12-01 17:00|1.08763|1.08596",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-01 21:05:00"
+      "last_checked_time": "2026-12-01 21:10:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -958,7 +916,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-12-01T21:18:09.927396+00:00",
+  "last_scan_utc": "2026-12-01T21:22:16.624298+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}

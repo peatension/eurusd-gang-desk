@@ -1726,5 +1726,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0074",
+    "stream": "CRT 1H\u21925m CLASSIC BRK",
+    "pair": "EUR/USD",
+    "side": "BUY",
+    "direction": 1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-01 21:10:00",
+    "entry": 1.08596,
+    "stop": 1.08557,
+    "tp1": 1.086795,
+    "tp2": 1.08763,
+    "rr1": 2.1410256410248163,
+    "rr2": 4.282051282050202,
+    "candle_time": "2026-12-01 18:25:00",
+    "signal_sent": "2026-12-01T18:36:06.831765+00:00",
+    "session": "New York",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "BRK"
   }
 ]
