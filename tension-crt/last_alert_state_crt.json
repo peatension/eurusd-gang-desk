@@ -909,48 +909,6 @@
   },
   "pending": [
     {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "AUD/CHF",
-      "ticket_id": "#TTD-0078",
-      "message_id": 2614,
-      "message_ids": {
-        "-1004423692487": 2614,
-        "6937879685": 4956,
-        "7080941387": 4957
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 0.56331,
-      "stop": 0.56359,
-      "tp1": 0.562865,
-      "tp2": 0.56242,
-      "rr1": 1.5892857142854877,
-      "rr2": 3.178571428570579,
-      "risk_pips": 2.80000000000058,
-      "tp1_pips": 4.450000000000287,
-      "tp2_pips": 8.899999999999464,
-      "prop_stop": 0.56389,
-      "prop_risk_pips": 5.800000000000249,
-      "prop_buffer_pips": 3.0,
-      "crh": 0.56331,
-      "crl": 0.56242,
-      "mid": 0.562865,
-      "candle_time": "2026-12-02 11:15:00",
-      "c2_time": "2026-12-02 11:00:00",
-      "signal_sent": "2026-12-02T12:03:03.174169+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-02 11:00:00|-1|PLAIN",
-      "setup_uid": "AUD/CHF|-1|2026-12-02 11:00|0.56331|0.56242",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-02 12:45:00"
-    },
-    {
       "stream": "CRT 1H\u21925m CLASSIC BRK",
       "pair": "EUR/USD",
       "ticket_id": "#TTD-0079",
@@ -990,7 +948,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-02 13:05:00"
+      "last_checked_time": "2026-12-02 13:10:00"
     },
     {
       "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
@@ -1032,7 +990,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-02 13:05:00"
+      "last_checked_time": "2026-12-02 13:10:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1046,7 +1004,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-12-02T13:18:10.350421+00:00",
+  "last_scan_utc": "2026-12-02T13:23:16.123562+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
