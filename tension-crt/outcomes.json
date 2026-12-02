@@ -1774,5 +1774,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "CISD"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0075",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "GBP/USD",
+    "side": "BUY",
+    "direction": 1,
+    "status": "WIN",
+    "result_r": 6.133333333328202,
+    "exit_time": "2026-12-02 07:45:00",
+    "entry": 1.30133,
+    "stop": 1.30118,
+    "tp1": 1.30179,
+    "tp2": 1.30225,
+    "rr1": 3.066666666664101,
+    "rr2": 6.133333333328202,
+    "candle_time": "2026-12-02 07:30:00",
+    "signal_sent": "2026-12-02T08:03:09.888592+00:00",
+    "session": "London",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
