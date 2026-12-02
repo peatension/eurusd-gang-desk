@@ -905,7 +905,8 @@
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|-1|2026-12-02 12:00|PLAIN|entry:108681": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-02 12:00:00|-1|PLAIN|entry:108681",
     "fired:CRT 1H\u21925m TWO_CANDLE CISD|AUD/CHF|-1|2026-12-02 12:00|CISD|entry:56344": "CRT 1H\u21925m TWO_CANDLE CISD|AUD/CHF|2026-12-02 12:00:00|-1|CISD|entry:56344",
     "setup_entry:AUD/CHF|-1|2026-12-02 12:00|0.56344|0.56232|entry:56344": "CRT 1H\u21925m TWO_CANDLE CISD|AUD/CHF|2026-12-02 12:00:00|-1|CISD|entry:56344",
-    "setup_core:AUD/CHF|-1|2026-12-02 12:00": "CRT 1H\u21925m TWO_CANDLE CISD|AUD/CHF|2026-12-02 12:00:00|-1|CISD|entry:56344"
+    "setup_core:AUD/CHF|-1|2026-12-02 12:00": "CRT 1H\u21925m TWO_CANDLE CISD|AUD/CHF|2026-12-02 12:00:00|-1|CISD|entry:56344",
+    "fired:CRT 1H\u219215m DOUBLE_PURGE CISD|EUR/USD|-1|2026-12-02 12:00|CISD|entry:108681": "CRT 1H\u219215m DOUBLE_PURGE CISD|EUR/USD|2026-12-02 12:00:00|-1|CISD|entry:108681"
   },
   "pending": [
     {
@@ -948,7 +949,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-02 13:25:00"
+      "last_checked_time": "2026-12-02 13:40:00"
     },
     {
       "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
@@ -990,7 +991,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-02 13:25:00"
+      "last_checked_time": "2026-12-02 13:40:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1008,7 +1009,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-02T13:37:26.367230+00:00",
+  "last_scan_utc": "2026-12-02T13:53:09.324100+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
