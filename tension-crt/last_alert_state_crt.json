@@ -998,10 +998,10 @@
       "entry_model": "BRK",
       "candle_key": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-02 19:00:00|1|BRK",
       "setup_uid": "EUR/USD|1|2026-12-02 19:00|1.08440|1.08349",
-      "status": "ACTIVE",
-      "tp1_hit": false,
+      "status": "TP1_HIT",
+      "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-02 20:05:00"
+      "last_checked_time": "2026-12-02 20:10:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1019,7 +1019,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-02T20:18:14.203051+00:00",
+  "last_scan_utc": "2026-12-02T20:23:25.000746+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
