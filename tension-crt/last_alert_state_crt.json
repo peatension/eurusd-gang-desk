@@ -872,50 +872,7 @@
     "setup_entry:EUR/USD|1|2026-12-02 08:00|1.08634|1.08540|entry:108540": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-02 08:00:00|1|PLAIN|entry:108540",
     "setup_core:EUR/USD|1|2026-12-02 08:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-02 08:00:00|1|PLAIN|entry:108540"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0076",
-      "message_id": 2610,
-      "message_ids": {
-        "-1004423692487": 2610,
-        "6937879685": 4948,
-        "7080941387": 4949
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.0854,
-      "stop": 1.0852499999999998,
-      "tp1": 1.08587,
-      "tp2": 1.08634,
-      "rr1": 3.133333333331162,
-      "rr2": 6.266666666663805,
-      "risk_pips": 1.500000000000945,
-      "tp1_pips": 4.699999999999704,
-      "tp2_pips": 9.40000000000163,
-      "prop_stop": 1.0849499999999999,
-      "prop_risk_pips": 4.500000000000615,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.08634,
-      "crl": 1.0854,
-      "mid": 1.08587,
-      "candle_time": "2026-12-02 08:45:00",
-      "c2_time": "2026-12-02 08:00:00",
-      "signal_sent": "2026-12-02T09:02:15.078800+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-02 08:00:00|1|PLAIN",
-      "setup_uid": "EUR/USD|1|2026-12-02 08:00|1.08634|1.08540",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-02 09:00:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -927,7 +884,7 @@
       "ts": 1795790011.9432573
     }
   },
-  "last_scan_utc": "2026-12-02T09:27:21.032884+00:00",
+  "last_scan_utc": "2026-12-02T09:33:28.480018+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
