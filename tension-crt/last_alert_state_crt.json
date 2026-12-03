@@ -1023,49 +1023,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-03 10:55:00"
-    },
-    {
-      "stream": "CRT 1H\u21925m DOUBLE_PURGE TS",
-      "pair": "GBP/USD",
-      "ticket_id": "#TTD-0087",
-      "message_id": 2641,
-      "message_ids": {
-        "-1004423692487": 2641,
-        "6937879685": 5002,
-        "7080941387": 5003
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 1.2982,
-      "stop": 1.2986300000000002,
-      "tp1": 1.29749,
-      "tp2": 1.29678,
-      "rr1": 1.651162790697062,
-      "rr2": 3.302325581394124,
-      "risk_pips": 4.300000000001525,
-      "tp1_pips": 7.099999999999884,
-      "tp2_pips": 14.199999999999768,
-      "prop_stop": 1.2989300000000001,
-      "prop_risk_pips": 7.300000000001194,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.2982,
-      "crl": 1.29678,
-      "mid": 1.29749,
-      "candle_time": "2026-12-03 10:45:00",
-      "c2_time": "2026-12-03 10:00:00",
-      "signal_sent": "2026-12-03T11:03:15.256213+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "TS",
-      "candle_key": "CRT 1H\u21925m DOUBLE_PURGE TS|GBP/USD|2026-12-03 10:00:00|-1|TS",
-      "setup_uid": "GBP/USD|-1|2026-12-03 10:00|1.29820|1.29678",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-03 10:55:00"
+      "last_checked_time": "2026-12-03 11:00:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1083,7 +1041,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T11:07:10.718996+00:00",
+  "last_scan_utc": "2026-12-03T11:13:18.883283+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
