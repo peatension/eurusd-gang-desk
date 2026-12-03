@@ -1009,10 +1009,10 @@
       "entry_model": "PLAIN",
       "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|XAU/USD|2026-12-03 07:00:00|-1|PLAIN",
       "setup_uid": "XAU/USD|-1|2026-12-03 07:00|3676.87613|3657.77827",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 396,
-      "last_checked_time": "2026-12-03 07:15:00"
+      "status": "TP1_HIT",
+      "tp1_hit": true,
+      "last_checked_index": 398,
+      "last_checked_time": "2026-12-03 07:45:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1030,7 +1030,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T08:03:12.608092+00:00",
+  "last_scan_utc": "2026-12-03T08:07:24.817792+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
