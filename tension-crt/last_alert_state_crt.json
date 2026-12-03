@@ -1022,8 +1022,8 @@
       "setup_uid": "AUD/CHF|1|2026-12-03 10:00|0.56480|0.56239",
       "status": "ACTIVE",
       "tp1_hit": false,
-      "last_checked_index": 495,
-      "last_checked_time": "2026-12-03 10:40:00"
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-03 10:55:00"
     },
     {
       "stream": "CRT 1H\u21925m DOUBLE_PURGE TS",
@@ -1064,8 +1064,8 @@
       "setup_uid": "GBP/USD|-1|2026-12-03 10:00|1.29820|1.29678",
       "status": "ACTIVE",
       "tp1_hit": false,
-      "last_checked_index": 496,
-      "last_checked_time": "2026-12-03 10:45:00"
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-03 10:55:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1083,7 +1083,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T11:03:16.578683+00:00",
+  "last_scan_utc": "2026-12-03T11:07:10.718996+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
