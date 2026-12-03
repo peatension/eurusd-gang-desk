@@ -2110,5 +2110,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0090",
+    "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
+    "pair": "AUD/CHF",
+    "side": "SELL",
+    "direction": -1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-03 21:20:00",
+    "entry": 0.5645,
+    "stop": 0.56484,
+    "tp1": 0.563395,
+    "tp2": 0.56229,
+    "rr1": 3.25,
+    "rr2": 6.5,
+    "candle_time": "2026-12-03 17:55:00",
+    "signal_sent": "2026-12-03T18:03:09.645919+00:00",
+    "session": "New York",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "CISD"
   }
 ]

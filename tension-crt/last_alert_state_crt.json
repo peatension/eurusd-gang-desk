@@ -1068,48 +1068,6 @@
     {
       "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
       "pair": "AUD/CHF",
-      "ticket_id": "#TTD-0090",
-      "message_id": 2647,
-      "message_ids": {
-        "-1004423692487": 2647,
-        "6937879685": 5014,
-        "7080941387": 5015
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 0.5645,
-      "stop": 0.56484,
-      "tp1": 0.563395,
-      "tp2": 0.56229,
-      "rr1": 3.25,
-      "rr2": 6.5,
-      "risk_pips": 3.4000000000000696,
-      "tp1_pips": 11.050000000000226,
-      "tp2_pips": 22.100000000000453,
-      "prop_stop": 0.56514,
-      "prop_risk_pips": 6.399999999999739,
-      "prop_buffer_pips": 3.0,
-      "crh": 0.5645,
-      "crl": 0.56229,
-      "mid": 0.563395,
-      "candle_time": "2026-12-03 17:55:00",
-      "c2_time": "2026-12-03 17:00:00",
-      "signal_sent": "2026-12-03T18:03:09.645919+00:00",
-      "session": "New York",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "CISD",
-      "candle_key": "CRT 1H\u21925m TWO_CANDLE CISD|AUD/CHF|2026-12-03 17:00:00|-1|CISD",
-      "setup_uid": "AUD/CHF|-1|2026-12-03 17:00|0.56450|0.56229",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-03 21:15:00"
-    },
-    {
-      "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
-      "pair": "AUD/CHF",
       "ticket_id": "#TTD-0091",
       "message_id": 2648,
       "message_ids": {
@@ -1147,7 +1105,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-03 21:15:00"
+      "last_checked_time": "2026-12-03 21:20:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1165,7 +1123,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T21:27:24.313373+00:00",
+  "last_scan_utc": "2026-12-03T21:33:36.866436+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
