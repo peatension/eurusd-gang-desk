@@ -982,50 +982,7 @@
     "setup_core:GBP/USD|-1|2026-12-03 10:00": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-03 10:00:00|-1|PLAIN|entry:129820",
     "fired:CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-12-03 10:00|PLAIN|entry:129820": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-03 10:00:00|-1|PLAIN|entry:129820"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
-      "pair": "AUD/CHF",
-      "ticket_id": "#TTD-0086",
-      "message_id": 2640,
-      "message_ids": {
-        "-1004423692487": 2640,
-        "6937879685": 5000,
-        "7080941387": 5001
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 0.56239,
-      "stop": 0.56203,
-      "tp1": 0.563595,
-      "tp2": 0.5648,
-      "rr1": 3.347222222223036,
-      "rr2": 6.694444444446072,
-      "risk_pips": 3.5999999999991594,
-      "tp1_pips": 12.050000000000116,
-      "tp2_pips": 24.100000000000232,
-      "prop_stop": 0.5617300000000001,
-      "prop_risk_pips": 6.599999999998829,
-      "prop_buffer_pips": 3.0,
-      "crh": 0.5648,
-      "crl": 0.56239,
-      "mid": 0.563595,
-      "candle_time": "2026-12-03 10:40:00",
-      "c2_time": "2026-12-03 10:00:00",
-      "signal_sent": "2026-12-03T11:03:12.691374+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "CISD",
-      "candle_key": "CRT 1H\u21925m TWO_CANDLE CISD|AUD/CHF|2026-12-03 10:00:00|1|CISD",
-      "setup_uid": "AUD/CHF|1|2026-12-03 10:00|0.56480|0.56239",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-03 11:20:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -1041,7 +998,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T11:33:34.296664+00:00",
+  "last_scan_utc": "2026-12-03T11:37:11.490421+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
