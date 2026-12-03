@@ -1057,7 +1057,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-03 18:30:00"
+      "last_checked_time": "2026-12-03 18:45:00"
     },
     {
       "stream": "CRT 1H\u21925m TWO_CANDLE CISD",
@@ -1099,7 +1099,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-03 18:45:00"
+      "last_checked_time": "2026-12-03 18:55:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1117,7 +1117,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T18:57:09.677585+00:00",
+  "last_scan_utc": "2026-12-03T19:03:06.994747+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
