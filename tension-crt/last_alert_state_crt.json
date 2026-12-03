@@ -993,50 +993,7 @@
     "fired:CRT 1H\u21925m DOUBLE_PURGE TS|GBP/USD|-1|2026-12-03 13:00|TS|entry:129848": "CRT 1H\u21925m DOUBLE_PURGE TS|GBP/USD|2026-12-03 13:00:00|-1|TS|entry:129848",
     "fired:CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-12-03 13:00|PLAIN|entry:129848": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-03 13:00:00|-1|PLAIN|entry:129848"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "GBP/USD",
-      "ticket_id": "#TTD-0088",
-      "message_id": 2644,
-      "message_ids": {
-        "-1004423692487": 2644,
-        "6937879685": 5008,
-        "7080941387": 5009
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 1.29848,
-      "stop": 1.2986876785714287,
-      "tp1": 1.2977400000000001,
-      "tp2": 1.297,
-      "rr1": 3.563198624245747,
-      "rr2": 7.126397248492563,
-      "risk_pips": 2.0767857142867108,
-      "tp1_pips": 7.399999999999629,
-      "tp2_pips": 14.800000000001479,
-      "prop_stop": 1.2989876785714287,
-      "prop_risk_pips": 5.07678571428638,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.29848,
-      "crl": 1.297,
-      "mid": 1.2977400000000001,
-      "candle_time": "2026-12-03 13:15:00",
-      "c2_time": "2026-12-03 13:00:00",
-      "signal_sent": "2026-12-03T14:03:16.786662+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-03 13:00:00|-1|PLAIN",
-      "setup_uid": "GBP/USD|-1|2026-12-03 13:00|1.29848|1.29700",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 396,
-      "last_checked_time": "2026-12-03 13:15:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -1052,7 +1009,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T14:03:18.719294+00:00",
+  "last_scan_utc": "2026-12-03T14:07:23.752559+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
