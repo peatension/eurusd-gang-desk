@@ -1990,5 +1990,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0084",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "XAU/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "WIN",
+    "result_r": 7.371690130719443,
+    "exit_time": "2026-12-03 08:15:00",
+    "entry": 3676.87613,
+    "stop": 3679.4668330357144,
+    "tp1": 3667.3271999999997,
+    "tp2": 3657.77827,
+    "rr1": 3.685845065359809,
+    "rr2": 7.371690130719443,
+    "candle_time": "2026-12-03 07:15:00",
+    "signal_sent": "2026-12-03T08:02:08.344120+00:00",
+    "session": "London",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]

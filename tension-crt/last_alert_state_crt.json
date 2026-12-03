@@ -971,50 +971,7 @@
     "setup_entry:USD/JPY|-1|2026-12-03 04:00|160.99421|160.75575|entry:160994": "CRT 4H\u219215m DOUBLE_PURGE CISD|USD/JPY|2026-12-03 04:00:00|-1|CISD|entry:160994",
     "setup_core:USD/JPY|-1|2026-12-03 04:00": "CRT 4H\u219215m DOUBLE_PURGE CISD|USD/JPY|2026-12-03 04:00:00|-1|CISD|entry:160994"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "XAU/USD",
-      "ticket_id": "#TTD-0084",
-      "message_id": 2636,
-      "message_ids": {
-        "-1004423692487": 2636,
-        "6937879685": 4992,
-        "7080941387": 4993
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 3676.87613,
-      "stop": 3679.4668330357144,
-      "tp1": 3667.3271999999997,
-      "tp2": 3657.77827,
-      "rr1": 3.685845065359809,
-      "rr2": 7.371690130719443,
-      "risk_pips": 259.0703035714341,
-      "tp1_pips": 954.8930000000382,
-      "tp2_pips": 1909.786000000031,
-      "prop_stop": 3679.7668330357146,
-      "prop_risk_pips": 289.0703035714523,
-      "prop_buffer_pips": 30.0,
-      "crh": 3676.87613,
-      "crl": 3657.77827,
-      "mid": 3667.3271999999997,
-      "candle_time": "2026-12-03 07:15:00",
-      "c2_time": "2026-12-03 07:00:00",
-      "signal_sent": "2026-12-03T08:02:08.344120+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|XAU/USD|2026-12-03 07:00:00|-1|PLAIN",
-      "setup_uid": "XAU/USD|-1|2026-12-03 07:00|3676.87613|3657.77827",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-03 08:00:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -1030,7 +987,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T08:33:29.209420+00:00",
+  "last_scan_utc": "2026-12-03T08:37:24.104563+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
