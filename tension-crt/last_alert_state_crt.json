@@ -1098,7 +1098,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-03 18:10:00"
+      "last_checked_time": "2026-12-03 18:15:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1116,7 +1116,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-03T18:23:21.351109+00:00",
+  "last_scan_utc": "2026-12-03T18:27:22.540120+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
