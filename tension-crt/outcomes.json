@@ -2158,5 +2158,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "CISD"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0089",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "EUR/USD",
+    "side": "BUY",
+    "direction": 1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-04 00:45:00",
+    "entry": 1.08102,
+    "stop": 1.0808432142857143,
+    "tp1": 1.081825,
+    "tp2": 1.08263,
+    "rr1": 4.55353535353258,
+    "rr2": 9.10707070706516,
+    "candle_time": "2026-12-03 17:15:00",
+    "signal_sent": "2026-12-03T18:02:09.069630+00:00",
+    "session": "New York",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
