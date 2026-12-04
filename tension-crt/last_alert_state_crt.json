@@ -1133,7 +1133,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-04 20:15:00"
+      "last_checked_time": "2026-12-04 20:20:00"
     },
     {
       "stream": "CRT 1H\u21925m INSIDE_BAR MODEL1",
@@ -1172,10 +1172,10 @@
       "entry_model": "MODEL1",
       "candle_key": "CRT 1H\u21925m INSIDE_BAR MODEL1|USD/JPY|2026-12-04 19:00:00|-1|MODEL1",
       "setup_uid": "USD/JPY|-1|2026-12-04 19:00|160.69623|160.53447",
-      "status": "ACTIVE",
-      "tp1_hit": false,
+      "status": "TP1_HIT",
+      "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-04 20:15:00"
+      "last_checked_time": "2026-12-04 20:20:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1193,7 +1193,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-04T20:27:20.833392+00:00",
+  "last_scan_utc": "2026-12-04T20:33:23.966538+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
