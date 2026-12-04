@@ -2326,5 +2326,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0099",
+    "stream": "CRT 1H\u21925m INSIDE_BAR MODEL1",
+    "pair": "USD/JPY",
+    "side": "SELL",
+    "direction": -1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-04 21:40:00",
+    "entry": 160.69623,
+    "stop": 160.72263999999998,
+    "tp1": 160.61535,
+    "tp2": 160.53447,
+    "rr1": 3.0624763347254556,
+    "rr2": 6.124952669450911,
+    "candle_time": "2026-12-04 19:40:00",
+    "signal_sent": "2026-12-04T20:02:08.196149+00:00",
+    "session": "New York",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "MODEL1"
   }
 ]
