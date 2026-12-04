@@ -1083,7 +1083,8 @@
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-12-04 18:00|PLAIN|entry:130063": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-04 18:00:00|-1|PLAIN|entry:130063",
     "setup_entry:GBP/USD|-1|2026-12-04 18:00|1.30063|1.29954|entry:130063": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-04 18:00:00|-1|PLAIN|entry:130063",
     "setup_core:GBP/USD|-1|2026-12-04 18:00": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-04 18:00:00|-1|PLAIN|entry:130063",
-    "fired:CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-12-04 18:00|PLAIN|entry:130063": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-04 18:00:00|-1|PLAIN|entry:130063"
+    "fired:CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-12-04 18:00|PLAIN|entry:130063": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-04 18:00:00|-1|PLAIN|entry:130063",
+    "fired:CRT 1H\u219215m DOUBLE_PURGE CISD|EUR/USD|1|2026-12-04 18:00|CISD|entry:108278": "CRT 1H\u219215m DOUBLE_PURGE CISD|EUR/USD|2026-12-04 18:00:00|1|CISD|entry:108278"
   },
   "pending": [
     {
@@ -1126,7 +1127,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-04 19:35:00"
+      "last_checked_time": "2026-12-04 19:40:00"
     }
   ],
   "weekly_report_id": "2026-W48",
@@ -1144,7 +1145,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-04T19:47:13.418555+00:00",
+  "last_scan_utc": "2026-12-04T19:53:09.009460+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
