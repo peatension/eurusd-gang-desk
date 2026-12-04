@@ -1039,52 +1039,10 @@
     "setup_core:EUR/USD|-1|2026-12-04 09:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-04 09:00:00|-1|PLAIN|entry:108156",
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|-1|2026-12-04 09:00|PLAIN|entry:56156": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 09:00:00|-1|PLAIN|entry:56156",
     "setup_entry:AUD/CHF|-1|2026-12-04 09:00|0.56156|0.56003|entry:56156": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 09:00:00|-1|PLAIN|entry:56156",
-    "setup_core:AUD/CHF|-1|2026-12-04 09:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 09:00:00|-1|PLAIN|entry:56156"
+    "setup_core:AUD/CHF|-1|2026-12-04 09:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 09:00:00|-1|PLAIN|entry:56156",
+    "fired:CRT 1H\u21925m DOUBLE_PURGE BRK|EUR/USD|-1|2026-12-04 09:00|BRK|entry:108156": "CRT 1H\u21925m DOUBLE_PURGE BRK|EUR/USD|2026-12-04 09:00:00|-1|BRK|entry:108156"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0092",
-      "message_id": 2652,
-      "message_ids": {
-        "-1004423692487": 2652,
-        "6937879685": 5024,
-        "7080941387": 5025
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 1.08156,
-      "stop": 1.0817355357142857,
-      "tp1": 1.08101,
-      "tp2": 1.08046,
-      "rr1": 3.13326551373517,
-      "rr2": 6.26653102747034,
-      "risk_pips": 1.7553571428563508,
-      "tp1_pips": 5.5000000000005045,
-      "tp2_pips": 11.000000000001009,
-      "prop_stop": 1.0820355357142857,
-      "prop_risk_pips": 4.75535714285602,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.08156,
-      "crl": 1.08046,
-      "mid": 1.08101,
-      "candle_time": "2026-12-04 09:45:00",
-      "c2_time": "2026-12-04 09:00:00",
-      "signal_sent": "2026-12-04T10:02:06.392159+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-04 09:00:00|-1|PLAIN",
-      "setup_uid": "EUR/USD|-1|2026-12-04 09:00|1.08156|1.08046",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-04 09:45:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -1100,7 +1058,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-04T10:18:17.494010+00:00",
+  "last_scan_utc": "2026-12-04T10:23:25.189776+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
