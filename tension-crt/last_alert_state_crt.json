@@ -1055,50 +1055,7 @@
     "setup_entry:AUD/CHF|1|2026-12-04 14:00|0.56139|0.56058|entry:56058": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 14:00:00|1|PLAIN|entry:56058",
     "setup_core:AUD/CHF|1|2026-12-04 14:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 14:00:00|1|PLAIN|entry:56058"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "AUD/CHF",
-      "ticket_id": "#TTD-0095",
-      "message_id": 2658,
-      "message_ids": {
-        "-1004423692487": 2658,
-        "6937879685": 5036,
-        "7080941387": 5037
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 0.56058,
-      "stop": 0.5604189285714285,
-      "tp1": 0.560985,
-      "tp2": 0.56139,
-      "rr1": 2.5144124168507442,
-      "rr2": 5.0288248337014885,
-      "risk_pips": 1.6107142857146872,
-      "tp1_pips": 4.049999999999887,
-      "tp2_pips": 8.099999999999774,
-      "prop_stop": 0.5601189285714285,
-      "prop_risk_pips": 4.610714285714357,
-      "prop_buffer_pips": 3.0,
-      "crh": 0.56139,
-      "crl": 0.56058,
-      "mid": 0.560985,
-      "candle_time": "2026-12-04 14:15:00",
-      "c2_time": "2026-12-04 14:00:00",
-      "signal_sent": "2026-12-04T15:03:08.752454+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 14:00:00|1|PLAIN",
-      "setup_uid": "AUD/CHF|1|2026-12-04 14:00|0.56139|0.56058",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 396,
-      "last_checked_time": "2026-12-04 14:15:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -1114,7 +1071,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-04T15:03:15.320440+00:00",
+  "last_scan_utc": "2026-12-04T15:07:15.119350+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
