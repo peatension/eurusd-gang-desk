@@ -1,10 +1,10 @@
 """
 TENSION CRT — single engine (no 3C, no desk_runner, no live_slim)
 
-Six-type research lock (2026-11-20):
-  WR >= 45% | +W 3/3 | n >= 15 | MULTIPLE removed
-  Types: CLASSIC | TWO_CANDLE | DOUBLE_PURGE | INSIDE_BAR | CONTINUATION
-  Entries: PLAIN | TS | MODEL1 | MSS | CISD (cell-locked)
+Live realized keep (2026-12-05):
+  1) DP 1H→15m PLAIN — EUR/USD GBP/USD AUD/CHF
+  2) CLASSIC 1H→5m BRK — EUR/USD only
+  Source: tension-crt/outcomes.json (n>=9, WR>=70%, Exp>+3.5R)
 Core: range + one-sided reclaim | TP1=50% | TP2=opposite | no BE
 State: tension-crt/last_alert_state_crt.json
 """
@@ -40,82 +40,30 @@ STATE_FILE = str(_HERE / "last_alert_state_crt.json")
 
 
 # STATE_FILE set relative to engine dir after desk import
-STATE_VERSION = 10  # +EURUSD 1H→5m BRK keepers (CLASSIC/DP) 2026-11-26
+STATE_VERSION = 12  # realized keep: DP 1H15 PLAIN EUR/GBP/AUDCHF + EUR CLASSIC BRK
 MIN_RR = 1.5
 OUTCOMES_ENGINE = "CRT_PLAIN"
 REPORT_WINDOW_MIN = 12
 
 PAIRS = desk.PAIRS
 
-CORE_PAIRS = ["XAU/USD", "EUR/USD", "USD/JPY", "AUD/CHF", "GBP/USD"]
+CORE_PAIRS = ["EUR/USD", "GBP/USD", "AUD/CHF"]
 
-# --- Six-type lock: WR>=45% | 3/3 | n>=15 | MULTIPLE out ---
-# tuple: (htf, ltf, entry_model, crt_type)
+# --- LIVE KEEP 2026-12-05: realized outcomes only ---
+# 1) DP 1H→15m PLAIN AUD/CHF  n=21 WR76% Exp+3.96R
+# 2) DP 1H→15m PLAIN GBP/USD  n=9  WR89% Exp+4.94R
+# 3) DP 1H→15m PLAIN EUR/USD  n=10 WR70% Exp+3.50R
+# 4) CLASSIC 1H→5m BRK EUR/USD n=10 WR70% Exp+3.83R
+# tuple: (htf, ltf, entry_model, crt_type[, kl_filter])
 STREAMS = {
-    # --- LOCKED KEEP (do not drop): EUR/USD 1H→5m BRK ---
-    # (1) CLASSIC+BRK n=38 WR100×3 avg+0.87R
-    # (2) CLASSIC+BRK+OCL n=27 WR100×3 avg+0.88R
-    # (3) DOUBLE_PURGE+BRK n=21 WR100×3 avg+0.85R
-    "CRT 1H→5m CLASSIC BRK": ("1h", "5min", "BRK", "CLASSIC"),
-    "CRT 1H→5m CLASSIC BRK OCL": ("1h", "5min", "BRK", "CLASSIC", "OCL"),
-    "CRT 1H→5m DOUBLE_PURGE BRK": ("1h", "5min", "BRK", "DOUBLE_PURGE"),
-    "CRT 4H→5m DOUBLE_PURGE MODEL1": ("4h", "5min", "MODEL1", "DOUBLE_PURGE"),
-    "CRT 1H→15m DOUBLE_PURGE CISD": ("1h", "15min", "CISD", "DOUBLE_PURGE"),
-    "CRT 1H→5m DOUBLE_PURGE CISD": ("1h", "5min", "CISD", "DOUBLE_PURGE"),
-    "CRT 4H→5m TWO_CANDLE MSS": ("4h", "5min", "MSS", "TWO_CANDLE"),
-    "CRT 4H→15m DOUBLE_PURGE CISD": ("4h", "15min", "CISD", "DOUBLE_PURGE"),
-    "CRT 1H→5m CONTINUATION PLAIN": ("1h", "5min", "PLAIN", "CONTINUATION"),
     "CRT 1H→15m DOUBLE_PURGE PLAIN": ("1h", "15min", "PLAIN", "DOUBLE_PURGE"),
-    "CRT 1H→5m DOUBLE_PURGE MODEL1": ("1h", "5min", "MODEL1", "DOUBLE_PURGE"),
-    "CRT 1H→5m DOUBLE_PURGE TS": ("1h", "5min", "TS", "DOUBLE_PURGE"),
-    "CRT 4H→15m DOUBLE_PURGE PLAIN": ("4h", "15min", "PLAIN", "DOUBLE_PURGE"),
-    "CRT 1H→15m CONTINUATION MODEL1": ("1h", "15min", "MODEL1", "CONTINUATION"),
-    "CRT 1H→5m INSIDE_BAR MODEL1": ("1h", "5min", "MODEL1", "INSIDE_BAR"),
-    "CRT 1H→15m INSIDE_BAR CISD": ("1h", "15min", "CISD", "INSIDE_BAR"),
-    "CRT 1H→5m DOUBLE_PURGE PLAIN": ("1h", "5min", "PLAIN", "DOUBLE_PURGE"),
-    "CRT 4H→15m CONTINUATION PLAIN": ("4h", "15min", "PLAIN", "CONTINUATION"),
-    "CRT 1H→15m CONTINUATION PLAIN": ("1h", "15min", "PLAIN", "CONTINUATION"),
-    "CRT 1H→15m INSIDE_BAR MSS": ("1h", "15min", "MSS", "INSIDE_BAR"),
-    "CRT 1H→15m CLASSIC MSS": ("1h", "15min", "MSS", "CLASSIC"),
-    "CRT 1H→5m CONTINUATION CISD": ("1h", "5min", "CISD", "CONTINUATION"),
-    "CRT 1H→5m CLASSIC PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
-    "CRT 1H→5m TWO_CANDLE CISD": ("1h", "5min", "CISD", "TWO_CANDLE"),
-    "CRT 1H→15m INSIDE_BAR PLAIN": ("1h", "15min", "PLAIN", "INSIDE_BAR"),
-    "CRT 1H→5m CONTINUATION TS": ("1h", "5min", "TS", "CONTINUATION"),
-    "CRT 4H→15m CLASSIC PLAIN": ("4h", "15min", "PLAIN", "CLASSIC"),
+    "CRT 1H→5m CLASSIC BRK": ("1h", "5min", "BRK", "CLASSIC"),
 }
 
 STREAM_PAIRS = {
+    "CRT 1H→15m DOUBLE_PURGE PLAIN": ["EUR/USD", "GBP/USD", "AUD/CHF"],
     "CRT 1H→5m CLASSIC BRK": ["EUR/USD"],
-    "CRT 1H→5m CLASSIC BRK OCL": ["EUR/USD"],
-    "CRT 1H→5m DOUBLE_PURGE BRK": ["EUR/USD"],
-    "CRT 4H→5m DOUBLE_PURGE MODEL1": ["USD/JPY"],
-    "CRT 1H→15m DOUBLE_PURGE CISD": ["EUR/USD"],
-    "CRT 1H→5m DOUBLE_PURGE CISD": ["USD/JPY"],
-    "CRT 4H→5m TWO_CANDLE MSS": ["XAU/USD"],
-    "CRT 4H→15m DOUBLE_PURGE CISD": ["EUR/USD", "GBP/USD", "USD/JPY"],
-    "CRT 1H→5m CONTINUATION PLAIN": ["GBP/USD"],
-    "CRT 1H→15m DOUBLE_PURGE PLAIN": ["AUD/CHF", "EUR/USD", "GBP/USD", "USD/JPY", "XAU/USD"],
-    "CRT 1H→5m DOUBLE_PURGE MODEL1": ["USD/JPY"],
-    "CRT 1H→5m DOUBLE_PURGE TS": ["GBP/USD", "USD/JPY"],
-    "CRT 4H→15m DOUBLE_PURGE PLAIN": ["EUR/USD"],
-    "CRT 1H→15m CONTINUATION MODEL1": ["GBP/USD"],
-    "CRT 1H→5m INSIDE_BAR MODEL1": ["USD/JPY"],
-    "CRT 1H→15m INSIDE_BAR CISD": ["EUR/USD"],
-    "CRT 1H→5m DOUBLE_PURGE PLAIN": ["GBP/USD", "USD/JPY"],
-    "CRT 4H→15m CONTINUATION PLAIN": ["USD/JPY"],
-    "CRT 1H→15m CONTINUATION PLAIN": ["GBP/USD"],
-    "CRT 1H→15m INSIDE_BAR MSS": ["EUR/USD"],
-    "CRT 1H→15m CLASSIC MSS": ["AUD/CHF"],
-    "CRT 1H→5m CONTINUATION CISD": ["GBP/USD"],
-    "CRT 1H→5m CLASSIC PLAIN": ["XAU/USD"],
-    "CRT 1H→5m TWO_CANDLE CISD": ["AUD/CHF"],
-    "CRT 1H→15m INSIDE_BAR PLAIN": ["EUR/USD"],
-    "CRT 1H→5m CONTINUATION TS": ["GBP/USD"],
-    "CRT 4H→15m CLASSIC PLAIN": ["USD/JPY"],
 }
-
-
 
 # ============================================================
 # STATE
@@ -1739,7 +1687,7 @@ def main():
     print("=" * 70)
     print("TENSION CRT — single engine (no 3C)")
     print("Pairs:", " ".join(CORE_PAIRS))
-    print("Lock: six-type cells + EURUSD 1H→5m BRK keepers (CLASSIC/DP ± OCL)")
+    print("Lock: DP 1H→15m PLAIN EUR/GBP/AUDCHF + EUR CLASSIC BRK only")
     print("Weekend: no new signals | open trades still managed")
     print(f"Streams loaded: {len(STREAMS)}")
     for _sl, _allowed in STREAM_PAIRS.items():
