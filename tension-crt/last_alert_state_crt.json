@@ -1046,50 +1046,7 @@
     "setup_entry:AUD/CHF|-1|2026-12-04 10:00|0.56168|0.56027|entry:56168": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 10:00:00|-1|PLAIN|entry:56168",
     "setup_core:AUD/CHF|-1|2026-12-04 10:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 10:00:00|-1|PLAIN|entry:56168"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "AUD/CHF",
-      "ticket_id": "#TTD-0094",
-      "message_id": 2656,
-      "message_ids": {
-        "-1004423692487": 2656,
-        "6937879685": 5032,
-        "7080941387": 5033
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 0.56168,
-      "stop": 0.5618421428571428,
-      "tp1": 0.560975,
-      "tp2": 0.56027,
-      "rr1": 4.348017621144262,
-      "rr2": 8.696035242288524,
-      "risk_pips": 1.6214285714288845,
-      "tp1_pips": 7.049999999999557,
-      "tp2_pips": 14.099999999999113,
-      "prop_stop": 0.5621421428571428,
-      "prop_risk_pips": 4.621428571428554,
-      "prop_buffer_pips": 3.0,
-      "crh": 0.56168,
-      "crl": 0.56027,
-      "mid": 0.560975,
-      "candle_time": "2026-12-04 10:15:00",
-      "c2_time": "2026-12-04 10:00:00",
-      "signal_sent": "2026-12-04T11:03:20.987685+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-04 10:00:00|-1|PLAIN",
-      "setup_uid": "AUD/CHF|-1|2026-12-04 10:00|0.56168|0.56027",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 396,
-      "last_checked_time": "2026-12-04 10:15:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W48",
   "monthly_report_id": null,
   "yearly_report_id": null,
@@ -1105,7 +1062,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-04T11:03:24.310162+00:00",
+  "last_scan_utc": "2026-12-04T11:07:23.750952+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
