@@ -1125,8 +1125,8 @@
       "setup_uid": "EUR/USD|1|2026-12-04 18:00|1.08423|1.08278",
       "status": "ACTIVE",
       "tp1_hit": false,
-      "last_checked_index": 497,
-      "last_checked_time": "2026-12-04 18:45:00"
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-04 18:55:00"
     },
     {
       "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
@@ -1186,7 +1186,7 @@
       "ts": 1796219076.0443516
     }
   },
-  "last_scan_utc": "2026-12-04T19:03:14.720994+00:00",
+  "last_scan_utc": "2026-12-04T19:07:18.498472+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "risk_wait": {}
