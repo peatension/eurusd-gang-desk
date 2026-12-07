@@ -1183,15 +1183,15 @@
       "setup_uid": "EUR/USD|-1|2026-12-07 09:00|1.08580|1.08275",
       "status": "ACTIVE",
       "tp1_hit": false,
-      "last_checked_index": 497,
-      "last_checked_time": "2026-12-07 09:50:00"
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-07 10:00:00"
     }
   ],
   "weekly_report_id": "2026-W49",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-07T10:06:16.914570+00:00",
+  "last_scan_utc": "2026-12-07T10:12:05.408985+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
