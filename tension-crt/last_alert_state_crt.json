@@ -1092,52 +1092,12 @@
     "setup_entry:USD/JPY|-1|2026-12-04 19:00|160.69623|160.53447|entry:160696": "CRT 1H\u21925m INSIDE_BAR MODEL1|USD/JPY|2026-12-04 19:00:00|-1|MODEL1|entry:160696",
     "setup_core:USD/JPY|-1|2026-12-04 19:00": "CRT 1H\u21925m INSIDE_BAR MODEL1|USD/JPY|2026-12-04 19:00:00|-1|MODEL1|entry:160696"
   },
-  "pending": [
-    {
-      "stream": "CRT 1H\u21925m CLASSIC BRK",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0097",
-      "message_id": 2665,
-      "message_ids": {
-        "-1004423692487": 2665,
-        "6937879685": 5044,
-        "7080941387": 5045
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.08278,
-      "stop": 1.08242,
-      "tp1": 1.0835050000000002,
-      "tp2": 1.08423,
-      "rr1": 2.0138888888883577,
-      "rr2": 4.027777777776099,
-      "risk_pips": 3.60000000000138,
-      "tp1_pips": 7.250000000000867,
-      "tp2_pips": 14.499999999999513,
-      "prop_stop": 1.08212,
-      "prop_risk_pips": 6.6000000000010495,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.08423,
-      "crl": 1.08278,
-      "mid": 1.0835050000000002,
-      "candle_time": "2026-12-04 18:45:00",
-      "c2_time": "2026-12-04 18:00:00",
-      "signal_sent": "2026-12-04T19:02:10.645549+00:00",
-      "session": "New York",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "BRK",
-      "candle_key": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-04 18:00:00|1|BRK",
-      "setup_uid": "EUR/USD|1|2026-12-04 18:00|1.08423|1.08278",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-04 21:45:00"
-    }
-  ],
+  "pending": [],
   "weekly_report_id": "2026-W49",
   "monthly_report_id": null,
   "yearly_report_id": null,
-  "strategy_start": "2026-11-15"
+  "strategy_start": "2026-11-15",
+  "last_scan_utc": "2026-12-07T07:02:04.507297+00:00",
+  "last_scan_ok": true,
+  "scan_fail_streak": 0
 }
