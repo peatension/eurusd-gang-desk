@@ -2374,5 +2374,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "BRK"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0100",
+    "stream": "CRT 1H\u21925m CLASSIC BRK",
+    "pair": "EUR/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-07 08:00:00",
+    "entry": 1.08312,
+    "stop": 1.08338,
+    "tp1": 1.082615,
+    "tp2": 1.08211,
+    "rr1": 1.9423076923081521,
+    "rr2": 3.8846153846171583,
+    "candle_time": "2026-12-07 07:45:00",
+    "signal_sent": "2026-12-07T08:01:31.554355+00:00",
+    "session": "London",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "BRK"
   }
 ]
