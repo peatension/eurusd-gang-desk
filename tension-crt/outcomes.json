@@ -2494,5 +2494,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0106",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "USD/JPY",
+    "side": "SELL",
+    "direction": -1,
+    "status": "WIN",
+    "result_r": 5.564532815219734,
+    "exit_time": "2026-12-07 15:45:00",
+    "entry": 160.45451,
+    "stop": 160.47574089285715,
+    "tp1": 160.39544,
+    "tp2": 160.33637,
+    "rr1": 2.7822664076091974,
+    "rr2": 5.564532815219734,
+    "candle_time": "2026-12-07 15:15:00",
+    "signal_sent": "2026-12-07T16:03:09.961608+00:00",
+    "session": "London/NY Overlap",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
