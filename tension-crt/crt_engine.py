@@ -1,13 +1,22 @@
 """
 TENSION CRT — single engine (no 3C, no desk_runner, no live_slim)
 
-Live realized keep (2026-12-05):
-  1) DP 1H→15m PLAIN — EUR/USD GBP/USD AUD/CHF
-  2) CLASSIC 1H→5m BRK — EUR/USD only
-  Source: tension-crt/outcomes.json (n>=9, WR>=70%, Exp>+3.5R)
+LIVE LOCK SV16 (2026-12-07) — full book after small-n rule
+  LIVE realized:
+    1) 1H→15m DOUBLE_PURGE PLAIN — EUR/USD GBP/USD AUD/CHF
+    2) 1H→5m CLASSIC BRK — EUR/USD
+  CRT library research (+W 3/3; n≤10 only if WR≥70%):
+    DP CISD 1H→5m GBP+AUDCHF | DP PLAIN 1H→5m GBP
+    CLASSIC PLAIN 1H→5m/15m XAU | CLASSIC PLAIN 1H→5m GBP
+    TWO_CANDLE PLAIN 1H→5m USDJPY | TWO_CANDLE MSS 1H→15m AUDCHF
+    DP PLAIN 1H→15m USDJPY (add to DP stream)
+  TSQ large-n (not small-n gated):
+    CLASSIC PLAIN 1H→5m EUR | CLASSIC TS 1H→5m EUR
+  PLAIN+FVG research cells → PLAIN entry (no separate FVG filter in engine)
 Core: range + one-sided reclaim | TP1=50% | TP2=opposite | no BE
 State: tension-crt/last_alert_state_crt.json
 """
+
 
 import os
 import json
@@ -40,30 +49,48 @@ STATE_FILE = str(_HERE / "last_alert_state_crt.json")
 
 
 # STATE_FILE set relative to engine dir after desk import
-STATE_VERSION = 12  # realized keep: DP 1H15 PLAIN EUR/GBP/AUDCHF + EUR CLASSIC BRK
+STATE_VERSION = 16  # full lock: live4 + library + TSQ
 MIN_RR = 1.5
 OUTCOMES_ENGINE = "CRT_PLAIN"
 REPORT_WINDOW_MIN = 12
 
 PAIRS = desk.PAIRS
 
-CORE_PAIRS = ["EUR/USD", "GBP/USD", "AUD/CHF"]
+CORE_PAIRS = ["EUR/USD", "GBP/USD", "AUD/CHF", "XAU/USD", "USD/JPY"]
 
-# --- LIVE KEEP 2026-12-05: realized outcomes only ---
-# 1) DP 1H→15m PLAIN AUD/CHF  n=21 WR76% Exp+3.96R
-# 2) DP 1H→15m PLAIN GBP/USD  n=9  WR89% Exp+4.94R
-# 3) DP 1H→15m PLAIN EUR/USD  n=10 WR70% Exp+3.50R
-# 4) CLASSIC 1H→5m BRK EUR/USD n=10 WR70% Exp+3.83R
-# tuple: (htf, ltf, entry_model, crt_type[, kl_filter])
+# ============================================================
+# LIVE LOCK SV16 — tuple: (htf, ltf, entry_model, crt_type)
+# XAU CLASSIC PLAIN 1H→5m / 1H→15m = the gold upside streams (keep)
+# ============================================================
 STREAMS = {
+    # --- realized live ---
     "CRT 1H→15m DOUBLE_PURGE PLAIN": ("1h", "15min", "PLAIN", "DOUBLE_PURGE"),
     "CRT 1H→5m CLASSIC BRK": ("1h", "5min", "BRK", "CLASSIC"),
+    # --- CRT library ---
+    "CRT 1H→5m DOUBLE_PURGE CISD": ("1h", "5min", "CISD", "DOUBLE_PURGE"),
+    "CRT 1H→5m DOUBLE_PURGE PLAIN": ("1h", "5min", "PLAIN", "DOUBLE_PURGE"),
+    "CRT 1H→5m CLASSIC PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
+    "CRT 1H→15m CLASSIC PLAIN": ("1h", "15min", "PLAIN", "CLASSIC"),
+    "CRT 1H→5m TWO_CANDLE PLAIN": ("1h", "5min", "PLAIN", "TWO_CANDLE"),
+    "CRT 1H→15m TWO_CANDLE MSS": ("1h", "15min", "MSS", "TWO_CANDLE"),
+    # --- TSQ large-n (EUR 1H→5m) ---
+    "CRT 1H→5m TSQ PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
+    "CRT 1H→5m TSQ TS": ("1h", "5min", "TS", "CLASSIC"),
 }
 
 STREAM_PAIRS = {
-    "CRT 1H→15m DOUBLE_PURGE PLAIN": ["EUR/USD", "GBP/USD", "AUD/CHF"],
+    "CRT 1H→15m DOUBLE_PURGE PLAIN": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
     "CRT 1H→5m CLASSIC BRK": ["EUR/USD"],
+    "CRT 1H→5m DOUBLE_PURGE CISD": ["GBP/USD", "AUD/CHF"],
+    "CRT 1H→5m DOUBLE_PURGE PLAIN": ["GBP/USD"],
+    "CRT 1H→5m CLASSIC PLAIN": ["XAU/USD", "GBP/USD"],  # XAU research + GBP PLAIN+FVG→PLAIN
+    "CRT 1H→15m CLASSIC PLAIN": ["XAU/USD"],
+    "CRT 1H→5m TWO_CANDLE PLAIN": ["USD/JPY"],
+    "CRT 1H→15m TWO_CANDLE MSS": ["AUD/CHF"],
+    "CRT 1H→5m TSQ PLAIN": ["EUR/USD"],
+    "CRT 1H→5m TSQ TS": ["EUR/USD"],
 }
+
 
 # ============================================================
 # STATE
@@ -1687,7 +1714,7 @@ def main():
     print("=" * 70)
     print("TENSION CRT — single engine (no 3C)")
     print("Pairs:", " ".join(CORE_PAIRS))
-    print("Lock: DP 1H→15m PLAIN EUR/GBP/AUDCHF + EUR CLASSIC BRK only")
+    print("Lock SV16: live4 + library + TSQ | XAU CLASSIC PLAIN kept")
     print("Weekend: no new signals | open trades still managed")
     print(f"Streams loaded: {len(STREAMS)}")
     for _sl, _allowed in STREAM_PAIRS.items():
