@@ -1,21 +1,16 @@
 """
 TENSION CRT — single engine (no 3C, no desk_runner, no live_slim)
 
-LIVE LOCK SV16 (2026-12-07) — full book after small-n rule
-  LIVE realized:
-    1) 1H→15m DOUBLE_PURGE PLAIN — EUR/USD GBP/USD AUD/CHF
-    2) 1H→5m CLASSIC BRK — EUR/USD
-  CRT library research (+W 3/3; n≤10 only if WR≥70%):
-    DP CISD 1H→5m GBP+AUDCHF | DP PLAIN 1H→5m GBP
-    CLASSIC PLAIN 1H→5m/15m XAU | CLASSIC PLAIN 1H→5m GBP
-    TWO_CANDLE PLAIN 1H→5m USDJPY | TWO_CANDLE MSS 1H→15m AUDCHF
-    DP PLAIN 1H→15m USDJPY (add to DP stream)
-  TSQ large-n (not small-n gated):
-    CLASSIC PLAIN 1H→5m EUR | CLASSIC TS 1H→5m EUR
-  PLAIN+FVG research cells → PLAIN entry (no separate FVG filter in engine)
+LIVE LOCK SV17 (2026-12-07)
+  SV16 1H locks kept
+  + 4H DP research (n≥12 +W 3/3):
+    4H→15m DP TS / CISD — USD/JPY
+    4H→30m DP PLAIN — EUR/USD + USD/JPY
+    4H→30m DP TS — USD/JPY
 Core: range + one-sided reclaim | TP1=50% | TP2=opposite | no BE
 State: tension-crt/last_alert_state_crt.json
 """
+
 
 
 import os
@@ -49,7 +44,7 @@ STATE_FILE = str(_HERE / "last_alert_state_crt.json")
 
 
 # STATE_FILE set relative to engine dir after desk import
-STATE_VERSION = 16  # full lock: live4 + library + TSQ
+STATE_VERSION = 17  # SV16 + 4H DP research locks
 MIN_RR = 1.5
 OUTCOMES_ENGINE = "CRT_PLAIN"
 REPORT_WINDOW_MIN = 12
@@ -59,14 +54,14 @@ PAIRS = desk.PAIRS
 CORE_PAIRS = ["EUR/USD", "GBP/USD", "AUD/CHF", "XAU/USD", "USD/JPY"]
 
 # ============================================================
-# LIVE LOCK SV16 — tuple: (htf, ltf, entry_model, crt_type)
-# XAU CLASSIC PLAIN 1H→5m / 1H→15m = the gold upside streams (keep)
+# LIVE LOCK SV17 — tuple: (htf, ltf, entry_model, crt_type)
+# SV16 1H locks kept + 4H DP from Colab (n≥12 +W 3/3)
 # ============================================================
 STREAMS = {
-    # --- realized live ---
+    # --- realized live (1H) ---
     "CRT 1H→15m DOUBLE_PURGE PLAIN": ("1h", "15min", "PLAIN", "DOUBLE_PURGE"),
     "CRT 1H→5m CLASSIC BRK": ("1h", "5min", "BRK", "CLASSIC"),
-    # --- CRT library ---
+    # --- CRT library (1H) ---
     "CRT 1H→5m DOUBLE_PURGE CISD": ("1h", "5min", "CISD", "DOUBLE_PURGE"),
     "CRT 1H→5m DOUBLE_PURGE PLAIN": ("1h", "5min", "PLAIN", "DOUBLE_PURGE"),
     "CRT 1H→5m CLASSIC PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
@@ -76,6 +71,11 @@ STREAMS = {
     # --- TSQ large-n (EUR 1H→5m) ---
     "CRT 1H→5m TSQ PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
     "CRT 1H→5m TSQ TS": ("1h", "5min", "TS", "CLASSIC"),
+    # --- 4H DP research lock (2026-12-07 Colab n≥12 +W 3/3) ---
+    "CRT 4H→15m DOUBLE_PURGE TS": ("4h", "15min", "TS", "DOUBLE_PURGE"),
+    "CRT 4H→15m DOUBLE_PURGE CISD": ("4h", "15min", "CISD", "DOUBLE_PURGE"),
+    "CRT 4H→30m DOUBLE_PURGE PLAIN": ("4h", "30min", "PLAIN", "DOUBLE_PURGE"),
+    "CRT 4H→30m DOUBLE_PURGE TS": ("4h", "30min", "TS", "DOUBLE_PURGE"),
 }
 
 STREAM_PAIRS = {
@@ -83,13 +83,19 @@ STREAM_PAIRS = {
     "CRT 1H→5m CLASSIC BRK": ["EUR/USD"],
     "CRT 1H→5m DOUBLE_PURGE CISD": ["GBP/USD", "AUD/CHF"],
     "CRT 1H→5m DOUBLE_PURGE PLAIN": ["GBP/USD"],
-    "CRT 1H→5m CLASSIC PLAIN": ["XAU/USD", "GBP/USD"],  # XAU research + GBP PLAIN+FVG→PLAIN
+    "CRT 1H→5m CLASSIC PLAIN": ["XAU/USD", "GBP/USD"],
     "CRT 1H→15m CLASSIC PLAIN": ["XAU/USD"],
     "CRT 1H→5m TWO_CANDLE PLAIN": ["USD/JPY"],
     "CRT 1H→15m TWO_CANDLE MSS": ["AUD/CHF"],
     "CRT 1H→5m TSQ PLAIN": ["EUR/USD"],
     "CRT 1H→5m TSQ TS": ["EUR/USD"],
+    # 4H
+    "CRT 4H→15m DOUBLE_PURGE TS": ["USD/JPY"],
+    "CRT 4H→15m DOUBLE_PURGE CISD": ["USD/JPY"],
+    "CRT 4H→30m DOUBLE_PURGE PLAIN": ["EUR/USD", "USD/JPY"],
+    "CRT 4H→30m DOUBLE_PURGE TS": ["USD/JPY"],
 }
+
 
 
 # ============================================================
@@ -430,22 +436,30 @@ def signal_blocked(state, sig, pip):
 
 
 def _ltf_max_age_min(ltf_name):
-    """Soft freshness window (~2 bars). Hard skip uses 2× this."""
+    """Wall-clock cap after tail-bar check. ~2 LTF bars of jitter for cron.
+    Entry must ALSO sit on last 3 closed LTF bars (_bar_in_ltf_tail).
+    """
     limits = {
-        "1min": 10,
-        "5min": 25,
-        "15min": 50,
-        "30min": 90,
-        "1h": 150,
-        "4h": 400,
-        "1day": 1500,
-        "1week": 10000,
+        "1min": 4,
+        "5min": 12,    # 2×5m + 2m slack
+        "15min": 22,   # ~1 bar + slack (was 50 → 40–50m spam)
+        "30min": 40,
+        "1h": 80,
+        "4h": 160,
+        "1day": 900,
+        "1week": 5000,
     }
-    return float(limits.get(str(ltf_name).lower().replace(" ", ""), 50))
+    key = str(ltf_name).lower().replace(" ", "")
+    aliases = {
+        "5m": "5min", "15m": "15min", "30m": "30min",
+        "60min": "1h", "1hour": "1h", "4hour": "4h",
+    }
+    key = aliases.get(key, key)
+    return float(limits.get(key, 22))
 
 
 def entry_is_fresh(candle_time, ltf_name, now=None):
-    """Soft gate: age <= ~2 bars → fresh. Caller hard-skips at 2× max."""
+    """Wall-clock freshness. Used together with _bar_in_ltf_tail."""
     now = now or utc_now()
     try:
         ct = pd.Timestamp(candle_time)
@@ -460,9 +474,10 @@ def entry_is_fresh(candle_time, ltf_name, now=None):
             now_ts = now_ts.tz_convert("UTC")
         age_min = (now_ts - ct).total_seconds() / 60.0
     except Exception:
-        return True, 0.0
+        return False, 9999.0
     max_age = _ltf_max_age_min(ltf_name)
     return age_min <= max_age, age_min
+
 
 def drop_forming_bar(df):
     """API includes the live unfinished candle — never use it for entry."""
@@ -670,6 +685,40 @@ def find_setup(htf, pip, ctype="CLASSIC"):
     if ctype == "CONTINUATION":
         return find_setup_continuation(htf, pip)
     return find_setup_classic(htf, pip)
+
+
+
+def _bar_in_ltf_tail(ltf, bar, max_bars=3):
+    """Live only: entry must be among last max_bars closed LTF bars.
+    Blocks rediscovering first-match after C2 that is 40–50m old.
+    """
+    if ltf is None or bar is None or len(ltf) < 1:
+        return False
+    try:
+        raw = bar["datetime"] if hasattr(bar, "__getitem__") else None
+        bt = pd.Timestamp(raw)
+        if getattr(bt, "tzinfo", None) is not None:
+            bt = bt.tz_convert("UTC").tz_localize(None)
+        else:
+            try:
+                bt = bt.tz_localize(None)
+            except Exception:
+                pass
+        tail = ltf.tail(int(max_bars))
+        for _, r in tail.iterrows():
+            rt = pd.Timestamp(r["datetime"])
+            if getattr(rt, "tzinfo", None) is not None:
+                rt = rt.tz_convert("UTC").tz_localize(None)
+            else:
+                try:
+                    rt = rt.tz_localize(None)
+                except Exception:
+                    pass
+            if rt == bt or str(rt)[:16] == str(bt)[:16]:
+                return True
+    except Exception:
+        return False
+    return False
 
 
 def _ltf_after(ltf, setup, n=24):
@@ -958,6 +1007,10 @@ def analyze(stream_label, htf_name, ltf_name, entry_model, htf, ltf, pair, pip, 
     fn = ENTRY_FN.get(entry_model, ENTRY_FN["PLAIN"])
     bar = fn(ltf, setup, pip)
     if bar is None:
+        return None
+    # LIVE: only signal if confirmation is on the latest LTF bars.
+    # First-match after C2 can be 40–50m old when cron is late — that is NOT a new signal.
+    if not _bar_in_ltf_tail(ltf, bar, max_bars=3):
         return None
 
     atr = float(bar["atr"]) if "atr" in bar and not pd.isna(bar.get("atr", np.nan)) else 0
@@ -1714,7 +1767,7 @@ def main():
     print("=" * 70)
     print("TENSION CRT — single engine (no 3C)")
     print("Pairs:", " ".join(CORE_PAIRS))
-    print("Lock SV16: live4 + library + TSQ | XAU CLASSIC PLAIN kept")
+    print("Lock SV17: SV16 + 4H DP (USDJPY TS/CISD 15m, EUR+USDJPY PLAIN/TS 30m)")
     print("Weekend: no new signals | open trades still managed")
     print(f"Streams loaded: {len(STREAMS)}")
     for _sl, _allowed in STREAM_PAIRS.items():
@@ -1929,11 +1982,11 @@ def main():
 
             ok_fresh, age_min = entry_is_fresh(sig["candle_time"], ltf_name)
             soft_max = _ltf_max_age_min(ltf_name)
-            # Hard skip: too old to be useful — lock only, no Telegram noise
-            if age_min > soft_max * 2.0:
+            # HARD REJECT — never send late (was soft 50m / 2×100m → 40–50m still fired)
+            if (not ok_fresh) or age_min > soft_max:
                 print(
-                    f"  {stream_label}: TOO STALE age={age_min:.0f}m "
-                    f"(>{soft_max * 2:.0f}m) — lock, no send"
+                    f"  {stream_label}: REJECT STALE age={age_min:.0f}m "
+                    f"(max {soft_max:.0f}m) — lock, no Telegram"
                 )
                 state["last_alert_keys"][flk] = alert_key
                 state["last_alert_keys"][f"{stream_label}:{pair}"] = alert_key
@@ -1941,17 +1994,7 @@ def main():
                 state["last_alert_keys"][setup_core] = alert_key
                 save_state(state)
                 continue
-            # Stale entry: lock only — never Telegram (no ALREADY IGNITED noise)
-            if not ok_fresh:
-                print(
-                    f"  {stream_label}: STALE age={age_min:.0f}m — lock, no send"
-                )
-                state["last_alert_keys"][flk] = alert_key
-                state["last_alert_keys"][f"{stream_label}:{pair}"] = alert_key
-                state["last_alert_keys"][entry_setup_key] = alert_key
-                state["last_alert_keys"][setup_core] = alert_key
-                save_state(state)
-                continue
+            print(f"  {stream_label}: FRESH age={age_min:.1f}m (max {soft_max:.0f}m)")
 
             # CLAIM + PERSIST before Telegram (shared setup + stream locks)
             state["last_alert_keys"][flk] = alert_key
