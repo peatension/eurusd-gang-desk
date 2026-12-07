@@ -1103,48 +1103,6 @@
   },
   "pending": [
     {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "AUD/CHF",
-      "ticket_id": "#TTD-0101",
-      "message_id": 2674,
-      "message_ids": {
-        "-1004423692487": 2674,
-        "6937879685": 5062,
-        "7080941387": 5063
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 0.56277,
-      "stop": 0.563,
-      "tp1": 0.562295,
-      "tp2": 0.56182,
-      "rr1": 2.0652173913047887,
-      "rr2": 4.130434782609577,
-      "risk_pips": 2.2999999999995246,
-      "tp1_pips": 4.750000000000032,
-      "tp2_pips": 9.500000000000064,
-      "prop_stop": 0.5632999999999999,
-      "prop_risk_pips": 5.299999999999194,
-      "prop_buffer_pips": 3.0,
-      "crh": 0.56277,
-      "crl": 0.56182,
-      "mid": 0.562295,
-      "candle_time": "2026-12-07 09:15:00",
-      "c2_time": "2026-12-07 09:00:00",
-      "signal_sent": "2026-12-07T10:02:33.072851+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-07 09:00:00|-1|PLAIN",
-      "setup_uid": "AUD/CHF|-1|2026-12-07 09:00|0.56277|0.56182",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-07 10:00:00"
-    },
-    {
       "stream": "CRT 1H\u21925m CLASSIC BRK",
       "pair": "EUR/USD",
       "ticket_id": "#TTD-0102",
@@ -1184,14 +1142,14 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-07 10:15:00"
+      "last_checked_time": "2026-12-07 10:20:00"
     }
   ],
   "weekly_report_id": "2026-W49",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-07T10:26:05.778483+00:00",
+  "last_scan_utc": "2026-12-07T10:32:27.315299+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
