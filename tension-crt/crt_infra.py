@@ -3193,23 +3193,9 @@ def main():
 
 
 
-# === tension-crt lock: 4 pairs only ===
-PAIRS = {
-    "XAU/USD": {"pip": 0.01, "tv": "OANDA:XAUUSD"},
-    "EUR/USD": {"pip": 0.0001, "tv": "OANDA:EURUSD"},
-    "USD/JPY": {"pip": 0.01, "tv": "OANDA:USDJPY"},
-    "AUD/CHF": {"pip": 0.0001, "tv": "OANDA:AUDCHF"},
-}
-
-if __name__ == "__main__":  # research/live infra only — CRT engine is crt_engine.py
-    pass  # disabled
-# ORIGINAL_MAIN_DISABLED
-if False and __name__ == "__main__":
-    main()
-
 # ============================================================
-# tension-crt LOCK — pairs + paths next to this file
-# Must match crt_engine CORE_PAIRS (includes GBP/USD lock 2026-11-20)
+# tension-crt LOCK — single PAIRS map (must cover crt_engine CORE_PAIRS)
+# CORE live: EUR/USD GBP/USD AUD/CHF XAU/USD USD/JPY
 # ============================================================
 import pathlib as _pathlib
 _INFRA_DIR = _pathlib.Path(__file__).resolve().parent
@@ -3228,3 +3214,6 @@ TICKET_FILE = str(_INFRA_DIR / "ticket_seq.json")
 TELEGRAM_OFFSET_FILE = str(_INFRA_DIR / "telegram_offset.json")
 # Engine owns last_alert_state_crt.json via crt_engine.save_state
 # (do not point infra save_state at set2 — command runner patches it)
+
+if __name__ == "__main__":
+    pass  # live entry is crt_engine.py / telegram_cmd_runner.py
