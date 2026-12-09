@@ -6,7 +6,8 @@ on:
 
 concurrency:
   group: tension-crt
-  cancel-in-progress: true
+  # false = never kill a scan mid-run (state/pending must finish commit)
+  cancel-in-progress: false
 
 permissions:
   contents: write
