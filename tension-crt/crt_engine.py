@@ -1783,8 +1783,7 @@ def main():
         state["strategy_start"] = utc_now().date().isoformat()
         print("strategy_start set:", state["strategy_start"])
 
-    # Telegram commands (/start /help /risk /performance …)
-    # Must run here — command workflow alone was still on old 3c_model path.
+    # Telegram commands (/start /help /risk /performance …) — same as prior live path
     try:
         desk.process_commands(state)
         save_state(state)
@@ -2136,7 +2135,6 @@ def main():
 
     desk.mark_scan_health(state, ok=True)
 
-    # Drain any commands that arrived during the scan
     try:
         desk.process_commands(state)
         print("process_commands (end) OK")
