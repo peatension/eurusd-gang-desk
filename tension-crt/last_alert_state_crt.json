@@ -1228,7 +1228,7 @@
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-10T12:18:15.731926+00:00",
+  "last_scan_utc": "2026-12-10T12:23:12.795435+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
