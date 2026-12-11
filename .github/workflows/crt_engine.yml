@@ -1,12 +1,12 @@
 name: CRT Engine
 
 # External cron → workflow_dispatch only (no GitHub schedule overlap)
+# Recommended external cron: */2 7-21 * * 1-5
 on:
   workflow_dispatch:
 
 concurrency:
   group: tension-crt
-  # false = never kill a scan mid-run (state/pending must finish commit)
   cancel-in-progress: false
 
 permissions:
@@ -15,7 +15,7 @@ permissions:
 jobs:
   run-crt:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
     defaults:
       run:
         working-directory: tension-crt
@@ -42,7 +42,6 @@ jobs:
           BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SHEET_URL: ${{ secrets.SHEET_URL }}
-          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           ADMIN_ID: ${{ secrets.ADMIN_ID }}
         run: python crt_engine.py
 
