@@ -15,6 +15,7 @@ State: tension-crt/last_alert_state_crt.json
 
 import os
 import json
+import time
 from datetime import datetime, timedelta, timezone
 
 import numpy as np
@@ -1000,6 +1001,34 @@ ENTRY_FN = {
 }
 
 
+def _clip_ltf_for_tail_entry(ltf, setup, max_bars=3):
+    """Keep full history up to C2 + only the last max_bars closed LTF bars after C2.
+
+    Used when the global first-match entry aged out of the live tail. Re-running the
+    SAME entry function on this clip preserves model conditions; search space is only
+    the still-fresh bars (execution recovery, not a strategy change).
+    """
+    if ltf is None or setup is None or len(ltf) < 2:
+        return None
+    try:
+        c2 = pd.Timestamp(setup["c2_time"])
+        if getattr(c2, "tzinfo", None) is not None:
+            c2 = c2.tz_convert("UTC").tz_localize(None)
+        dts = pd.to_datetime(ltf["datetime"])
+        if getattr(dts.dt, "tz", None) is not None:
+            dts = dts.dt.tz_convert("UTC").dt.tz_localize(None)
+        before = ltf.loc[dts <= c2]
+        after = ltf.loc[dts > c2]
+        if after.empty:
+            return None
+        tail_n = min(int(max_bars), len(after))
+        after_tail = after.tail(tail_n)
+        out = pd.concat([before, after_tail], ignore_index=True)
+        return out if len(out) >= 2 else None
+    except Exception:
+        return None
+
+
 def analyze(stream_label, htf_name, ltf_name, entry_model, htf, ltf, pair, pip, ctype="CLASSIC"):
     setup = find_setup(htf, pip, ctype=ctype)
     if setup is None:
@@ -1008,10 +1037,16 @@ def analyze(stream_label, htf_name, ltf_name, entry_model, htf, ltf, pair, pip, 
     bar = fn(ltf, setup, pip)
     if bar is None:
         return None
-    # LIVE: only signal if confirmation is on the latest LTF bars.
-    # First-match after C2 can be 40–50m old when cron is late — that is NOT a new signal.
+    # LIVE: confirmation must sit on the latest LTF bars (anti-stale first-match).
+    # If the global first match aged out, re-run the SAME entry model on a clip that
+    # only exposes post-C2 bars still inside the live tail — conditions unchanged.
     if not _bar_in_ltf_tail(ltf, bar, max_bars=3):
-        return None
+        ltf_clip = _clip_ltf_for_tail_entry(ltf, setup, max_bars=3)
+        if ltf_clip is None:
+            return None
+        bar = fn(ltf_clip, setup, pip)
+        if bar is None or not _bar_in_ltf_tail(ltf, bar, max_bars=3):
+            return None
 
     atr = float(bar["atr"]) if "atr" in bar and not pd.isna(bar.get("atr", np.nan)) else 0
     buf = max(1.5 * pip, 0.25 * atr if atr > 0 else 1.5 * pip)
@@ -1202,8 +1237,11 @@ def _core_levels(trade, tp1_state="Pending", tp2_state="Pending", sl_note=""):
     )
 
 
-def build_signal_message(sig, weekend_limit=False, already_ignited=False, age_min=0.0):
-    """PDF-style signal. Keeps dual WAT/UTC times + stream/model/session."""
+def build_signal_message(sig, weekend_limit=False, already_ignited=False, age_min=0.0, include_news=False):
+    """PDF-style signal. Keeps dual WAT/UTC times + stream/model/session.
+
+    Finnhub/FA removed — no news network on signal path.
+    """
     emoji = "🟢" if int(sig.get("direction", 1)) == 1 else "🔴"
     model = sig.get("entry_model", "PLAIN")
     if weekend_limit:
@@ -1221,15 +1259,6 @@ def build_signal_message(sig, weekend_limit=False, already_ignited=False, age_mi
         )
     else:
         status = "📌 Status: <b>ACTIVE</b> — Waiting for Entry"
-    try:
-        news = desk.news_label_for_signal(
-            sig.get("pair"),
-            sig.get("candle_time") or sig.get("c2_time"),
-            direction=sig.get("direction"),
-        )
-    except Exception:
-        news = ""
-    news_line = f"FA: <b>{news}</b>\n" if news else ""
     tid = sig.get("ticket_id") or ""
     tid_line = f"Ticket: <b>{tid}</b>\n" if tid else ""
     return (
@@ -1239,7 +1268,6 @@ def build_signal_message(sig, weekend_limit=False, already_ignited=False, age_mi
         f"<b>{sig.get('stream', 'CRT')}</b>\n"
         f"Model: <b>{model}</b> · Session: <b>{sig.get('session', '—')}</b>\n"
         f"C1 TF: <b>{str(sig.get('c1_tf', '')).upper()}</b> → Entry TF: <b>{sig.get('ltf', '')}</b>\n"
-        f"{news_line}"
         f"━━━━━━━━━━━━━━━━━━━\n\n"
         f"{_core_levels(sig, tp1_state='Pending', tp2_state='Pending')}\n"
         f"{format_dual_times(sig.get('c2_time'), sig.get('candle_time'))}\n\n"
@@ -1764,6 +1792,7 @@ def _pair_allowed(stream_label, pair):
 # ============================================================
 
 def main():
+    _t_engine0 = time.monotonic()
     print("=" * 70)
     print("TENSION CRT — single engine (no 3C)")
     print("Pairs:", " ".join(CORE_PAIRS))
@@ -2040,15 +2069,8 @@ def main():
                     published_setups.mark_sent(ledger_key)
                 except Exception as e:
                     print(f"  published_setups.mark_sent error: {e}")
-            try:
-                chart = render_setup_chart(ltf, sig)
-                if chart:
-                    desk.broadcast_photo(
-                        chart,
-                        caption=f"{sig.get('stream')} · {sig.get('side')} {sig.get('pair')}",
-                    )
-            except Exception as e:
-                print("chart send error:", e)
+            # Chart disabled — matplotlib not installed on runner; was pure latency
+            # if ever re-enabled: render_setup_chart + broadcast_photo only AFTER text send
 
             # Prefer a chat we actually sent to (CHAT_ID may not be in subscribers)
             primary = None
@@ -2142,7 +2164,14 @@ def main():
         print("process_commands (end) error:", e)
 
     save_state(state)
+    _elapsed = time.monotonic() - _t_engine0
     print("\nCRT PLAIN SCAN COMPLETE | pending:", len(state["pending"]))
+    print("=" * 70)
+    print("TENSION CRT EXECUTION REPORT")
+    print(f"Engine wall time: {_elapsed:.1f}s")
+    print("Notes: fetch ms logged per request; primary Telegram sent first;")
+    print("       FA/news not on critical signal path; tail entry recovery ON")
+    print("=" * 70)
 
 
 if __name__ == "__main__":
