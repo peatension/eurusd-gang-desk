@@ -49,277 +49,22 @@ SHEET_URL = os.getenv("SHEET_URL", "")
 # Master admin — ONLY secret ADMIN_ID (your Telegram numeric id)
 ADMIN_CHAT_ID = (os.getenv("ADMIN_ID") or "").strip()
 
-# --- Finnhub economic calendar (label only — never blocks signal) ---
-FINNHUB_API_KEY = os.getenv("FINNHUB_API_KEY") or os.getenv("FINNHUB_KEY") or ""
-NEWS_WINDOW_HOURS = 2
+# --- Finnhub / FA REMOVED from live path (latency) ---
+# Kept as no-op stubs so any old call sites never crash or network.
+FINNHUB_API_KEY = ""  # forced off
+NEWS_WINDOW_HOURS = 0
 _NEWS_CACHE = {"day": None, "events": []}
-
-_PAIR_CCY = {
-    "EUR/USD": ("EUR", "USD"),
-    "AUD/USD": ("AUD", "USD"),
-    "USD/CHF": ("USD", "CHF"),
-    "EUR/JPY": ("EUR", "JPY"),
-    "GBP/USD": ("GBP", "USD"),
-    "USD/JPY": ("USD", "JPY"),
-    "USD/CAD": ("USD", "CAD"),
-    "GBP/JPY": ("GBP", "JPY"),
-    "XAU/USD": ("USD",),
-}
-
-_NEWS_KEYWORDS = (
-    "non-farm", "nonfarm", "nfp", "cpi", "fomc", "interest rate", "rate decision",
-    "gdp", "unemployment", "jobless", "pce", "retail sales", "ppi", "payroll",
-    "employment", "inflation", "ecb", "boe", "boj", "rba", "snb", "fed ",
-)
 
 
 def _finnhub_calendar(day_str):
-    """Fetch economic calendar for one UTC day. Cached per process."""
-    global _NEWS_CACHE
-    if _NEWS_CACHE.get("day") == day_str and _NEWS_CACHE.get("events") is not None:
-        return _NEWS_CACHE["events"]
-    if not FINNHUB_API_KEY:
-        return []
-    try:
-        r = requests.get(
-            "https://finnhub.io/api/v1/calendar/economic",
-            params={"from": day_str, "to": day_str, "token": FINNHUB_API_KEY},
-            timeout=15,
-        )
-        data = r.json() if r.ok else {}
-        events = data.get("economicCalendar") or data.get("economic_calendar") or []
-        if not isinstance(events, list):
-            events = []
-        _NEWS_CACHE = {"day": day_str, "events": events}
-        return events
-    except Exception as e:
-        print("finnhub calendar error:", e)
-        return []
+    """DISABLED — always empty (no Finnhub network)."""
+    return []
 
 
-_COUNTRY_CCY = {
-    "US": "USD", "USA": "USD", "UNITED STATES": "USD",
-    "EU": "EUR", "EMU": "EUR", "EUR": "EUR",
-    "GB": "GBP", "UK": "GBP", "GBP": "GBP",
-    "JP": "JPY", "JPY": "JPY",
-    "AU": "AUD", "AUD": "AUD",
-    "CA": "CAD", "CAD": "CAD",
-    "CH": "CHF", "CHF": "CHF",
-    "NZ": "NZD", "NZD": "NZD",
-}
 
-# Events where higher actual vs estimate generally supports the currency
-_STRENGTH_IF_HIGHER = (
-    "cpi", "inflation", "pce", "ppi", "gdp", "retail", "nfp", "non-farm", "nonfarm",
-    "payroll", "employment", "ism", "pmi", "interest rate", "rate decision",
-    "federal funds", "fomc",
-)
-# Events where higher actual generally weakens the currency
-_WEAKNESS_IF_HIGHER = (
-    "unemployment", "jobless", "claims",
-)
-
-
-def _parse_num(x):
-    if x is None or x == "":
-        return None
-    try:
-        s = str(x).replace("%", "").replace(",", "").strip()
-        if s in ("", "None", "null"):
-            return None
-        return float(s)
-    except Exception:
-        return None
-
-
-def _event_ccy_and_surprise(ev):
-    """Return (currency, surprise_score) or (None, 0).
-    surprise_score >0 = data favors that currency strength."""
-    country = str(ev.get("country") or ev.get("currency") or "").upper()
-    ccy = _COUNTRY_CCY.get(country, country if len(country) == 3 else "")
-    event = str(ev.get("event") or ev.get("name") or "").lower()
-    actual = _parse_num(ev.get("actual"))
-    estimate = _parse_num(ev.get("estimate") or ev.get("consensus"))
-    if actual is None or estimate is None or not ccy:
-        return ccy or None, 0.0
-    diff = actual - estimate
-    if abs(diff) < 1e-12:
-        return ccy, 0.0
-    if any(k in event for k in _WEAKNESS_IF_HIGHER):
-        # higher unemployment → weaker currency
-        return ccy, -1.0 if diff > 0 else 1.0
-    if any(k in event for k in _STRENGTH_IF_HIGHER):
-        return ccy, 1.0 if diff > 0 else -1.0
-    # default: treat beat as mild positive for that economy
-    return ccy, 0.5 if diff > 0 else -0.5
-
-
-def _pair_fa_bias(pair, events, when_ts, lookback_hours=36):
-    """Net FA bias for the pair from recent surprises.
-    Returns +1 bullish pair, -1 bearish pair, 0 neutral/unknown."""
-    parts = str(pair).replace("-", "/").split("/")
-    if len(parts) != 2:
-        # XAU/USD → quote USD only
-        if "XAU" in str(pair).upper():
-            base, quote = "XAU", "USD"
-        else:
-            return 0
-    else:
-        base, quote = parts[0].upper(), parts[1].upper()
-
-    score = 0.0
-    for ev in events:
-        try:
-            tstr = ev.get("time") or ev.get("date") or ""
-            try:
-                et = pd.Timestamp(str(tstr).replace("T", " ").replace("Z", "")[:19])
-                age_h = (when_ts - et).total_seconds() / 3600.0
-            except Exception:
-                age_h = 0.0
-            # only recent prints (past), not far future
-            if age_h < -2 or age_h > lookback_hours:
-                continue
-            impact = str(ev.get("impact") or ev.get("importance") or "").lower()
-            el = str(ev.get("event") or "").lower()
-            if impact not in ("high", "3", "major") and not any(k in el for k in _NEWS_KEYWORDS):
-                continue
-            ccy, sur = _event_ccy_and_surprise(ev)
-            if not ccy or abs(sur) < 1e-12:
-                continue
-            # pair bias: base up = bullish; quote up = bearish
-            if ccy == base:
-                score += sur
-            elif ccy == quote:
-                score -= sur
-            elif base == "XAU" and ccy == "USD":
-                # stronger USD → bearish gold
-                score -= sur
-        except Exception:
-            continue
-    if score > 0.5:
-        return 1
-    if score < -0.5:
-        return -1
-    return 0
-
-
-def news_label_for_signal(pair, when=None, window_hours=NEWS_WINDOW_HOURS, direction=None):
-    """
-    LABEL ONLY — never blocks CRT/3C.
-
-    Returns a short string for the signal card:
-      - nearby high-impact event names
-      - double-standard line when CRT direction vs FA bias disagree/agree
-
-    direction: 1 buy / -1 sell / None
-    """
-    if not FINNHUB_API_KEY:
-        return ""
-    try:
-        when_ts = pd.Timestamp(when) if when is not None else pd.Timestamp.utcnow()
-        if when_ts.tzinfo is not None:
-            when_ts = when_ts.tz_convert("UTC").tz_localize(None)
-        else:
-            when_ts = pd.Timestamp(when_ts)
-    except Exception:
-        when_ts = pd.Timestamp.utcnow().tz_localize(None)
-
-    day = when_ts.strftime("%Y-%m-%d")
-    events = list(_finnhub_calendar(day))
-    try:
-        # bias needs a bit of history — pull yesterday too
-        events += _finnhub_calendar((when_ts - pd.Timedelta(days=1)).strftime("%Y-%m-%d"))
-        if when_ts.hour >= 22:
-            events += _finnhub_calendar((when_ts + pd.Timedelta(days=1)).strftime("%Y-%m-%d"))
-    except Exception:
-        pass
-
-    ccys = set(_PAIR_CCY.get(pair, ()))
-    if not ccys:
-        base = pair.replace("-", "/").split("/")
-        ccys = set(base)
-
-    hits = []
-    for ev in events:
-        try:
-            impact = str(ev.get("impact") or ev.get("importance") or "").lower()
-            country = str(ev.get("country") or ev.get("currency") or "").upper()
-            event = str(ev.get("event") or ev.get("name") or "")
-            tstr = ev.get("time") or ev.get("date") or ""
-            country_ccy = _COUNTRY_CCY.get(country, country if len(country) == 3 else "")
-
-            if impact not in ("high", "3", "major"):
-                el = event.lower()
-                if not any(k in el for k in _NEWS_KEYWORDS):
-                    continue
-            else:
-                el = event.lower()
-
-            if country_ccy and country_ccy not in ccys and not any(c in country for c in ccys):
-                if "USD" not in ccys or country_ccy not in ("USD", ""):
-                    if not any(k in el for k in ("nfp", "non-farm", "fomc", "cpi")):
-                        continue
-
-            try:
-                et = pd.Timestamp(str(tstr).replace("T", " ").replace("Z", "")[:19])
-                delta_h = abs((et - when_ts).total_seconds()) / 3600.0
-            except Exception:
-                delta_h = 0.0
-
-            if delta_h > float(window_hours) and impact in ("high", "3", "major"):
-                if delta_h > 6:
-                    continue
-
-            short = event.strip()
-            for a, b in (
-                ("Non-Farm Payrolls", "NFP"),
-                ("Nonfarm Payroll", "NFP"),
-                ("Consumer Price Index", "CPI"),
-                ("Interest Rate Decision", "Rate Decision"),
-                ("Federal Funds Rate", "FOMC"),
-            ):
-                if a.lower() in short.lower():
-                    short = b
-                    break
-            if len(short) > 28:
-                short = short[:26] + "…"
-            if delta_h <= window_hours:
-                hits.append(f"{short} ({delta_h:.0f}h)")
-            else:
-                hits.append(short)
-        except Exception:
-            continue
-
-    seen, near = set(), []
-    for h in hits:
-        if h not in seen:
-            seen.add(h)
-            near.append(h)
-    near_s = " · ".join(near[:3]) if near else ""
-
-    # --- Double standard (label only) ---
-    ds = ""
-    try:
-        d = int(direction) if direction is not None else 0
-    except Exception:
-        d = 0
-    if d in (1, -1):
-        fa = _pair_fa_bias(pair, events, when_ts)
-        crt_side = "bullish" if d == 1 else "bearish"
-        if fa == 0:
-            ds = f"Double standard: CRT {crt_side} · FA neutral / unclear"
-        elif fa == d:
-            fa_side = "bullish" if fa == 1 else "bearish"
-            ds = f"Double standard aligned — FA bias {fa_side}"
-        else:
-            fa_side = "bullish" if fa == 1 else "bearish"
-            ds = (
-                f"Double standard compromised — CRT {crt_side} · "
-                f"fundamental bias is {fa_side}"
-            )
-
-    parts = [p for p in (ds, near_s) if p]
-    return " | ".join(parts)
+def news_label_for_signal(pair, when=None, window_hours=None, direction=None):
+    """DISABLED — FA/Finnhub removed. Always returns empty string."""
+    return ""
 
 
 STATE_FILE = "last_alert_state_crt.json"
@@ -882,20 +627,27 @@ def send_telegram_to(chat_id, text, reply_markup=None):
 
 def broadcast(text, pair=None):
     """Send to all subscribers. Returns message_id from CHAT_ID for edits.
+    Primary chat is sent first so the desk alert is not delayed by fan-out.
     pair → attaches TradingView button block under the message."""
     subs = load_subscribers()
     if not subs:
         print("No subscribers.")
         return None
 
-    primary = str(CHAT_ID) if CHAT_ID else subs[0]
+    primary = str(CHAT_ID) if CHAT_ID else str(subs[0])
     primary_mid = None
     kb = tv_inline_keyboard(pair) if pair else None
-    for cid in subs:
+    # Primary first — critical path
+    ordered = [primary] + [str(c) for c in subs if str(c) != primary]
+    seen = set()
+    for cid in ordered:
+        if cid in seen:
+            continue
+        seen.add(cid)
         mid = send_telegram_to(cid, text, reply_markup=kb)
-        if str(cid) == primary and mid:
+        if cid == primary and mid:
             primary_mid = mid
-        time.sleep(0.05)
+        time.sleep(0.03)
     return primary_mid
 
 
@@ -939,6 +691,7 @@ def edit_telegram(message_id, text, chat_id=None, pair=None):
 
 def broadcast_message_ids(text, pair=None):
     """Send to all subscribers. Returns {chat_id: message_id} for multi-chat edits.
+    Primary chat is always sent first (critical alert path).
     pair → TradingView button block under each message."""
     subs = load_subscribers()
     if not subs:
@@ -946,11 +699,17 @@ def broadcast_message_ids(text, pair=None):
         return {}
     ids = {}
     kb = tv_inline_keyboard(pair) if pair else None
-    for cid in subs:
+    primary = str(CHAT_ID) if CHAT_ID else str(subs[0])
+    ordered = [primary] + [str(c) for c in subs if str(c) != primary]
+    seen = set()
+    for cid in ordered:
+        if cid in seen:
+            continue
+        seen.add(cid)
         mid = send_telegram_to(cid, text, reply_markup=kb)
         if mid is not None:
             ids[str(cid)] = mid
-        time.sleep(0.05)
+        time.sleep(0.03)
     return ids
 
 
@@ -1496,8 +1255,21 @@ def format_times(dt_like):
 # DATA
 # ============================================================
 
+# Reused HTTP session — cuts TLS handshake cost on sequential TF fetches
+_TD_SESSION = None
+
+
+def _td_session():
+    global _TD_SESSION
+    if _TD_SESSION is None:
+        _TD_SESSION = requests.Session()
+    return _TD_SESSION
+
+
 def fetch(symbol, interval, outputsize=500, retries=3):
-    """Fetch OHLCV. Rotates TWELVE_DATA_KEYS on daily empty / hard limit."""
+    """Fetch OHLCV. Rotates TWELVE_DATA_KEYS on daily empty / hard limit.
+    Logs request duration; reuses HTTP session; per-key pacing preserved.
+    """
     global _td_key_i
     if not TWELVE_DATA_KEYS:
         print("Missing TWELVE_DATA_KEY or TWELVE_DATA_KEYS")
@@ -1505,6 +1277,7 @@ def fetch(symbol, interval, outputsize=500, retries=3):
     url = "https://api.twelvedata.com/time_series"
     n_keys = len(TWELVE_DATA_KEYS)
     attempts = max(retries, n_keys)
+    t0 = time.monotonic()
     for attempt in range(attempts):
         apikey = TWELVE_DATA_KEYS[_td_key_i % n_keys]
         params = {
@@ -1523,7 +1296,8 @@ def fetch(symbol, interval, outputsize=500, retries=3):
             if last_mono is not None and now_mono - last_mono < TD_KEY_MIN_INTERVAL_SEC:
                 time.sleep(TD_KEY_MIN_INTERVAL_SEC - (now_mono - last_mono))
             _td_last_request_at[apikey] = time.monotonic()
-            data = requests.get(url, params=params, timeout=30).json()
+            resp = _td_session().get(url, params=params, timeout=20)
+            data = resp.json()
             if "values" in data:
                 df = pd.DataFrame(data["values"])
                 df["datetime"] = pd.to_datetime(df["datetime"], utc=True)
@@ -1535,6 +1309,8 @@ def fetch(symbol, interval, outputsize=500, retries=3):
                 df = df[df["datetime"] <= now_utc + pd.Timedelta(minutes=2)].reset_index(drop=True)
                 if len(df) < 3:
                     return None
+                dt_ms = (time.monotonic() - t0) * 1000.0
+                print(f"  fetch {symbol} {interval}: {len(df)} bars in {dt_ms:.0f}ms (key {_td_key_i + 1}/{n_keys})")
                 return df
             msg = str(data).lower()
             if "run out of api credits for the day" in msg or "api credits for the day" in msg:
@@ -1549,10 +1325,9 @@ def fetch(symbol, interval, outputsize=500, retries=3):
                     return None
                 continue
             if data.get("code") == 429 or "credits" in msg or "limit" in msg:
-                wait = 20 + attempt * 15
+                wait = min(20 + attempt * 10, 45)
                 print(f"Rate limit {symbol} {interval}, wait {wait}s...")
                 time.sleep(wait)
-                # soft rotate after repeated 429
                 if attempt >= 1 and n_keys > 1:
                     _td_key_i = (_td_key_i + 1) % n_keys
                 continue
@@ -1560,7 +1335,7 @@ def fetch(symbol, interval, outputsize=500, retries=3):
             return None
         except Exception as e:
             print(f"Fetch error {symbol} {interval}:", e)
-            time.sleep(8)
+            time.sleep(min(4 + attempt * 2, 10))
     return None
 
 
@@ -2342,15 +2117,7 @@ def build_signal_message(sig, weekend_limit=False, already_ignited=False, age_mi
         )
     else:
         status = "📌 Status: <b>ACTIVE</b> — Waiting for Entry"
-    try:
-        news = news_label_for_signal(
-            sig.get("pair"),
-            sig.get("candle_time") or sig.get("c2_time"),
-            direction=sig.get("direction"),
-        )
-    except Exception:
-        news = ""
-    news_line = f"FA: <b>{news}</b>\n" if news else ""
+    news_line = ""
     tid = sig.get("ticket_id") or ""
     tid_line = f"Ticket: <b>{tid}</b>\n" if tid else ""
     return (
