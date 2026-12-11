@@ -1266,11 +1266,11 @@
     "setup_core:XAU/USD|-1|2026-12-11 17:00": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-11 17:00:00|-1|PLAIN|entry:3720974"
   },
   "pending": [],
-  "weekly_report_id": "2026-W49",
+  "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-11T21:00:41.269612+00:00",
+  "last_scan_utc": "2026-12-11T21:06:16.207348+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
