@@ -1,12 +1,14 @@
 name: CRT Engine
 
 # External cron → workflow_dispatch only (no GitHub schedule overlap)
-# Recommended external cron: */2 7-21 * * 1-5
+# Recommended external cron (cron-job.org): */2 7-21 * * 1-5
+# (every 2 min, London→NY window WAT). Do NOT also enable a GitHub schedule.
 on:
   workflow_dispatch:
 
 concurrency:
   group: tension-crt
+  # false = never kill a scan mid-run (state/pending must finish commit)
   cancel-in-progress: false
 
 permissions:
