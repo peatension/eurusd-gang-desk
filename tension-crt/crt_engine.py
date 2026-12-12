@@ -1755,28 +1755,57 @@ def yearly_bounds(state, now=None):
     return f"Y{year}", t0, t1
 
 
+def _claim_report(state, key, pid):
+    """Claim report id + persist BEFORE broadcast so overlapping cron cannot triple-send."""
+    if state.get(key) == pid:
+        return False
+    state[key] = pid
+    save_state(state)
+    return True
+
+
+def _is_first_weekday_of_month(w):
+    """True on the first Mon–Fri of the calendar month (WAT date)."""
+    if w.weekday() > 4:  # Sat/Sun
+        return False
+    # Walk back: if any earlier day this month was Mon–Fri, we are not first
+    d = w.day
+    for back in range(1, d):
+        prev = w.date() - timedelta(days=back)
+        if prev.month != w.month:
+            break
+        if prev.weekday() <= 4:
+            return False
+    return True
+
+
 def maybe_send_reports(state):
+    """Auto performance cards. Claim+save before Telegram to stop multi-cron duplicates."""
     w = wat_now()
-    if w.weekday() == 4 and in_wat_send_window(22, 0):  # Friday after NY close (WAT)
+
+    # WEEKLY — Friday after NY close (22:00 WAT window)
+    if w.weekday() == 4 and in_wat_send_window(22, 0):
         pid, t0, t1 = weekly_bounds()
-        if state.get("weekly_report_id") != pid:
+        if _claim_report(state, "weekly_report_id", pid):
             trades = _crt_outcomes_between(t0, t1)
             desk.broadcast(build_report("WEEKLY PERFORMANCE", pid, t0, t1, trades))
-            state["weekly_report_id"] = pid
             print(f"Weekly report SENT {pid} n={len(trades)}")
-    if w.day == 1 and in_wat_send_window(6, 0):
+
+    # MONTHLY — first trading weekday of month @ 07:00 WAT (matches cron 7–21)
+    # Was day==1 @ 06:00 which never fired (cron starts 7; 1st can be weekend).
+    if _is_first_weekday_of_month(w) and in_wat_send_window(7, 0):
         pid, t0, t1 = monthly_bounds()
-        if state.get("monthly_report_id") != pid:
+        if _claim_report(state, "monthly_report_id", pid):
             trades = _crt_outcomes_between(t0, t1)
             desk.broadcast(build_report("MONTHLY PERFORMANCE", pid, t0, t1, trades))
-            state["monthly_report_id"] = pid
             print(f"Monthly report SENT {pid} n={len(trades)}")
-    if w.month == 1 and w.day == 1 and in_wat_send_window(0, 0):
+
+    # YEARLY — 1 Jan @ 07:00 WAT (same cron-friendly hour)
+    if w.month == 1 and w.day == 1 and in_wat_send_window(7, 0):
         pid, t0, t1 = yearly_bounds(state)
-        if state.get("yearly_report_id") != pid:
+        if _claim_report(state, "yearly_report_id", pid):
             trades = _crt_outcomes_between(t0, t1)
             desk.broadcast(build_report("YEARLY PERFORMANCE", pid, t0, t1, trades))
-            state["yearly_report_id"] = pid
             print(f"Yearly report SENT {pid} n={len(trades)}")
 
 
