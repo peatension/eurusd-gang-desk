@@ -2,13 +2,13 @@ name: CRT Engine
 
 # External cron → workflow_dispatch only (no GitHub schedule overlap)
 # Recommended external cron (cron-job.org): */2 7-21 * * 1-5
-# (every 2 min, London→NY window WAT). Do NOT also enable a GitHub schedule.
+# Timezone: Africa/Lagos (WAT). Do NOT also enable a GitHub schedule.
 on:
   workflow_dispatch:
 
 concurrency:
   group: tension-crt
-  # false = never kill a scan mid-run (state/pending must finish commit)
+  # false = never kill a scan mid-run (state/pending must finish)
   cancel-in-progress: false
 
 permissions:
@@ -47,11 +47,16 @@ jobs:
           ADMIN_ID: ${{ secrets.ADMIN_ID }}
         run: python crt_engine.py
 
+      # Scan already finished above. Never fail the job only because
+      # another */2 run pushed state first (non-fast-forward).
       - name: Commit state
         working-directory: .
+        continue-on-error: true
         run: |
+          set -e
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add \
             tension-crt/last_alert_state_crt.json \
             tension-crt/subscribers.json \
@@ -59,9 +64,25 @@ jobs:
             tension-crt/ticket_seq.json \
             tension-crt/telegram_offset.json \
             2>/dev/null || true
+
           if git diff --cached --quiet; then
             echo "No state changes to commit."
-          else
-            git commit -m "chore(crt): persist tension-crt state [skip ci]"
-            git push
+            exit 0
           fi
+
+          git commit -m "chore(crt): persist tension-crt state [skip ci]"
+
+          # Race-safe push: another run may have committed in the last 1–2 min
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            echo "push attempt $i failed — retry in 3s"
+            sleep 3
+            git fetch origin main
+            git rebase origin/main || {
+              echo "rebase conflict — abort"
+              git rebase --abort || true
+              exit 0
+            }
+          done
+          echo "WARNING: could not push state after retries"
+          exit 0
