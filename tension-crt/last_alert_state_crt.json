@@ -1344,17 +1344,17 @@
       "entry_model": "TS",
       "candle_key": "CRT 4H\u219215m DOUBLE_PURGE TS|USD/JPY|2026-12-15 00:00:00|-1|TS",
       "setup_uid": "USD/JPY|-1|2026-12-15 00:00|161.95415|161.76679",
-      "status": "ACTIVE",
-      "tp1_hit": false,
+      "status": "TP1_HIT",
+      "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-15 07:15:00"
+      "last_checked_time": "2026-12-15 07:30:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-15T07:46:19.530747+00:00",
+  "last_scan_utc": "2026-12-15T07:50:24.068086+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
