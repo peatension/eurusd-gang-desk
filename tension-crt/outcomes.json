@@ -2614,5 +2614,29 @@
     "c1_tf": "4h",
     "ltf": "30min",
     "entry_model": "TS"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0110",
+    "stream": "CRT 4H\u219215m DOUBLE_PURGE TS",
+    "pair": "USD/JPY",
+    "side": "SELL",
+    "direction": -1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-15 12:00:00",
+    "entry": 161.95415,
+    "stop": 161.96914999999998,
+    "tp1": 161.86047,
+    "tp2": 161.76679,
+    "rr1": 6.245333333339427,
+    "rr2": 12.490666666678854,
+    "candle_time": "2026-12-15 07:15:00",
+    "signal_sent": "2026-12-15T07:34:20.101702+00:00",
+    "session": "London",
+    "tp1_hit": true,
+    "c1_tf": "4h",
+    "ltf": "15min",
+    "entry_model": "TS"
   }
 ]
