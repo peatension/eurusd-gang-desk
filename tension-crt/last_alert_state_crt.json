@@ -1350,14 +1350,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-15 08:15:00"
+      "last_checked_time": "2026-12-15 08:30:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-15T08:46:29.914579+00:00",
+  "last_scan_utc": "2026-12-15T08:50:26.118072+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
