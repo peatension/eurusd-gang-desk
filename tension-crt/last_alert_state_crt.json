@@ -1349,8 +1349,8 @@
     "setup_entry:GBP/USD|-1|2026-12-15 16:00|1.28449|1.28243|entry:128449": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-15 16:00:00|-1|PLAIN|entry:128449",
     "setup_core:GBP/USD|-1|2026-12-15 16:00": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-15 16:00:00|-1|PLAIN|entry:128449",
     "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-12-15 18:00|BRK|entry:107761": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-15 18:00:00|-1|BRK|entry:107761",
-    "setup_entry:EUR/USD|-1|2026-12-15 18:00|1.07761|1.07600|entry:107761": "CRT 1H\u21925m TSQ TS|EUR/USD|2026-12-15 18:00:00|-1|TS|entry:107761",
-    "setup_core:EUR/USD|-1|2026-12-15 18:00": "CRT 1H\u21925m TSQ TS|EUR/USD|2026-12-15 18:00:00|-1|TS|entry:107761",
+    "setup_entry:EUR/USD|-1|2026-12-15 18:00|1.07761|1.07600|entry:107761": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-15 18:00:00|-1|PLAIN|entry:107761",
+    "setup_core:EUR/USD|-1|2026-12-15 18:00": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-15 18:00:00|-1|PLAIN|entry:107761",
     "fired:CRT 1H\u21925m TSQ PLAIN|EUR/USD|-1|2026-12-15 18:00|PLAIN|entry:107761": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-15 18:00:00|-1|PLAIN|entry:107761",
     "fired:CRT 1H\u21925m TSQ TS|EUR/USD|-1|2026-12-15 18:00|TS|entry:107761": "CRT 1H\u21925m TSQ TS|EUR/USD|2026-12-15 18:00:00|-1|TS|entry:107761",
     "fired:CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|1|2026-12-15 18:00|PLAIN|entry:161695": "CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|2026-12-15 18:00:00|1|PLAIN|entry:161695",
@@ -1395,17 +1395,17 @@
       "entry_model": "BRK",
       "candle_key": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-15 18:00:00|-1|BRK",
       "setup_uid": "EUR/USD|-1|2026-12-15 18:00|1.07761|1.07600",
-      "status": "ACTIVE",
-      "tp1_hit": false,
+      "status": "TP1_HIT",
+      "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-15 18:55:00"
+      "last_checked_time": "2026-12-15 19:00:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-15T19:08:34.247703+00:00",
+  "last_scan_utc": "2026-12-15T19:11:21.383200+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
