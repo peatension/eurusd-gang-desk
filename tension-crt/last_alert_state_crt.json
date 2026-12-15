@@ -1397,15 +1397,15 @@
       "setup_uid": "EUR/USD|-1|2026-12-15 18:00|1.07761|1.07600",
       "status": "ACTIVE",
       "tp1_hit": false,
-      "last_checked_index": 497,
-      "last_checked_time": "2026-12-15 18:45:00"
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-15 18:55:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-15T19:02:13.341171+00:00",
+  "last_scan_utc": "2026-12-15T19:05:24.510658+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
