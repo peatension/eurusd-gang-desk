@@ -437,16 +437,16 @@ def signal_blocked(state, sig, pip):
 
 
 def _ltf_max_age_min(ltf_name):
-    """Wall-clock cap after tail-bar check. ~2 LTF bars of jitter for cron.
-    Entry must ALSO sit on last 3 closed LTF bars (_bar_in_ltf_tail).
+    """Wall-clock cap after tail-bar check. Wider window (user 2026-12-15).
+    Entry must ALSO sit on last 4 closed LTF bars (_bar_in_ltf_tail).
     """
     limits = {
-        "1min": 4,
-        "5min": 12,    # 2×5m + 2m slack
-        "15min": 22,   # ~1 bar + slack (was 50 → 40–50m spam)
-        "30min": 40,
-        "1h": 80,
-        "4h": 160,
+        "1min": 8,
+        "5min": 20,    # user: 20m (was 12)
+        "15min": 30,   # user: 30m (was 22)
+        "30min": 50,   # user: 50m (was 40)
+        "1h": 120,
+        "4h": 240,
         "1day": 900,
         "1week": 5000,
     }
@@ -689,9 +689,9 @@ def find_setup(htf, pip, ctype="CLASSIC"):
 
 
 
-def _bar_in_ltf_tail(ltf, bar, max_bars=3):
+def _bar_in_ltf_tail(ltf, bar, max_bars=4):
     """Live only: entry must be among last max_bars closed LTF bars.
-    Blocks rediscovering first-match after C2 that is 40–50m old.
+    Blocks rediscovering very old first-match after C2 (tail=4 bars, ages 20/30/50).
     """
     if ltf is None or bar is None or len(ltf) < 1:
         return False
@@ -1001,7 +1001,7 @@ ENTRY_FN = {
 }
 
 
-def _clip_ltf_for_tail_entry(ltf, setup, max_bars=3):
+def _clip_ltf_for_tail_entry(ltf, setup, max_bars=4):
     """Keep full history up to C2 + only the last max_bars closed LTF bars after C2.
 
     Used when the global first-match entry aged out of the live tail. Re-running the
@@ -1040,12 +1040,12 @@ def analyze(stream_label, htf_name, ltf_name, entry_model, htf, ltf, pair, pip, 
     # LIVE: confirmation must sit on the latest LTF bars (anti-stale first-match).
     # If the global first match aged out, re-run the SAME entry model on a clip that
     # only exposes post-C2 bars still inside the live tail — conditions unchanged.
-    if not _bar_in_ltf_tail(ltf, bar, max_bars=3):
-        ltf_clip = _clip_ltf_for_tail_entry(ltf, setup, max_bars=3)
+    if not _bar_in_ltf_tail(ltf, bar, max_bars=4):
+        ltf_clip = _clip_ltf_for_tail_entry(ltf, setup, max_bars=4)
         if ltf_clip is None:
             return None
         bar = fn(ltf_clip, setup, pip)
-        if bar is None or not _bar_in_ltf_tail(ltf, bar, max_bars=3):
+        if bar is None or not _bar_in_ltf_tail(ltf, bar, max_bars=4):
             return None
 
     atr = float(bar["atr"]) if "atr" in bar and not pd.isna(bar.get("atr", np.nan)) else 0
