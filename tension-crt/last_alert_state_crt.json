@@ -1390,8 +1390,9 @@
     "fired:CRT 1H\u21925m TSQ TS|EUR/USD|-1|2026-12-16 13:00|TS|entry:107105": "CRT 1H\u21925m TSQ TS|EUR/USD|2026-12-16 13:00:00|-1|TS|entry:107105",
     "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-12-16 13:00|BRK|entry:107105": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-16 13:00:00|-1|BRK|entry:107105",
     "fired:CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|1|2026-12-16 16:00|PLAIN|entry:3619043": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-16 16:00:00|1|PLAIN|entry:3619043",
-    "setup_entry:XAU/USD|1|2026-12-16 16:00|3647.90226|3619.04315|entry:3619043": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-16 16:00:00|1|PLAIN|entry:3619043",
-    "setup_core:XAU/USD|1|2026-12-16 16:00": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-16 16:00:00|1|PLAIN|entry:3619043"
+    "setup_entry:XAU/USD|1|2026-12-16 16:00|3647.90226|3619.04315|entry:3619043": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-16 16:00:00|1|PLAIN|entry:3619043",
+    "setup_core:XAU/USD|1|2026-12-16 16:00": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-16 16:00:00|1|PLAIN|entry:3619043",
+    "fired:CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|1|2026-12-16 16:00|PLAIN|entry:3619043": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-16 16:00:00|1|PLAIN|entry:3619043"
   },
   "pending": [
     {
@@ -1433,15 +1434,15 @@
       "setup_uid": "XAU/USD|1|2026-12-16 16:00|3647.90226|3619.04315",
       "status": "ACTIVE",
       "tp1_hit": false,
-      "last_checked_index": 497,
-      "last_checked_time": "2026-12-16 16:45:00"
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-16 16:55:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-16T17:02:10.693813+00:00",
+  "last_scan_utc": "2026-12-16T17:05:26.782592+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
