@@ -1385,15 +1385,16 @@
     "setup_entry:USD/JPY|1|2026-12-16 12:00|162.14617|161.94984|entry:161950": "CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|2026-12-16 12:00:00|1|PLAIN|entry:161950",
     "setup_core:USD/JPY|1|2026-12-16 12:00": "CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|2026-12-16 12:00:00|1|PLAIN|entry:161950",
     "fired:CRT 1H\u21925m TSQ PLAIN|EUR/USD|-1|2026-12-16 13:00|PLAIN|entry:107105": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-16 13:00:00|-1|PLAIN|entry:107105",
-    "setup_entry:EUR/USD|-1|2026-12-16 13:00|1.07105|1.06934|entry:107105": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-16 13:00:00|-1|PLAIN|entry:107105",
-    "setup_core:EUR/USD|-1|2026-12-16 13:00": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-16 13:00:00|-1|PLAIN|entry:107105"
+    "setup_entry:EUR/USD|-1|2026-12-16 13:00|1.07105|1.06934|entry:107105": "CRT 1H\u21925m TSQ TS|EUR/USD|2026-12-16 13:00:00|-1|TS|entry:107105",
+    "setup_core:EUR/USD|-1|2026-12-16 13:00": "CRT 1H\u21925m TSQ TS|EUR/USD|2026-12-16 13:00:00|-1|TS|entry:107105",
+    "fired:CRT 1H\u21925m TSQ TS|EUR/USD|-1|2026-12-16 13:00|TS|entry:107105": "CRT 1H\u21925m TSQ TS|EUR/USD|2026-12-16 13:00:00|-1|TS|entry:107105"
   },
   "pending": [],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-16T14:02:14.438795+00:00",
+  "last_scan_utc": "2026-12-16T14:05:05.542287+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
