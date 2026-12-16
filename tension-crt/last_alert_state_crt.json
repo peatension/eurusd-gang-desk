@@ -1435,14 +1435,14 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-16 18:15:00"
+      "last_checked_time": "2026-12-16 18:20:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-16T18:26:27.627194+00:00",
+  "last_scan_utc": "2026-12-16T18:29:20.535524+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
