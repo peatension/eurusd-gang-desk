@@ -1444,5 +1444,8 @@
   "strategy_start": "2026-11-15",
   "last_scan_utc": "2026-12-16T20:57:44.546029+00:00",
   "last_scan_ok": true,
-  "scan_fail_streak": 0
+  "scan_fail_streak": 0,
+  "last_update_id": 367135437,
+  "cmd_guard": {},
+  "risk_wait": {}
 }
