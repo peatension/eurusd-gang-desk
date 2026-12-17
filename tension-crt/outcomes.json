@@ -2734,5 +2734,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0115",
+    "stream": "CRT 1H\u21925m TWO_CANDLE PLAIN",
+    "pair": "USD/JPY",
+    "side": "BUY",
+    "direction": 1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-17 12:15:00",
+    "entry": 161.92866,
+    "stop": 161.88177000000002,
+    "tp1": 162.060515,
+    "tp2": 162.19237,
+    "rr1": 2.8120068244834333,
+    "rr2": 5.624013648966867,
+    "candle_time": "2026-12-17 10:50:00",
+    "signal_sent": "2026-12-17T11:02:11.227456+00:00",
+    "session": "London",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "PLAIN"
   }
 ]
