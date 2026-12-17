@@ -2662,5 +2662,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "BRK"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0112",
+    "stream": "CRT 1H\u21925m CLASSIC PLAIN",
+    "pair": "XAU/USD",
+    "side": "BUY",
+    "direction": 1,
+    "status": "WIN",
+    "result_r": 4.491058678240365,
+    "exit_time": "2026-12-16 20:00:00",
+    "entry": 3619.04315,
+    "stop": 3612.6172464285714,
+    "tp1": 3633.472705,
+    "tp2": 3647.90226,
+    "rr1": 2.2455293391202176,
+    "rr2": 4.491058678240365,
+    "candle_time": "2026-12-16 16:45:00",
+    "signal_sent": "2026-12-16T17:02:08.327709+00:00",
+    "session": "New York",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "PLAIN"
   }
 ]
