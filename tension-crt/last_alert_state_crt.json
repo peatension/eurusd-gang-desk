@@ -1500,14 +1500,15 @@
     "fired:CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|1|2026-12-18 10:00|PLAIN|entry:3647914": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-18 10:00:00|1|PLAIN|entry:3647914",
     "fired:CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|-1|2026-12-18 10:00|PLAIN|entry:161518": "CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|2026-12-18 10:00:00|-1|PLAIN|entry:161518",
     "setup_entry:USD/JPY|-1|2026-12-18 10:00|161.51821|161.11726|entry:161518": "CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|2026-12-18 10:00:00|-1|PLAIN|entry:161518",
-    "setup_core:USD/JPY|-1|2026-12-18 10:00": "CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|2026-12-18 10:00:00|-1|PLAIN|entry:161518"
+    "setup_core:USD/JPY|-1|2026-12-18 10:00": "CRT 1H\u21925m TWO_CANDLE PLAIN|USD/JPY|2026-12-18 10:00:00|-1|PLAIN|entry:161518",
+    "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-12-18 10:00|BRK|entry:107271": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-18 10:00:00|-1|BRK|entry:107271"
   },
   "pending": [],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-18T11:26:29.336770+00:00",
+  "last_scan_utc": "2026-12-18T11:29:25.319906+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135437,
