@@ -1489,14 +1489,15 @@
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-12-18 07:00|PLAIN|entry:127955": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-18 07:00:00|-1|PLAIN|entry:127955",
     "fired:CRT 1H\u21925m TSQ PLAIN|EUR/USD|1|2026-12-18 08:00|PLAIN|entry:107144": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-18 08:00:00|1|PLAIN|entry:107144",
     "setup_entry:EUR/USD|1|2026-12-18 08:00|1.07415|1.07144|entry:107144": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-18 08:00:00|1|PLAIN|entry:107144",
-    "setup_core:EUR/USD|1|2026-12-18 08:00": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-18 08:00:00|1|PLAIN|entry:107144"
+    "setup_core:EUR/USD|1|2026-12-18 08:00": "CRT 1H\u21925m TSQ PLAIN|EUR/USD|2026-12-18 08:00:00|1|PLAIN|entry:107144",
+    "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|1|2026-12-18 08:00|BRK|entry:107144": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-18 08:00:00|1|BRK|entry:107144"
   },
   "pending": [],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-18T09:56:30.294049+00:00",
+  "last_scan_utc": "2026-12-18T09:59:11.902539+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135437,
