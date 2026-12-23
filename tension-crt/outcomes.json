@@ -2926,5 +2926,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0123",
+    "stream": "CRT 1H\u21925m TSQ PLAIN",
+    "pair": "EUR/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-23 17:45:00",
+    "entry": 1.06743,
+    "stop": 1.0677400000000001,
+    "tp1": 1.066875,
+    "tp2": 1.06632,
+    "rr1": 1.790322580645242,
+    "rr2": 3.580645161290484,
+    "candle_time": "2026-12-23 16:45:00",
+    "signal_sent": "2026-12-23T17:02:02.545384+00:00",
+    "session": "New York",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "PLAIN"
   }
 ]
