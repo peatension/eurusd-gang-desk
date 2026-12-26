@@ -45,7 +45,7 @@ STATE_FILE = str(_HERE / "last_alert_state_crt.json")
 
 
 # STATE_FILE set relative to engine dir after desk import
-STATE_VERSION = 17  # SV16 + 4H DP research locks
+STATE_VERSION = 18  # SV16 + 4H DP research locks
 MIN_RR = 1.5
 OUTCOMES_ENGINE = "CRT_PLAIN"
 REPORT_WINDOW_MIN = 12
@@ -59,43 +59,21 @@ CORE_PAIRS = ["EUR/USD", "GBP/USD", "AUD/CHF", "XAU/USD", "USD/JPY"]
 # SV16 1H locks kept + 4H DP from Colab (n≥12 +W 3/3)
 # ============================================================
 STREAMS = {
-    # --- realized live (1H) ---
+    # SV18 — keep list only (outcomes fish 2026-12-25)
+    # CUT: two-candle, tsq, cisd, 4H thin streams
     "CRT 1H→15m DOUBLE_PURGE PLAIN": ("1h", "15min", "PLAIN", "DOUBLE_PURGE"),
     "CRT 1H→5m CLASSIC BRK": ("1h", "5min", "BRK", "CLASSIC"),
-    # --- CRT library (1H) ---
-    "CRT 1H→5m DOUBLE_PURGE CISD": ("1h", "5min", "CISD", "DOUBLE_PURGE"),
-    "CRT 1H→5m DOUBLE_PURGE PLAIN": ("1h", "5min", "PLAIN", "DOUBLE_PURGE"),
     "CRT 1H→5m CLASSIC PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
     "CRT 1H→15m CLASSIC PLAIN": ("1h", "15min", "PLAIN", "CLASSIC"),
-    "CRT 1H→5m TWO_CANDLE PLAIN": ("1h", "5min", "PLAIN", "TWO_CANDLE"),
-    "CRT 1H→15m TWO_CANDLE MSS": ("1h", "15min", "MSS", "TWO_CANDLE"),
-    # --- TSQ large-n (EUR 1H→5m) ---
-    "CRT 1H→5m TSQ PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
-    "CRT 1H→5m TSQ TS": ("1h", "5min", "TS", "CLASSIC"),
-    # --- 4H DP research lock (2026-12-07 Colab n≥12 +W 3/3) ---
-    "CRT 4H→15m DOUBLE_PURGE TS": ("4h", "15min", "TS", "DOUBLE_PURGE"),
-    "CRT 4H→15m DOUBLE_PURGE CISD": ("4h", "15min", "CISD", "DOUBLE_PURGE"),
-    "CRT 4H→30m DOUBLE_PURGE PLAIN": ("4h", "30min", "PLAIN", "DOUBLE_PURGE"),
-    "CRT 4H→30m DOUBLE_PURGE TS": ("4h", "30min", "TS", "DOUBLE_PURGE"),
 }
 
 STREAM_PAIRS = {
     "CRT 1H→15m DOUBLE_PURGE PLAIN": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
     "CRT 1H→5m CLASSIC BRK": ["EUR/USD"],
-    "CRT 1H→5m DOUBLE_PURGE CISD": ["GBP/USD", "AUD/CHF"],
-    "CRT 1H→5m DOUBLE_PURGE PLAIN": ["GBP/USD"],
     "CRT 1H→5m CLASSIC PLAIN": ["XAU/USD", "GBP/USD"],
     "CRT 1H→15m CLASSIC PLAIN": ["XAU/USD"],
-    "CRT 1H→5m TWO_CANDLE PLAIN": ["USD/JPY"],
-    "CRT 1H→15m TWO_CANDLE MSS": ["AUD/CHF"],
-    "CRT 1H→5m TSQ PLAIN": ["EUR/USD"],
-    "CRT 1H→5m TSQ TS": ["EUR/USD"],
-    # 4H
-    "CRT 4H→15m DOUBLE_PURGE TS": ["USD/JPY"],
-    "CRT 4H→15m DOUBLE_PURGE CISD": ["USD/JPY"],
-    "CRT 4H→30m DOUBLE_PURGE PLAIN": ["EUR/USD", "USD/JPY"],
-    "CRT 4H→30m DOUBLE_PURGE TS": ["USD/JPY"],
 }
+
 
 
 
@@ -441,12 +419,12 @@ def _ltf_max_age_min(ltf_name):
     Entry must ALSO sit on last 4 closed LTF bars (_bar_in_ltf_tail).
     """
     limits = {
-        "1min": 8,
-        "5min": 20,    # user: 20m (was 12)
-        "15min": 30,   # user: 30m (was 22)
-        "30min": 50,   # user: 50m (was 40)
-        "1h": 120,
-        "4h": 240,
+        "1min": 10,
+        "5min": 35,    # soft ACTIVE window
+        "15min": 45,
+        "30min": 70,
+        "1h": 140,
+        "4h": 280,
         "1day": 900,
         "1week": 5000,
     }
@@ -1825,7 +1803,7 @@ def main():
     print("=" * 70)
     print("TENSION CRT — single engine (no 3C)")
     print("Pairs:", " ".join(CORE_PAIRS))
-    print("Lock SV17: SV16 + 4H DP (USDJPY TS/CISD 15m, EUR+USDJPY PLAIN/TS 30m)")
+    print("Lock SV18: keep DP PLAIN 1H15 + CLASSIC BRK/PLAIN only (cut two-candle/TSQ/CISD/4H thin)")
     print("Weekend: no new signals | open trades still managed")
     print(f"Streams loaded: {len(STREAMS)}")
     for _sl, _allowed in STREAM_PAIRS.items():
@@ -2039,11 +2017,14 @@ def main():
 
             ok_fresh, age_min = entry_is_fresh(sig["candle_time"], ltf_name)
             soft_max = _ltf_max_age_min(ltf_name)
-            # HARD REJECT — never send late (was soft 50m / 2×100m → 40–50m still fired)
-            if (not ok_fresh) or age_min > soft_max:
+            # Soft late path (2026-12-15): still SEND with ALREADY IGNITED.
+            # Only abandon extreme age (>3× soft window) to block dead setups.
+            hard_max = soft_max * 3.0
+            already_ignited = (not ok_fresh) or (age_min > soft_max)
+            if age_min > hard_max:
                 print(
-                    f"  {stream_label}: REJECT STALE age={age_min:.0f}m "
-                    f"(max {soft_max:.0f}m) — lock, no Telegram"
+                    f"  {stream_label}: REJECT DEAD age={age_min:.0f}m "
+                    f"(hard max {hard_max:.0f}m) — lock, no Telegram"
                 )
                 state["last_alert_keys"][flk] = alert_key
                 state["last_alert_keys"][f"{stream_label}:{pair}"] = alert_key
@@ -2051,7 +2032,13 @@ def main():
                 state["last_alert_keys"][setup_core] = alert_key
                 save_state(state)
                 continue
-            print(f"  {stream_label}: FRESH age={age_min:.1f}m (max {soft_max:.0f}m)")
+            if already_ignited:
+                print(
+                    f"  {stream_label}: LATE SEND age={age_min:.1f}m "
+                    f"(soft {soft_max:.0f}m) — ALREADY IGNITED"
+                )
+            else:
+                print(f"  {stream_label}: FRESH age={age_min:.1f}m (max {soft_max:.0f}m)")
 
             # CLAIM + PERSIST before Telegram (shared setup + stream locks)
             state["last_alert_keys"][flk] = alert_key
@@ -2081,7 +2068,7 @@ def main():
             body = build_signal_message(
                 sig,
                 weekend_limit=weekend,
-                already_ignited=False,
+                already_ignited=already_ignited,
                 age_min=age_min,
             )
             msg_ids = desk.broadcast_message_ids(body, pair=sig.get("pair")) or {}
