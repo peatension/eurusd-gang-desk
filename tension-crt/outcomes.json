@@ -3070,5 +3070,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0130",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "AUD/CHF",
+    "side": "BUY",
+    "direction": 1,
+    "status": "WIN",
+    "result_r": 5.7333333333337775,
+    "exit_time": "2026-12-28 08:00:00",
+    "entry": 0.56049,
+    "stop": 0.5603400000000001,
+    "tp1": 0.5609200000000001,
+    "tp2": 0.56135,
+    "rr1": 2.8666666666672587,
+    "rr2": 5.7333333333337775,
+    "candle_time": "2026-12-28 07:30:00",
+    "signal_sent": "2026-12-28T08:01:34.133574+00:00",
+    "session": "London",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
