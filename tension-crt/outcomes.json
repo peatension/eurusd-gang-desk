@@ -3166,5 +3166,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0131",
+    "stream": "CRT 1H\u21925m CLASSIC PLAIN",
+    "pair": "XAU/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "WIN",
+    "result_r": 13.547020537272145,
+    "exit_time": "2026-12-28 13:20:00",
+    "entry": 3605.92026,
+    "stop": 3607.2792178571426,
+    "tp1": 3596.7153449999996,
+    "tp2": 3587.51043,
+    "rr1": 6.773510268636239,
+    "rr2": 13.547020537272145,
+    "candle_time": "2026-12-28 08:40:00",
+    "signal_sent": "2026-12-28T09:04:32.509782+00:00",
+    "session": "London",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "PLAIN"
   }
 ]
