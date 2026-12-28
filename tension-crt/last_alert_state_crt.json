@@ -1924,10 +1924,10 @@
       "entry_model": "PLAIN",
       "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-28 13:00:00|1|PLAIN",
       "setup_uid": "GBP/USD|1|2026-12-28 13:00|1.27788|1.27634",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 397,
-      "last_checked_time": "2026-12-28 13:30:00"
+      "status": "TP1_HIT",
+      "tp1_hit": true,
+      "last_checked_index": 398,
+      "last_checked_time": "2026-12-28 13:45:00"
     },
     {
       "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
@@ -1966,10 +1966,10 @@
       "entry_model": "PLAIN",
       "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-28 13:00:00|1|PLAIN",
       "setup_uid": "AUD/CHF|1|2026-12-28 13:00|0.56242|0.56185",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 396,
-      "last_checked_time": "2026-12-28 13:15:00"
+      "status": "TP1_HIT",
+      "tp1_hit": true,
+      "last_checked_index": 398,
+      "last_checked_time": "2026-12-28 13:45:00"
     },
     {
       "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
@@ -2008,17 +2008,17 @@
       "entry_model": "PLAIN",
       "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2026-12-28 13:00:00|-1|PLAIN",
       "setup_uid": "USD/JPY|-1|2026-12-28 13:00|162.76395|162.65736",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 397,
-      "last_checked_time": "2026-12-28 13:30:00"
+      "status": "TP1_HIT",
+      "tp1_hit": true,
+      "last_checked_index": 398,
+      "last_checked_time": "2026-12-28 13:45:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-28T14:04:13.488474+00:00",
+  "last_scan_utc": "2026-12-28T14:07:08.840327+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
