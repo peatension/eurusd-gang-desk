@@ -1970,17 +1970,17 @@
       "entry_model": "PLAIN",
       "candle_key": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-28 14:00:00|-1|PLAIN",
       "setup_uid": "XAU/USD|-1|2026-12-28 14:00|3599.52567|3582.43175",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 495,
-      "last_checked_time": "2026-12-28 14:40:00"
+      "status": "TP1_HIT",
+      "tp1_hit": true,
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-28 15:00:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-28T15:04:08.473770+00:00",
+  "last_scan_utc": "2026-12-28T15:07:21.733393+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
