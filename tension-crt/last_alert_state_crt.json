@@ -1889,48 +1889,6 @@
   "pending": [
     {
       "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "GBP/USD",
-      "ticket_id": "#TTD-0135",
-      "message_id": 2755,
-      "message_ids": {
-        "-1004423692487": 2755,
-        "6937879685": 5206,
-        "7080941387": 5207
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.27634,
-      "stop": 1.2761321428571428,
-      "tp1": 1.27711,
-      "tp2": 1.27788,
-      "rr1": 3.704467353950499,
-      "rr2": 7.408934707900998,
-      "risk_pips": 2.0785714285720402,
-      "tp1_pips": 7.699999999999374,
-      "tp2_pips": 15.399999999998748,
-      "prop_stop": 1.2758321428571429,
-      "prop_risk_pips": 5.07857142857171,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.27788,
-      "crl": 1.27634,
-      "mid": 1.27711,
-      "candle_time": "2026-12-28 13:30:00",
-      "c2_time": "2026-12-28 13:00:00",
-      "signal_sent": "2026-12-28T14:04:06.712854+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-28 13:00:00|1|PLAIN",
-      "setup_uid": "GBP/USD|1|2026-12-28 13:00|1.27788|1.27634",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-28 13:45:00"
-    },
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
       "pair": "AUD/CHF",
       "ticket_id": "#TTD-0136",
       "message_id": 2756,
@@ -1969,14 +1927,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-28 13:45:00"
+      "last_checked_time": "2026-12-28 14:00:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-28T14:16:34.277099+00:00",
+  "last_scan_utc": "2026-12-28T14:19:17.876434+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
