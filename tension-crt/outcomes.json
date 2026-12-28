@@ -3286,5 +3286,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0140",
+    "stream": "CRT 1H\u21925m CLASSIC PLAIN",
+    "pair": "GBP/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "WIN",
+    "result_r": 5.068965517238739,
+    "exit_time": "2026-12-28 16:10:00",
+    "entry": 1.27832,
+    "stop": 1.27861,
+    "tp1": 1.277585,
+    "tp2": 1.27685,
+    "rr1": 2.5344827586193697,
+    "rr2": 5.068965517238739,
+    "candle_time": "2026-12-28 15:40:00",
+    "signal_sent": "2026-12-28T16:04:31.068527+00:00",
+    "session": "London/NY Overlap",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "PLAIN"
   }
 ]

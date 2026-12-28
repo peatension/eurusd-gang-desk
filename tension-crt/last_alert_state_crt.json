@@ -1937,7 +1937,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 16:05:00"
+      "last_checked_time": "2026-12-28 16:10:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC BRK",
@@ -1979,56 +1979,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 16:05:00"
-    },
-    {
-      "stream": "CRT 1H\u21925m CLASSIC PLAIN",
-      "pair": "GBP/USD",
-      "ticket_id": "#TTD-0140",
-      "message_id": 2763,
-      "message_ids": {
-        "-1004423692487": 2763,
-        "6937879685": 5221,
-        "7080941387": 5222
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 1.27832,
-      "stop": 1.27861,
-      "tp1": 1.277585,
-      "tp2": 1.27685,
-      "rr1": 2.5344827586193697,
-      "rr2": 5.068965517238739,
-      "risk_pips": 2.900000000001235,
-      "tp1_pips": 7.3499999999993015,
-      "tp2_pips": 14.699999999998603,
-      "prop_stop": 1.27891,
-      "prop_risk_pips": 5.9000000000009045,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.27832,
-      "crl": 1.27685,
-      "mid": 1.277585,
-      "candle_time": "2026-12-28 15:40:00",
-      "c2_time": "2026-12-28 15:00:00",
-      "signal_sent": "2026-12-28T16:04:31.068527+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-28 15:00:00|-1|PLAIN",
-      "setup_uid": "GBP/USD|-1|2026-12-28 15:00|1.27832|1.27685",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 16:05:00"
+      "last_checked_time": "2026-12-28 16:10:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-28T16:16:30.703923+00:00",
+  "last_scan_utc": "2026-12-28T16:20:00.896249+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
