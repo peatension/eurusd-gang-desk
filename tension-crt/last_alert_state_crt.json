@@ -1938,14 +1938,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 19:05:00"
+      "last_checked_time": "2026-12-28 19:10:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-28T19:16:31.821026+00:00",
+  "last_scan_utc": "2026-12-28T19:19:30.250109+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
