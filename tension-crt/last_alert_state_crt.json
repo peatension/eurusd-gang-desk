@@ -580,7 +580,7 @@
     "setup_entry:AUD/CHF|1|2026-11-26 09:00|0.55320|0.55231|entry:55231": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-11-26 09:00:00|1|PLAIN|entry:55231",
     "setup_core:AUD/CHF|1|2026-11-26 09:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-11-26 09:00:00|1|PLAIN|entry:55231",
     "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-11-26 09:00|BRK|entry:109809": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
-    "CRT 1H\u21925m CLASSIC BRK:EUR/USD": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 15:00:00|1|BRK|entry:106676",
+    "CRT 1H\u21925m CLASSIC BRK:EUR/USD": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 16:00:00|-1|BRK|entry:106762",
     "setup_entry:EUR/USD|-1|2026-11-26 09:00|1.09809|1.09673|entry:109809": "CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
     "setup_core:EUR/USD|-1|2026-11-26 09:00": "CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
     "fired:CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|-1|2026-11-26 09:00|BRK|entry:109809": "CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
@@ -1894,7 +1894,8 @@
     "setup_core:EUR/USD|1|2026-12-28 15:00": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 15:00:00|1|BRK|entry:106676",
     "fired:CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|-1|2026-12-28 15:00|PLAIN|entry:127832": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-28 15:00:00|-1|PLAIN|entry:127832",
     "setup_entry:GBP/USD|-1|2026-12-28 15:00|1.27832|1.27685|entry:127832": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-28 15:00:00|-1|PLAIN|entry:127832",
-    "setup_core:GBP/USD|-1|2026-12-28 15:00": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-28 15:00:00|-1|PLAIN|entry:127832"
+    "setup_core:GBP/USD|-1|2026-12-28 15:00": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-28 15:00:00|-1|PLAIN|entry:127832",
+    "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-12-28 16:00|BRK|entry:106762": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 16:00:00|-1|BRK|entry:106762"
   },
   "pending": [
     {
@@ -1937,7 +1938,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 16:50:00"
+      "last_checked_time": "2026-12-28 16:55:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC BRK",
@@ -1979,14 +1980,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 16:50:00"
+      "last_checked_time": "2026-12-28 16:55:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-28T17:01:34.479825+00:00",
+  "last_scan_utc": "2026-12-28T17:04:31.606192+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
