@@ -580,7 +580,7 @@
     "setup_entry:AUD/CHF|1|2026-11-26 09:00|0.55320|0.55231|entry:55231": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-11-26 09:00:00|1|PLAIN|entry:55231",
     "setup_core:AUD/CHF|1|2026-11-26 09:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-11-26 09:00:00|1|PLAIN|entry:55231",
     "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-11-26 09:00|BRK|entry:109809": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
-    "CRT 1H\u21925m CLASSIC BRK:EUR/USD": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-24 09:00:00|1|BRK|entry:106733",
+    "CRT 1H\u21925m CLASSIC BRK:EUR/USD": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 08:00:00|1|BRK|entry:106727",
     "setup_entry:EUR/USD|-1|2026-11-26 09:00|1.09809|1.09673|entry:109809": "CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
     "setup_core:EUR/USD|-1|2026-11-26 09:00": "CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
     "fired:CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|-1|2026-11-26 09:00|BRK|entry:109809": "CRT 1H\u21925m CLASSIC BRK OCL|EUR/USD|2026-11-26 09:00:00|-1|BRK|entry:109809",
@@ -1866,7 +1866,10 @@
     "fired:CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|-1|2026-12-28 08:00|PLAIN|entry:3605920": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-28 08:00:00|-1|PLAIN|entry:3605920",
     "setup_entry:XAU/USD|-1|2026-12-28 08:00|3605.92026|3587.51043|entry:3605920": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-28 08:00:00|-1|PLAIN|entry:3605920",
     "setup_core:XAU/USD|-1|2026-12-28 08:00": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-28 08:00:00|-1|PLAIN|entry:3605920",
-    "fired:CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|-1|2026-12-28 08:00|PLAIN|entry:3605920": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-28 08:00:00|-1|PLAIN|entry:3605920"
+    "fired:CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|-1|2026-12-28 08:00|PLAIN|entry:3605920": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-28 08:00:00|-1|PLAIN|entry:3605920",
+    "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|1|2026-12-28 08:00|BRK|entry:106727": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 08:00:00|1|BRK|entry:106727",
+    "setup_entry:EUR/USD|1|2026-12-28 08:00|1.06946|1.06727|entry:106727": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 08:00:00|1|BRK|entry:106727",
+    "setup_core:EUR/USD|1|2026-12-28 08:00": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 08:00:00|1|BRK|entry:106727"
   },
   "pending": [
     {
@@ -1909,7 +1912,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 09:10:00"
+      "last_checked_time": "2026-12-28 09:15:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC PLAIN",
@@ -1951,14 +1954,56 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-28 09:10:00"
+      "last_checked_time": "2026-12-28 09:15:00"
+    },
+    {
+      "stream": "CRT 1H\u21925m CLASSIC BRK",
+      "pair": "EUR/USD",
+      "ticket_id": "#TTD-0132",
+      "message_id": 2747,
+      "message_ids": {
+        "-1004423692487": 2747,
+        "6937879685": 5190,
+        "7080941387": 5191
+      },
+      "edit_chat_id": "-1004423692487",
+      "direction": 1,
+      "side": "BUY",
+      "entry": 1.06727,
+      "stop": 1.0671,
+      "tp1": 1.068365,
+      "tp2": 1.06946,
+      "rr1": 6.441176470588505,
+      "rr2": 12.88235294117701,
+      "risk_pips": 1.7000000000000348,
+      "tp1_pips": 10.950000000000681,
+      "tp2_pips": 21.900000000001363,
+      "prop_stop": 1.0668,
+      "prop_risk_pips": 4.699999999999704,
+      "prop_buffer_pips": 3.0,
+      "crh": 1.06946,
+      "crl": 1.06727,
+      "mid": 1.068365,
+      "candle_time": "2026-12-28 09:15:00",
+      "c2_time": "2026-12-28 08:00:00",
+      "signal_sent": "2026-12-28T09:22:14.813680+00:00",
+      "session": "London",
+      "c1_tf": "1h",
+      "ltf": "5min",
+      "entry_model": "BRK",
+      "candle_key": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-28 08:00:00|1|BRK",
+      "setup_uid": "EUR/USD|1|2026-12-28 08:00|1.06946|1.06727",
+      "status": "ACTIVE",
+      "tp1_hit": false,
+      "last_checked_index": 498,
+      "last_checked_time": "2026-12-28 09:15:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-28T09:19:32.374700+00:00",
+  "last_scan_utc": "2026-12-28T09:22:20.305452+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
