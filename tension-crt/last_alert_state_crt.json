@@ -1914,48 +1914,6 @@
   },
   "pending": [
     {
-      "stream": "CRT 1H\u21925m CLASSIC BRK",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0143",
-      "message_id": 2771,
-      "message_ids": {
-        "-1004423692487": 2771,
-        "6937879685": 5237,
-        "7080941387": 5238
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 1.06798,
-      "stop": 1.06823,
-      "tp1": 1.067075,
-      "tp2": 1.06617,
-      "rr1": 3.6199999999985257,
-      "rr2": 7.2399999999970515,
-      "risk_pips": 2.500000000000835,
-      "tp1_pips": 9.049999999999336,
-      "tp2_pips": 18.099999999998673,
-      "prop_stop": 1.06853,
-      "prop_risk_pips": 5.5000000000005045,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.06798,
-      "crl": 1.06617,
-      "mid": 1.067075,
-      "candle_time": "2026-12-29 09:45:00",
-      "c2_time": "2026-12-29 09:00:00",
-      "signal_sent": "2026-12-29T10:01:20.781917+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "BRK",
-      "candle_key": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-29 09:00:00|-1|BRK",
-      "setup_uid": "EUR/USD|-1|2026-12-29 09:00|1.06798|1.06617",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-29 11:00:00"
-    },
-    {
       "stream": "CRT 1H\u21925m CLASSIC PLAIN",
       "pair": "GBP/USD",
       "ticket_id": "#TTD-0144",
@@ -1995,14 +1953,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-29 11:00:00"
+      "last_checked_time": "2026-12-29 11:05:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-29T11:10:25.335973+00:00",
+  "last_scan_utc": "2026-12-29T11:13:01.930314+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
