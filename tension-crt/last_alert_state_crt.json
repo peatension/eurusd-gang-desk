@@ -1909,7 +1909,7 @@
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-29T08:08:25.214174+00:00",
+  "last_scan_utc": "2026-12-29T08:10:31.202914+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
