@@ -1968,7 +1968,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-29 14:55:00"
+      "last_checked_time": "2026-12-29 15:00:00"
     },
     {
       "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
@@ -2011,55 +2011,13 @@
       "tp1_hit": true,
       "last_checked_index": 398,
       "last_checked_time": "2026-12-29 14:45:00"
-    },
-    {
-      "stream": "CRT 1H\u21925m CLASSIC PLAIN",
-      "pair": "GBP/USD",
-      "ticket_id": "#TTD-0148",
-      "message_id": 2779,
-      "message_ids": {
-        "-1004423692487": 2779,
-        "6937879685": 5253,
-        "7080941387": 5254
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": -1,
-      "side": "SELL",
-      "entry": 1.27959,
-      "stop": 1.28013,
-      "tp1": 1.2787549999999999,
-      "tp2": 1.27792,
-      "rr1": 1.546296296296601,
-      "rr2": 3.0925925925927906,
-      "risk_pips": 5.399999999999849,
-      "tp1_pips": 8.350000000001412,
-      "tp2_pips": 16.700000000000603,
-      "prop_stop": 1.28043,
-      "prop_risk_pips": 8.399999999999519,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.27959,
-      "crl": 1.27792,
-      "mid": 1.2787549999999999,
-      "candle_time": "2026-12-29 14:35:00",
-      "c2_time": "2026-12-29 14:00:00",
-      "signal_sent": "2026-12-29T15:01:22.269101+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-29 14:00:00|-1|PLAIN",
-      "setup_uid": "GBP/USD|-1|2026-12-29 14:00|1.27959|1.27792",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 498,
-      "last_checked_time": "2026-12-29 14:55:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-29T15:04:31.029331+00:00",
+  "last_scan_utc": "2026-12-29T15:07:11.287179+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
