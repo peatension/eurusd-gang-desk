@@ -1930,8 +1930,9 @@
     "setup_entry:AUD/CHF|-1|2026-12-29 18:00|0.56452|0.56384|entry:56452": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-29 18:00:00|-1|PLAIN|entry:56452",
     "setup_core:AUD/CHF|-1|2026-12-29 18:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2026-12-29 18:00:00|-1|PLAIN|entry:56452",
     "fired:CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|1|2026-12-29 18:00|PLAIN|entry:3547704": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-29 18:00:00|1|PLAIN|entry:3547704",
-    "setup_entry:XAU/USD|1|2026-12-29 18:00|3559.93624|3547.70359|entry:3547704": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-29 18:00:00|1|PLAIN|entry:3547704",
-    "setup_core:XAU/USD|1|2026-12-29 18:00": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-12-29 18:00:00|1|PLAIN|entry:3547704"
+    "setup_entry:XAU/USD|1|2026-12-29 18:00|3559.93624|3547.70359|entry:3547704": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-29 18:00:00|1|PLAIN|entry:3547704",
+    "setup_core:XAU/USD|1|2026-12-29 18:00": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-29 18:00:00|1|PLAIN|entry:3547704",
+    "fired:CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|1|2026-12-29 18:00|PLAIN|entry:3547704": "CRT 1H\u219215m CLASSIC PLAIN|XAU/USD|2026-12-29 18:00:00|1|PLAIN|entry:3547704"
   },
   "pending": [
     {
@@ -1974,14 +1975,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-29 19:00:00"
+      "last_checked_time": "2026-12-29 19:15:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-29T19:31:31.991606+00:00",
+  "last_scan_utc": "2026-12-29T19:34:35.690873+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135450,
