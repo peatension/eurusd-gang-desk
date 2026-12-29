@@ -1917,7 +1917,7 @@
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|1|2026-12-29 12:00|PLAIN|entry:127812": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-29 12:00:00|1|PLAIN|entry:127812",
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|1|2026-12-29 13:00|PLAIN|entry:106637": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-29 13:00:00|1|PLAIN|entry:106637",
     "setup_entry:EUR/USD|1|2026-12-29 13:00|1.06808|1.06637|entry:106637": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-29 13:00:00|1|PLAIN|entry:106637",
-    "setup_core:EUR/USD|1|2026-12-29 13:00": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-29 13:00:00|1|BRK|entry:106621",
+    "setup_core:EUR/USD|1|2026-12-29 13:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-29 13:00:00|1|PLAIN|entry:106637",
     "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|1|2026-12-29 13:00|BRK|entry:106621": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-29 13:00:00|1|BRK|entry:106621",
     "setup_entry:EUR/USD|1|2026-12-29 13:00|1.06803|1.06621|entry:106621": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-29 13:00:00|1|BRK|entry:106621"
   },
@@ -1962,7 +1962,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-29 13:55:00"
+      "last_checked_time": "2026-12-29 14:00:00"
     },
     {
       "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
@@ -2001,17 +2001,17 @@
       "entry_model": "PLAIN",
       "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-29 13:00:00|1|PLAIN",
       "setup_uid": "EUR/USD|1|2026-12-29 13:00|1.06808|1.06637",
-      "status": "ACTIVE",
-      "tp1_hit": false,
-      "last_checked_index": 396,
-      "last_checked_time": "2026-12-29 13:15:00"
+      "status": "TP1_HIT",
+      "tp1_hit": true,
+      "last_checked_index": 398,
+      "last_checked_time": "2026-12-29 13:45:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-29T14:04:31.956549+00:00",
+  "last_scan_utc": "2026-12-29T14:07:29.147168+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
