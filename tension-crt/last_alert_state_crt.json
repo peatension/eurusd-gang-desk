@@ -1934,5 +1934,13 @@
   "strategy_start": "2026-11-15",
   "last_scan_utc": "2026-12-29T18:34:21.791758+00:00",
   "last_scan_ok": true,
-  "scan_fail_streak": 0
+  "scan_fail_streak": 0,
+  "last_update_id": 367135448,
+  "cmd_guard": {
+    "performance:-1004423692487": {
+      "uid": 367135448,
+      "ts": 1798569353.8366497
+    }
+  },
+  "risk_wait": {}
 }
