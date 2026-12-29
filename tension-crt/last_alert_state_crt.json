@@ -1952,7 +1952,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-29 09:55:00"
+      "last_checked_time": "2026-12-29 10:00:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC PLAIN",
@@ -1991,17 +1991,17 @@
       "entry_model": "PLAIN",
       "candle_key": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2026-12-29 09:00:00|-1|PLAIN",
       "setup_uid": "GBP/USD|-1|2026-12-29 09:00|1.27980|1.27699",
-      "status": "ACTIVE",
-      "tp1_hit": false,
+      "status": "TP1_HIT",
+      "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2026-12-29 09:55:00"
+      "last_checked_time": "2026-12-29 10:00:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-29T10:04:31.370026+00:00",
+  "last_scan_utc": "2026-12-29T10:07:16.853462+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
