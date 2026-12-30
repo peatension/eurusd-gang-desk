@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 23,
   "last_alert_keys": {
     "fired:CRT 1H\u21925m CISD|AUD/CHF|-1|2026-11-16 06:00|CISD|entry:56734": "CRT 1H\u21925m CISD|AUD/CHF|2026-11-16 06:00:00|-1|CISD|entry:56734",
     "CRT 1H\u21925m CISD:AUD/CHF": "CRT 1H\u21925m CISD|AUD/CHF|2026-11-18 16:00:00|1|CISD|entry:56560",
@@ -1999,16 +1999,5 @@
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
-  "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-30T18:25:22.484756+00:00",
-  "last_scan_ok": true,
-  "scan_fail_streak": 0,
-  "last_update_id": 367135451,
-  "cmd_guard": {
-    "performance:-1004423692487": {
-      "uid": 367135448,
-      "ts": 1798569353.8366497
-    }
-  },
-  "risk_wait": {}
+  "strategy_start": "2026-11-15"
 }
