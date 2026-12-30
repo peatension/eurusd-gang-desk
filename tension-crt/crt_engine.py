@@ -45,7 +45,7 @@ STATE_FILE = str(_HERE / "last_alert_state_crt.json")
 
 
 # STATE_FILE set relative to engine dir after desk import
-STATE_VERSION = 18  # SV16 + 4H DP research locks
+STATE_VERSION = 23  # SV16 + 4H DP research locks
 MIN_RR = 1.5
 OUTCOMES_ENGINE = "CRT_PLAIN"
 REPORT_WINDOW_MIN = 12
@@ -59,19 +59,27 @@ CORE_PAIRS = ["EUR/USD", "GBP/USD", "AUD/CHF", "XAU/USD", "USD/JPY"]
 # SV16 1H locks kept + 4H DP from Colab (n≥12 +W 3/3)
 # ============================================================
 STREAMS = {
-    # SV18 — keep list only (outcomes fish 2026-12-25)
-    # CUT: two-candle, tsq, cisd, 4H thin streams
+    # SV23 — + 4H CLASSIC TS (5m + 15m), four FX pairs
+    # XAU only on CLASSIC PLAIN 1H5; no CISD/two-candle/tsq
     "CRT 1H→15m DOUBLE_PURGE PLAIN": ("1h", "15min", "PLAIN", "DOUBLE_PURGE"),
     "CRT 1H→5m CLASSIC BRK": ("1h", "5min", "BRK", "CLASSIC"),
     "CRT 1H→5m CLASSIC PLAIN": ("1h", "5min", "PLAIN", "CLASSIC"),
-    "CRT 1H→15m CLASSIC PLAIN": ("1h", "15min", "PLAIN", "CLASSIC"),
+    "CRT 1H→5m CLASSIC TS": ("1h", "5min", "TS", "CLASSIC"),
+    "CRT 4H→15m DOUBLE_PURGE PLAIN": ("4h", "15min", "PLAIN", "DOUBLE_PURGE"),
+    "CRT 4H→30m DOUBLE_PURGE PLAIN": ("4h", "30min", "PLAIN", "DOUBLE_PURGE"),
+    "CRT 4H→15m CLASSIC TS": ("4h", "15min", "TS", "CLASSIC"),
+    "CRT 4H→5m CLASSIC TS": ("4h", "5min", "TS", "CLASSIC"),
 }
 
 STREAM_PAIRS = {
     "CRT 1H→15m DOUBLE_PURGE PLAIN": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
     "CRT 1H→5m CLASSIC BRK": ["EUR/USD"],
     "CRT 1H→5m CLASSIC PLAIN": ["XAU/USD", "GBP/USD"],
-    "CRT 1H→15m CLASSIC PLAIN": ["XAU/USD"],
+    "CRT 1H→5m CLASSIC TS": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
+    "CRT 4H→15m DOUBLE_PURGE PLAIN": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
+    "CRT 4H→30m DOUBLE_PURGE PLAIN": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
+    "CRT 4H→15m CLASSIC TS": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
+    "CRT 4H→5m CLASSIC TS": ["EUR/USD", "GBP/USD", "AUD/CHF", "USD/JPY"],
 }
 
 
