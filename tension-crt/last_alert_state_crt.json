@@ -1950,7 +1950,9 @@
     "setup_entry:EUR/USD|1|2026-12-30 17:00|1.06114|1.05961|entry:105961": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-30 17:00:00|1|PLAIN|entry:105961",
     "setup_core:EUR/USD|1|2026-12-30 17:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-30 17:00:00|1|PLAIN|entry:105961",
     "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|1|2026-12-30 17:00|BRK|entry:105978": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-30 17:00:00|1|BRK|entry:105978",
-    "setup_entry:EUR/USD|1|2026-12-30 17:00|1.06200|1.05978|entry:105978": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-30 17:00:00|1|BRK|entry:105978"
+    "setup_entry:EUR/USD|1|2026-12-30 17:00|1.06200|1.05978|entry:105978": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-30 17:00:00|1|BRK|entry:105978",
+    "fired:CRT 1H\u21925m CLASSIC TS|EUR/USD|-1|2026-12-30 18:00|TS|entry:106052": "CRT 1H\u21925m CLASSIC TS|EUR/USD|2026-12-30 18:00:00|-1|TS|entry:106052",
+    "CRT 1H\u21925m CLASSIC TS:EUR/USD": "CRT 1H\u21925m CLASSIC TS|EUR/USD|2026-12-30 18:00:00|-1|TS|entry:106052"
   },
   "pending": [
     {
@@ -1993,14 +1995,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-30 19:00:00"
+      "last_checked_time": "2026-12-30 19:15:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-30T19:32:36.035312+00:00",
+  "last_scan_utc": "2026-12-30T19:35:26.950714+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
