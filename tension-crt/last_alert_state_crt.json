@@ -1953,7 +1953,11 @@
     "setup_entry:EUR/USD|1|2026-12-30 17:00|1.06200|1.05978|entry:105978": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-30 17:00:00|1|BRK|entry:105978",
     "fired:CRT 1H\u21925m CLASSIC TS|EUR/USD|-1|2026-12-30 18:00|TS|entry:106052": "CRT 1H\u21925m CLASSIC TS|EUR/USD|2026-12-30 18:00:00|-1|TS|entry:106052",
     "CRT 1H\u21925m CLASSIC TS:EUR/USD": "CRT 1H\u21925m CLASSIC TS|EUR/USD|2026-12-30 18:00:00|-1|TS|entry:106052",
-    "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-12-30 18:00|BRK|entry:106052": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-30 18:00:00|-1|BRK|entry:106052"
+    "fired:CRT 1H\u21925m CLASSIC BRK|EUR/USD|-1|2026-12-30 18:00|BRK|entry:106052": "CRT 1H\u21925m CLASSIC BRK|EUR/USD|2026-12-30 18:00:00|-1|BRK|entry:106052",
+    "fired:CRT 4H\u219215m CLASSIC TS|USD/JPY|1|2026-12-30 16:00|TS|entry:162228": "CRT 4H\u219215m CLASSIC TS|USD/JPY|2026-12-30 16:00:00|1|TS|entry:162228",
+    "CRT 4H\u219215m CLASSIC TS:USD/JPY": "CRT 4H\u219215m CLASSIC TS|USD/JPY|2026-12-30 16:00:00|1|TS|entry:162228",
+    "setup_entry:USD/JPY|1|2026-12-30 16:00|162.58261|162.22789|entry:162228": "CRT 4H\u219215m CLASSIC TS|USD/JPY|2026-12-30 16:00:00|1|TS|entry:162228",
+    "setup_core:USD/JPY|1|2026-12-30 16:00": "CRT 4H\u219215m CLASSIC TS|USD/JPY|2026-12-30 16:00:00|1|TS|entry:162228"
   },
   "pending": [
     {
@@ -1997,13 +2001,55 @@
       "tp1_hit": true,
       "last_checked_index": 398,
       "last_checked_time": "2026-12-30 19:30:00"
+    },
+    {
+      "stream": "CRT 4H\u219215m CLASSIC TS",
+      "pair": "USD/JPY",
+      "ticket_id": "#TTD-0156",
+      "message_id": 2799,
+      "message_ids": {
+        "-1004423692487": 2799,
+        "6937879685": 5286,
+        "7080941387": 5287
+      },
+      "edit_chat_id": "-1004423692487",
+      "direction": 1,
+      "side": "BUY",
+      "entry": 162.22789,
+      "stop": 162.18977,
+      "tp1": 162.40525,
+      "tp2": 162.58261,
+      "rr1": 4.652675760756284,
+      "rr2": 9.305351521512568,
+      "risk_pips": 3.811999999999216,
+      "tp1_pips": 17.735999999999308,
+      "tp2_pips": 35.471999999998616,
+      "prop_stop": 162.14977000000002,
+      "prop_risk_pips": 7.81199999999842,
+      "prop_buffer_pips": 4.0,
+      "crh": 162.58261,
+      "crl": 162.22789,
+      "mid": 162.40525,
+      "candle_time": "2026-12-30 19:30:00",
+      "c2_time": "2026-12-30 16:00:00",
+      "signal_sent": "2026-12-30T20:02:09.413905+00:00",
+      "session": "New York",
+      "c1_tf": "4h",
+      "ltf": "15min",
+      "entry_model": "TS",
+      "candle_key": "CRT 4H\u219215m CLASSIC TS|USD/JPY|2026-12-30 16:00:00|1|TS",
+      "setup_uid": "USD/JPY|1|2026-12-30 16:00|162.58261|162.22789",
+      "status": "ACTIVE",
+      "tp1_hit": false,
+      "last_checked_index": 398,
+      "last_checked_time": "2026-12-30 19:30:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-30T19:59:10.419685+00:00",
+  "last_scan_utc": "2026-12-30T20:02:10.627523+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
