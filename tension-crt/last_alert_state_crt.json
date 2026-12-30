@@ -1961,7 +1961,8 @@
     "fired:CRT 4H\u21925m CLASSIC TS|EUR/USD|1|2026-12-30 16:00|TS|entry:105961": "CRT 4H\u21925m CLASSIC TS|EUR/USD|2026-12-30 16:00:00|1|TS|entry:105961",
     "CRT 4H\u21925m CLASSIC TS:EUR/USD": "CRT 4H\u21925m CLASSIC TS|EUR/USD|2026-12-30 16:00:00|1|TS|entry:105961",
     "setup_entry:EUR/USD|1|2026-12-30 16:00|1.06231|1.05961|entry:105961": "CRT 4H\u21925m CLASSIC TS|EUR/USD|2026-12-30 16:00:00|1|TS|entry:105961",
-    "setup_core:EUR/USD|1|2026-12-30 16:00": "CRT 4H\u21925m CLASSIC TS|EUR/USD|2026-12-30 16:00:00|1|TS|entry:105961"
+    "setup_core:EUR/USD|1|2026-12-30 16:00": "CRT 4H\u21925m CLASSIC TS|EUR/USD|2026-12-30 16:00:00|1|TS|entry:105961",
+    "fired:CRT 4H\u219215m CLASSIC TS|EUR/USD|1|2026-12-30 16:00|TS|entry:105961": "CRT 4H\u219215m CLASSIC TS|EUR/USD|2026-12-30 16:00:00|1|TS|entry:105961"
   },
   "pending": [
     {
@@ -2004,7 +2005,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-30 19:45:00"
+      "last_checked_time": "2026-12-30 20:00:00"
     },
     {
       "stream": "CRT 4H\u219215m CLASSIC TS",
@@ -2046,14 +2047,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-30 19:45:00"
+      "last_checked_time": "2026-12-30 20:00:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-30T20:17:34.757210+00:00",
+  "last_scan_utc": "2026-12-30T20:20:33.031714+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
