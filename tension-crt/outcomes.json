@@ -3838,5 +3838,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0161",
+    "stream": "CRT 1H\u21925m CLASSIC TS",
+    "pair": "EUR/USD",
+    "side": "BUY",
+    "direction": 1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2026-12-31 16:15:00",
+    "entry": 1.05656,
+    "stop": 1.056270892857143,
+    "tp1": 1.0576949999999998,
+    "tp2": 1.05883,
+    "rr1": 3.92588017294761,
+    "rr2": 7.851760345895988,
+    "candle_time": "2026-12-31 15:50:00",
+    "signal_sent": "2026-12-31T16:05:00.461238+00:00",
+    "session": "London/NY Overlap",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "TS"
   }
 ]
