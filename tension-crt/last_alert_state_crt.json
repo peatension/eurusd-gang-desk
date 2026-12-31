@@ -1966,48 +1966,6 @@
   },
   "pending": [
     {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "EUR/USD",
-      "ticket_id": "#TTD-0155",
-      "message_id": 2798,
-      "message_ids": {
-        "-1004423692487": 2798,
-        "6937879685": 5284,
-        "7080941387": 5285
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.05961,
-      "stop": 1.05938125,
-      "tp1": 1.060375,
-      "tp2": 1.06114,
-      "rr1": 3.3442622950825243,
-      "rr2": 6.688524590164078,
-      "risk_pips": 2.287499999999998,
-      "tp1_pips": 7.650000000001267,
-      "tp2_pips": 15.300000000000313,
-      "prop_stop": 1.05908125,
-      "prop_risk_pips": 5.2874999999996675,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.06114,
-      "crl": 1.05961,
-      "mid": 1.060375,
-      "candle_time": "2026-12-30 17:15:00",
-      "c2_time": "2026-12-30 17:00:00",
-      "signal_sent": "2026-12-30T18:01:32.057530+00:00",
-      "session": "New York",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-30 17:00:00|1|PLAIN",
-      "setup_uid": "EUR/USD|1|2026-12-30 17:00|1.06114|1.05961",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2026-12-30 20:30:00"
-    },
-    {
       "stream": "CRT 4H\u219215m CLASSIC TS",
       "pair": "USD/JPY",
       "ticket_id": "#TTD-0156",
@@ -2047,14 +2005,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2026-12-30 20:30:00"
+      "last_checked_time": "2026-12-31 05:30:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-30T20:59:29.980736+00:00",
+  "last_scan_utc": "2026-12-31T06:02:08.098910+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
