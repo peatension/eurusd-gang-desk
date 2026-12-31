@@ -1973,7 +1973,12 @@
     "CRT 4H\u21925m CLASSIC TS:USD/JPY": "CRT 4H\u21925m CLASSIC TS|USD/JPY|2026-12-31 04:00:00|-1|TS|entry:162443",
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|1|2026-12-31 10:00|PLAIN|entry:105863": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 10:00:00|1|PLAIN|entry:105863",
     "setup_entry:EUR/USD|1|2026-12-31 10:00|1.05958|1.05863|entry:105863": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 10:00:00|1|PLAIN|entry:105863",
-    "setup_core:EUR/USD|1|2026-12-31 10:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 10:00:00|1|PLAIN|entry:105863"
+    "setup_core:EUR/USD|1|2026-12-31 10:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 10:00:00|1|PLAIN|entry:105863",
+    "fired:CRT 4H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|-1|2026-12-31 08:00|PLAIN|entry:106019": "CRT 4H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 08:00:00|-1|PLAIN|entry:106019",
+    "CRT 4H\u219215m DOUBLE_PURGE PLAIN:EUR/USD": "CRT 4H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 08:00:00|-1|PLAIN|entry:106019",
+    "setup_entry:EUR/USD|-1|2026-12-31 08:00|1.06019|1.05857|entry:106019": "CRT 4H\u219230m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 08:00:00|-1|PLAIN|entry:106019",
+    "setup_core:EUR/USD|-1|2026-12-31 08:00": "CRT 4H\u219230m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 08:00:00|-1|PLAIN|entry:106019",
+    "fired:CRT 4H\u219230m DOUBLE_PURGE PLAIN|EUR/USD|-1|2026-12-31 08:00|PLAIN|entry:106019": "CRT 4H\u219230m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 08:00:00|-1|PLAIN|entry:106019"
   },
   "pending": [
     {
@@ -2017,13 +2022,55 @@
       "tp1_hit": true,
       "last_checked_index": 398,
       "last_checked_time": "2026-12-31 11:30:00"
+    },
+    {
+      "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
+      "pair": "EUR/USD",
+      "ticket_id": "#TTD-0158",
+      "message_id": 2803,
+      "message_ids": {
+        "-1004423692487": 2803,
+        "6937879685": 5294,
+        "7080941387": 5295
+      },
+      "edit_chat_id": "-1004423692487",
+      "direction": -1,
+      "side": "SELL",
+      "entry": 1.06019,
+      "stop": 1.060430357142857,
+      "tp1": 1.05938,
+      "tp2": 1.05857,
+      "rr1": 3.369985141159723,
+      "rr2": 6.739970282319446,
+      "risk_pips": 2.4035714285708387,
+      "tp1_pips": 8.099999999999774,
+      "tp2_pips": 16.199999999999548,
+      "prop_stop": 1.060730357142857,
+      "prop_risk_pips": 5.403571428570508,
+      "prop_buffer_pips": 3.0,
+      "crh": 1.06019,
+      "crl": 1.05857,
+      "mid": 1.05938,
+      "candle_time": "2026-12-31 10:45:00",
+      "c2_time": "2026-12-31 08:00:00",
+      "signal_sent": "2026-12-31T12:01:59.446044+00:00",
+      "session": "London",
+      "c1_tf": "4h",
+      "ltf": "15min",
+      "entry_model": "PLAIN",
+      "candle_key": "CRT 4H\u219215m DOUBLE_PURGE PLAIN|EUR/USD|2026-12-31 08:00:00|-1|PLAIN",
+      "setup_uid": "EUR/USD|-1|2026-12-31 08:00|1.06019|1.05857",
+      "status": "ACTIVE",
+      "tp1_hit": false,
+      "last_checked_index": 395,
+      "last_checked_time": "2026-12-31 10:45:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": null,
   "yearly_report_id": null,
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2026-12-31T11:59:32.985369+00:00",
+  "last_scan_utc": "2026-12-31T12:02:07.660493+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0
 }
