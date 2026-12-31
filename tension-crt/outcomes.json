@@ -3742,5 +3742,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0158",
+    "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "EUR/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "WIN",
+    "result_r": 6.739970282319446,
+    "exit_time": "2026-12-31 11:45:00",
+    "entry": 1.06019,
+    "stop": 1.060430357142857,
+    "tp1": 1.05938,
+    "tp2": 1.05857,
+    "rr1": 3.369985141159723,
+    "rr2": 6.739970282319446,
+    "candle_time": "2026-12-31 10:45:00",
+    "signal_sent": "2026-12-31T12:01:59.446044+00:00",
+    "session": "London",
+    "tp1_hit": true,
+    "c1_tf": "4h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
