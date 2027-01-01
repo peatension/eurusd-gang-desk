@@ -2072,7 +2072,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:30:00"
+      "last_checked_time": "2027-01-01 12:35:00"
     },
     {
       "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
@@ -2156,7 +2156,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:30:00"
+      "last_checked_time": "2027-01-01 12:35:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2198,7 +2198,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:30:00"
+      "last_checked_time": "2027-01-01 12:35:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2240,14 +2240,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:30:00"
+      "last_checked_time": "2027-01-01 12:35:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T12:41:21.607584+00:00",
+  "last_scan_utc": "2027-01-01T12:44:21.852349+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
