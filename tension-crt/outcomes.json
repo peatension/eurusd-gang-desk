@@ -3982,5 +3982,29 @@
     "c1_tf": "1h",
     "ltf": "5min",
     "entry_model": "TS"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0171",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "GBP/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "WIN",
+    "result_r": 5.239766081873805,
+    "exit_time": "2027-01-01 12:30:00",
+    "entry": 1.2675,
+    "stop": 1.26771375,
+    "tp1": 1.26694,
+    "tp2": 1.26638,
+    "rr1": 2.619883040937422,
+    "rr2": 5.239766081873805,
+    "candle_time": "2027-01-01 12:15:00",
+    "signal_sent": "2027-01-01T13:02:27.710945+00:00",
+    "session": "London/NY Overlap",
+    "tp1_hit": false,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
