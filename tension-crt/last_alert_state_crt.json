@@ -516,7 +516,7 @@
     "setup_core:XAU/USD|-1|2026-11-25 12:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|XAU/USD|2026-11-25 12:00:00|-1|PLAIN|entry:3530416",
     "fired:CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|1|2026-11-25 12:00|PLAIN|entry:3491979": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2026-11-25 12:00:00|1|PLAIN|entry:3491979",
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-11-25 12:00|PLAIN|entry:130782": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-11-25 12:00:00|-1|PLAIN|entry:130782",
-    "CRT 1H\u219215m DOUBLE_PURGE PLAIN:GBP/USD": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 12:00:00|-1|PLAIN|entry:126750",
+    "CRT 1H\u219215m DOUBLE_PURGE PLAIN:GBP/USD": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 14:00:00|1|PLAIN|entry:126637",
     "setup_entry:GBP/USD|-1|2026-11-25 12:00|1.30782|1.30567|entry:130782": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-11-25 12:00:00|-1|PLAIN|entry:130782",
     "setup_core:GBP/USD|-1|2026-11-25 12:00": "CRT 1H\u21925m DOUBLE_PURGE PLAIN|GBP/USD|2026-11-25 12:00:00|-1|PLAIN|entry:130782",
     "fired:CRT 1H\u21925m DOUBLE_PURGE TS|GBP/USD|-1|2026-11-25 12:00|TS|entry:130782": "CRT 1H\u21925m DOUBLE_PURGE TS|GBP/USD|2026-11-25 12:00:00|-1|TS|entry:130782",
@@ -2005,7 +2005,7 @@
     "setup_entry:USD/JPY|1|2027-01-01 08:00|163.04811|162.93186|entry:162932": "CRT 1H\u21925m CLASSIC TS|USD/JPY|2027-01-01 08:00:00|1|TS|entry:162932",
     "setup_core:USD/JPY|1|2027-01-01 08:00": "CRT 1H\u21925m CLASSIC TS|USD/JPY|2027-01-01 08:00:00|1|TS|entry:162932",
     "fired:CRT 1H\u21925m CLASSIC TS|AUD/CHF|1|2027-01-01 08:00|TS|entry:56478": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 08:00:00|1|TS|entry:56478",
-    "CRT 1H\u21925m CLASSIC TS:AUD/CHF": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 10:00:00|-1|TS|entry:56570",
+    "CRT 1H\u21925m CLASSIC TS:AUD/CHF": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 14:00:00|-1|TS|entry:56581",
     "setup_entry:AUD/CHF|1|2027-01-01 08:00|0.56586|0.56478|entry:56478": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 08:00:00|1|TS|entry:56478",
     "setup_core:AUD/CHF|1|2027-01-01 08:00": "CRT 4H\u219215m CLASSIC TS|AUD/CHF|2027-01-01 08:00:00|1|TS|entry:56478",
     "fired:CRT 4H\u21925m CLASSIC TS|AUD/CHF|1|2027-01-01 04:00|TS|entry:56507": "CRT 4H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 04:00:00|1|TS|entry:56507",
@@ -2045,7 +2045,11 @@
     "setup_entry:AUD/CHF|1|2027-01-01 13:00|0.56575|0.56481|entry:56481": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2027-01-01 13:00:00|1|PLAIN|entry:56481",
     "setup_core:AUD/CHF|1|2027-01-01 13:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2027-01-01 13:00:00|1|PLAIN|entry:56481",
     "fired:CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|-1|2027-01-01 13:00|PLAIN|entry:3577946": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2027-01-01 13:00:00|-1|PLAIN|entry:3577946",
-    "fired:CRT 4H\u219215m CLASSIC TS|AUD/CHF|1|2027-01-01 08:00|TS|entry:56478": "CRT 4H\u219215m CLASSIC TS|AUD/CHF|2027-01-01 08:00:00|1|TS|entry:56478"
+    "fired:CRT 4H\u219215m CLASSIC TS|AUD/CHF|1|2027-01-01 08:00|TS|entry:56478": "CRT 4H\u219215m CLASSIC TS|AUD/CHF|2027-01-01 08:00:00|1|TS|entry:56478",
+    "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|1|2027-01-01 14:00|PLAIN|entry:126637": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 14:00:00|1|PLAIN|entry:126637",
+    "setup_entry:GBP/USD|1|2027-01-01 14:00|1.26785|1.26637|entry:126637": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 14:00:00|1|PLAIN|entry:126637",
+    "setup_core:GBP/USD|1|2027-01-01 14:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 14:00:00|1|PLAIN|entry:126637",
+    "fired:CRT 1H\u21925m CLASSIC TS|AUD/CHF|-1|2027-01-01 14:00|TS|entry:56581": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 14:00:00|-1|TS|entry:56581"
   },
   "pending": [
     {
@@ -2088,7 +2092,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 14:50:00"
+      "last_checked_time": "2027-01-01 14:55:00"
     },
     {
       "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
@@ -2130,7 +2134,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2027-01-01 14:30:00"
+      "last_checked_time": "2027-01-01 14:45:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2215,13 +2219,55 @@
       "tp1_hit": false,
       "last_checked_index": 498,
       "last_checked_time": "2027-01-01 14:50:00"
+    },
+    {
+      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+      "pair": "GBP/USD",
+      "ticket_id": "#TTD-0174",
+      "message_id": 2837,
+      "message_ids": {
+        "-1004423692487": 2837,
+        "6937879685": 5355,
+        "7080941387": 5356
+      },
+      "edit_chat_id": "-1004423692487",
+      "direction": 1,
+      "side": "BUY",
+      "entry": 1.26637,
+      "stop": 1.2661369642857143,
+      "tp1": 1.26711,
+      "tp2": 1.26785,
+      "rr1": 3.175478927203391,
+      "rr2": 6.350957854406782,
+      "risk_pips": 2.330357142856787,
+      "tp1_pips": 7.399999999999629,
+      "tp2_pips": 14.799999999999258,
+      "prop_stop": 1.2658369642857143,
+      "prop_risk_pips": 5.330357142856457,
+      "prop_buffer_pips": 3.0,
+      "crh": 1.26785,
+      "crl": 1.26637,
+      "mid": 1.26711,
+      "candle_time": "2027-01-01 14:15:00",
+      "c2_time": "2027-01-01 14:00:00",
+      "signal_sent": "2027-01-01T15:02:28.019293+00:00",
+      "session": "London/NY Overlap",
+      "c1_tf": "1h",
+      "ltf": "15min",
+      "entry_model": "PLAIN",
+      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 14:00:00|1|PLAIN",
+      "setup_uid": "GBP/USD|1|2027-01-01 14:00|1.26785|1.26637",
+      "status": "ACTIVE",
+      "tp1_hit": false,
+      "last_checked_index": 397,
+      "last_checked_time": "2027-01-01 14:15:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T14:59:32.419261+00:00",
+  "last_scan_utc": "2027-01-01T15:02:34.521955+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
