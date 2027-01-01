@@ -2023,7 +2023,11 @@
     "setup_entry:GBP/USD|1|2027-01-01 11:00|1.26733|1.26649|entry:126649": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 11:00:00|1|PLAIN|entry:126649",
     "setup_core:GBP/USD|1|2027-01-01 11:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 11:00:00|1|PLAIN|entry:126649",
     "fired:CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|-1|2027-01-01 11:00|PLAIN|entry:126750": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2027-01-01 11:00:00|-1|PLAIN|entry:126750",
-    "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|-1|2027-01-01 11:00|PLAIN|entry:163010": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 11:00:00|-1|PLAIN|entry:163010"
+    "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|-1|2027-01-01 11:00|PLAIN|entry:163010": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 11:00:00|-1|PLAIN|entry:163010",
+    "fired:CRT 1H\u21925m CLASSIC TS|GBP/USD|-1|2027-01-01 11:00|TS|entry:126750": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750",
+    "CRT 1H\u21925m CLASSIC TS:GBP/USD": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750",
+    "setup_entry:GBP/USD|-1|2027-01-01 11:00|1.26750|1.26638|entry:126750": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750",
+    "setup_core:GBP/USD|-1|2027-01-01 11:00": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750"
   },
   "pending": [
     {
@@ -2150,7 +2154,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 11:55:00"
+      "last_checked_time": "2027-01-01 12:00:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2192,14 +2196,56 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 11:55:00"
+      "last_checked_time": "2027-01-01 12:00:00"
+    },
+    {
+      "stream": "CRT 1H\u21925m CLASSIC TS",
+      "pair": "GBP/USD",
+      "ticket_id": "#TTD-0170",
+      "message_id": 2829,
+      "message_ids": {
+        "-1004423692487": 2829,
+        "6937879685": 5340,
+        "7080941387": 5341
+      },
+      "edit_chat_id": "-1004423692487",
+      "direction": -1,
+      "side": "SELL",
+      "entry": 1.2675,
+      "stop": 1.2676775,
+      "tp1": 1.26694,
+      "tp2": 1.26638,
+      "rr1": 3.15492957746648,
+      "rr2": 6.30985915493171,
+      "risk_pips": 1.774999999999416,
+      "tp1_pips": 5.60000000000116,
+      "tp2_pips": 11.200000000000099,
+      "prop_stop": 1.2679775,
+      "prop_risk_pips": 4.7749999999990855,
+      "prop_buffer_pips": 3.0,
+      "crh": 1.2675,
+      "crl": 1.26638,
+      "mid": 1.26694,
+      "candle_time": "2027-01-01 12:00:00",
+      "c2_time": "2027-01-01 11:00:00",
+      "signal_sent": "2027-01-01T12:11:16.368900+00:00",
+      "session": "London/NY Overlap",
+      "c1_tf": "1h",
+      "ltf": "5min",
+      "entry_model": "TS",
+      "candle_key": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS",
+      "setup_uid": "GBP/USD|-1|2027-01-01 11:00|1.26750|1.26638",
+      "status": "ACTIVE",
+      "tp1_hit": false,
+      "last_checked_index": 498,
+      "last_checked_time": "2027-01-01 12:00:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T12:08:25.357973+00:00",
+  "last_scan_utc": "2027-01-01T12:11:22.120697+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
