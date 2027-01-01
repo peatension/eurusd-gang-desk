@@ -4126,5 +4126,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0166",
+    "stream": "CRT 1H\u21925m CLASSIC TS",
+    "pair": "AUD/CHF",
+    "side": "BUY",
+    "direction": 1,
+    "status": "WIN",
+    "result_r": 4.500000000002082,
+    "exit_time": "2027-01-01 17:00:00",
+    "entry": 0.56478,
+    "stop": 0.56454,
+    "tp1": 0.56532,
+    "tp2": 0.56586,
+    "rr1": 2.2500000000012723,
+    "rr2": 4.500000000002082,
+    "candle_time": "2027-01-01 09:45:00",
+    "signal_sent": "2027-01-01T09:53:23.036074+00:00",
+    "session": "London",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "TS"
   }
 ]
