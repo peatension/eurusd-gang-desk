@@ -2088,7 +2088,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 13:55:00"
+      "last_checked_time": "2027-01-01 14:00:00"
     },
     {
       "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
@@ -2172,7 +2172,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 13:55:00"
+      "last_checked_time": "2027-01-01 14:00:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2214,49 +2214,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 13:55:00"
-    },
-    {
-      "stream": "CRT 1H\u21925m CLASSIC PLAIN",
-      "pair": "GBP/USD",
-      "ticket_id": "#TTD-0172",
-      "message_id": 2833,
-      "message_ids": {
-        "-1004423692487": 2833,
-        "6937879685": 5347,
-        "7080941387": 5348
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.26637,
-      "stop": 1.2660135714285714,
-      "tp1": 1.26711,
-      "tp2": 1.26785,
-      "rr1": 2.076152304609001,
-      "rr2": 4.152304609218002,
-      "risk_pips": 3.5642857142859086,
-      "tp1_pips": 7.399999999999629,
-      "tp2_pips": 14.799999999999258,
-      "prop_stop": 1.2657135714285714,
-      "prop_risk_pips": 6.564285714285578,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.26785,
-      "crl": 1.26637,
-      "mid": 1.26711,
-      "candle_time": "2027-01-01 13:35:00",
-      "c2_time": "2027-01-01 13:00:00",
-      "signal_sent": "2027-01-01T14:02:28.299011+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2027-01-01 13:00:00|1|PLAIN",
-      "setup_uid": "GBP/USD|1|2027-01-01 13:00|1.26785|1.26637",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 13:55:00"
+      "last_checked_time": "2027-01-01 14:00:00"
     },
     {
       "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
@@ -2305,7 +2263,7 @@
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T14:05:29.956427+00:00",
+  "last_scan_utc": "2027-01-01T14:08:26.935509+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
