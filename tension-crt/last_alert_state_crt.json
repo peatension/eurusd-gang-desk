@@ -2061,7 +2061,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 11:20:00"
+      "last_checked_time": "2027-01-01 11:25:00"
     },
     {
       "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
@@ -2103,49 +2103,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2027-01-01 11:00:00"
-    },
-    {
-      "stream": "CRT 1H\u21925m CLASSIC TS",
-      "pair": "USD/JPY",
-      "ticket_id": "#TTD-0165",
-      "message_id": 2821,
-      "message_ids": {
-        "-1004423692487": 2821,
-        "6937879685": 5324,
-        "7080941387": 5325
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 162.93186,
-      "stop": 162.91614,
-      "tp1": 162.989985,
-      "tp2": 163.04811,
-      "rr1": 3.6975190839717498,
-      "rr2": 7.395038167945308,
-      "risk_pips": 1.5719999999987522,
-      "tp1_pips": 5.812499999998977,
-      "tp2_pips": 11.625000000000796,
-      "prop_stop": 162.87614000000002,
-      "prop_risk_pips": 5.571999999997956,
-      "prop_buffer_pips": 4.0,
-      "crh": 163.04811,
-      "crl": 162.93186,
-      "mid": 162.989985,
-      "candle_time": "2027-01-01 08:40:00",
-      "c2_time": "2027-01-01 08:00:00",
-      "signal_sent": "2027-01-01T09:02:37.152785+00:00",
-      "session": "London",
-      "c1_tf": "1h",
-      "ltf": "5min",
-      "entry_model": "TS",
-      "candle_key": "CRT 1H\u21925m CLASSIC TS|USD/JPY|2027-01-01 08:00:00|1|TS",
-      "setup_uid": "USD/JPY|1|2027-01-01 08:00|163.04811|162.93186",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 11:20:00"
+      "last_checked_time": "2027-01-01 11:15:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2271,14 +2229,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2027-01-01 11:00:00"
+      "last_checked_time": "2027-01-01 11:15:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T11:29:27.128715+00:00",
+  "last_scan_utc": "2027-01-01T11:32:35.800387+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
