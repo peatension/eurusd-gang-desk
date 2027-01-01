@@ -2035,7 +2035,9 @@
     "setup_core:GBP/USD|-1|2027-01-01 12:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 12:00:00|-1|PLAIN|entry:126750",
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|1|2027-01-01 12:00|PLAIN|entry:56478": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2027-01-01 12:00:00|1|PLAIN|entry:56478",
     "setup_entry:AUD/CHF|1|2027-01-01 12:00|0.56570|0.56478|entry:56478": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2027-01-01 12:00:00|1|PLAIN|entry:56478",
-    "setup_core:AUD/CHF|1|2027-01-01 12:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2027-01-01 12:00:00|1|PLAIN|entry:56478"
+    "setup_core:AUD/CHF|1|2027-01-01 12:00": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 12:00:00|1|TS|entry:56481",
+    "fired:CRT 1H\u21925m CLASSIC TS|AUD/CHF|1|2027-01-01 12:00|TS|entry:56481": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 12:00:00|1|TS|entry:56481",
+    "setup_entry:AUD/CHF|1|2027-01-01 12:00|0.56575|0.56481|entry:56481": "CRT 1H\u21925m CLASSIC TS|AUD/CHF|2027-01-01 12:00:00|1|TS|entry:56481"
   },
   "pending": [
     {
@@ -2162,7 +2164,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 13:40:00"
+      "last_checked_time": "2027-01-01 13:45:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2204,14 +2206,14 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 13:40:00"
+      "last_checked_time": "2027-01-01 13:45:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T13:53:25.428165+00:00",
+  "last_scan_utc": "2027-01-01T13:56:22.818091+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
