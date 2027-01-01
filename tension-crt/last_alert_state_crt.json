@@ -2088,7 +2088,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 14:05:00"
+      "last_checked_time": "2027-01-01 14:10:00"
     },
     {
       "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
@@ -2130,7 +2130,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2027-01-01 13:45:00"
+      "last_checked_time": "2027-01-01 14:00:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2172,7 +2172,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 14:05:00"
+      "last_checked_time": "2027-01-01 14:10:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2214,56 +2214,14 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 14:05:00"
-    },
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "AUD/CHF",
-      "ticket_id": "#TTD-0173",
-      "message_id": 2834,
-      "message_ids": {
-        "-1004423692487": 2834,
-        "6937879685": 5349,
-        "7080941387": 5350
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 0.56481,
-      "stop": 0.5646276785714286,
-      "tp1": 0.56528,
-      "tp2": 0.56575,
-      "rr1": 2.577864838393388,
-      "rr2": 5.155729676786776,
-      "risk_pips": 1.823214285714414,
-      "tp1_pips": 4.699999999999704,
-      "tp2_pips": 9.399999999999409,
-      "prop_stop": 0.5643276785714286,
-      "prop_risk_pips": 4.823214285714084,
-      "prop_buffer_pips": 3.0,
-      "crh": 0.56575,
-      "crl": 0.56481,
-      "mid": 0.56528,
-      "candle_time": "2027-01-01 13:15:00",
-      "c2_time": "2027-01-01 13:00:00",
-      "signal_sent": "2027-01-01T14:02:30.804430+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|AUD/CHF|2027-01-01 13:00:00|1|PLAIN",
-      "setup_uid": "AUD/CHF|1|2027-01-01 13:00|0.56575|0.56481",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2027-01-01 13:45:00"
+      "last_checked_time": "2027-01-01 14:10:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T14:17:00.649350+00:00",
+  "last_scan_utc": "2027-01-01T14:20:24.093823+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
