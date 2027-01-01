@@ -4102,5 +4102,29 @@
     "c1_tf": "4h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0176",
+    "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+    "pair": "USD/JPY",
+    "side": "BUY",
+    "direction": 1,
+    "status": "LOSS",
+    "result_r": -1.0,
+    "exit_time": "2027-01-01 16:45:00",
+    "entry": 162.93153,
+    "stop": 162.91653000000002,
+    "tp1": 162.969675,
+    "tp2": 163.00782,
+    "rr1": 2.543000000001372,
+    "rr2": 5.086000000004638,
+    "candle_time": "2027-01-01 16:15:00",
+    "signal_sent": "2027-01-01T17:02:33.978303+00:00",
+    "session": "New York",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "15min",
+    "entry_model": "PLAIN"
   }
 ]
