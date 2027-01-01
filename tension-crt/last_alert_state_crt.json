@@ -2026,8 +2026,8 @@
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|-1|2027-01-01 11:00|PLAIN|entry:163010": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 11:00:00|-1|PLAIN|entry:163010",
     "fired:CRT 1H\u21925m CLASSIC TS|GBP/USD|-1|2027-01-01 11:00|TS|entry:126750": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750",
     "CRT 1H\u21925m CLASSIC TS:GBP/USD": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750",
-    "setup_entry:GBP/USD|-1|2027-01-01 11:00|1.26750|1.26638|entry:126750": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750",
-    "setup_core:GBP/USD|-1|2027-01-01 11:00": "CRT 1H\u21925m CLASSIC TS|GBP/USD|2027-01-01 11:00:00|-1|TS|entry:126750"
+    "setup_entry:GBP/USD|-1|2027-01-01 11:00|1.26750|1.26638|entry:126750": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2027-01-01 11:00:00|-1|PLAIN|entry:126750",
+    "setup_core:GBP/USD|-1|2027-01-01 11:00": "CRT 1H\u21925m CLASSIC PLAIN|GBP/USD|2027-01-01 11:00:00|-1|PLAIN|entry:126750"
   },
   "pending": [
     {
@@ -2070,7 +2070,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:15:00"
+      "last_checked_time": "2027-01-01 12:20:00"
     },
     {
       "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
@@ -2154,7 +2154,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:15:00"
+      "last_checked_time": "2027-01-01 12:20:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2196,7 +2196,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:15:00"
+      "last_checked_time": "2027-01-01 12:20:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2238,14 +2238,14 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 12:15:00"
+      "last_checked_time": "2027-01-01 12:20:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T12:26:17.692660+00:00",
+  "last_scan_utc": "2027-01-01T12:29:23.583382+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
