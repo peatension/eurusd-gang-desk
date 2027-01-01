@@ -2098,7 +2098,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:05:00"
+      "last_checked_time": "2027-01-01 16:10:00"
     },
     {
       "stream": "CRT 4H\u219215m DOUBLE_PURGE PLAIN",
@@ -2140,7 +2140,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 398,
-      "last_checked_time": "2027-01-01 15:45:00"
+      "last_checked_time": "2027-01-01 16:00:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2182,7 +2182,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:05:00"
+      "last_checked_time": "2027-01-01 16:10:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2224,49 +2224,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:05:00"
-    },
-    {
-      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
-      "pair": "GBP/USD",
-      "ticket_id": "#TTD-0174",
-      "message_id": 2837,
-      "message_ids": {
-        "-1004423692487": 2837,
-        "6937879685": 5355,
-        "7080941387": 5356
-      },
-      "edit_chat_id": "-1004423692487",
-      "direction": 1,
-      "side": "BUY",
-      "entry": 1.26637,
-      "stop": 1.2661369642857143,
-      "tp1": 1.26711,
-      "tp2": 1.26785,
-      "rr1": 3.175478927203391,
-      "rr2": 6.350957854406782,
-      "risk_pips": 2.330357142856787,
-      "tp1_pips": 7.399999999999629,
-      "tp2_pips": 14.799999999999258,
-      "prop_stop": 1.2658369642857143,
-      "prop_risk_pips": 5.330357142856457,
-      "prop_buffer_pips": 3.0,
-      "crh": 1.26785,
-      "crl": 1.26637,
-      "mid": 1.26711,
-      "candle_time": "2027-01-01 14:15:00",
-      "c2_time": "2027-01-01 14:00:00",
-      "signal_sent": "2027-01-01T15:02:28.019293+00:00",
-      "session": "London/NY Overlap",
-      "c1_tf": "1h",
-      "ltf": "15min",
-      "entry_model": "PLAIN",
-      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2027-01-01 14:00:00|1|PLAIN",
-      "setup_uid": "GBP/USD|1|2027-01-01 14:00|1.26785|1.26637",
-      "status": "TP1_HIT",
-      "tp1_hit": true,
-      "last_checked_index": 398,
-      "last_checked_time": "2027-01-01 15:45:00"
+      "last_checked_time": "2027-01-01 16:10:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC PLAIN",
@@ -2308,14 +2266,14 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:05:00"
+      "last_checked_time": "2027-01-01 16:10:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T16:17:32.072908+00:00",
+  "last_scan_utc": "2027-01-01T16:20:28.790427+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
