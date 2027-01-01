@@ -3958,5 +3958,29 @@
     "c1_tf": "1h",
     "ltf": "15min",
     "entry_model": "PLAIN"
+  },
+  {
+    "engine": "CRT_PLAIN",
+    "ticket_id": "#TTD-0170",
+    "stream": "CRT 1H\u21925m CLASSIC TS",
+    "pair": "GBP/USD",
+    "side": "SELL",
+    "direction": -1,
+    "status": "WIN",
+    "result_r": 6.30985915493171,
+    "exit_time": "2027-01-01 12:40:00",
+    "entry": 1.2675,
+    "stop": 1.2676775,
+    "tp1": 1.26694,
+    "tp2": 1.26638,
+    "rr1": 3.15492957746648,
+    "rr2": 6.30985915493171,
+    "candle_time": "2027-01-01 12:00:00",
+    "signal_sent": "2027-01-01T12:11:16.368900+00:00",
+    "session": "London/NY Overlap",
+    "tp1_hit": true,
+    "c1_tf": "1h",
+    "ltf": "5min",
+    "entry_model": "TS"
   }
 ]
