@@ -1113,7 +1113,7 @@
     "setup_core:AUD/CHF|-1|2026-12-07 14:00": "CRT 1H\u21925m DOUBLE_PURGE CISD|AUD/CHF|2026-12-07 14:00:00|-1|CISD|entry:56209",
     "fired:CRT 1H\u21925m DOUBLE_PURGE CISD|AUD/CHF|-1|2026-12-07 14:00|CISD|entry:56209": "CRT 1H\u21925m DOUBLE_PURGE CISD|AUD/CHF|2026-12-07 14:00:00|-1|CISD|entry:56209",
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|-1|2026-12-07 14:00|PLAIN|entry:160404": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2026-12-07 14:00:00|-1|PLAIN|entry:160404",
-    "CRT 1H\u219215m DOUBLE_PURGE PLAIN:USD/JPY": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 11:00:00|-1|PLAIN|entry:163010",
+    "CRT 1H\u219215m DOUBLE_PURGE PLAIN:USD/JPY": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 16:00:00|1|PLAIN|entry:162932",
     "setup_entry:USD/JPY|-1|2026-12-07 14:00|160.40439|160.28067|entry:160404": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2026-12-07 14:00:00|-1|PLAIN|entry:160404",
     "setup_core:USD/JPY|-1|2026-12-07 14:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2026-12-07 14:00:00|-1|PLAIN|entry:160404",
     "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|-1|2026-12-07 15:00|PLAIN|entry:130024": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|GBP/USD|2026-12-07 15:00:00|-1|PLAIN|entry:130024",
@@ -2055,7 +2055,10 @@
     "fired:CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|1|2027-01-01 15:00|PLAIN|entry:3575839": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2027-01-01 15:00:00|1|PLAIN|entry:3575839",
     "setup_entry:XAU/USD|1|2027-01-01 15:00|3577.52410|3575.83926|entry:3575839": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2027-01-01 15:00:00|1|PLAIN|entry:3575839",
     "setup_core:XAU/USD|1|2027-01-01 15:00": "CRT 1H\u21925m CLASSIC PLAIN|XAU/USD|2027-01-01 15:00:00|1|PLAIN|entry:3575839",
-    "fired:CRT 1H\u21925m CLASSIC TS|USD/JPY|-1|2027-01-01 15:00|TS|entry:163006": "CRT 1H\u21925m CLASSIC TS|USD/JPY|2027-01-01 15:00:00|-1|TS|entry:163006"
+    "fired:CRT 1H\u21925m CLASSIC TS|USD/JPY|-1|2027-01-01 15:00|TS|entry:163006": "CRT 1H\u21925m CLASSIC TS|USD/JPY|2027-01-01 15:00:00|-1|TS|entry:163006",
+    "fired:CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|1|2027-01-01 16:00|PLAIN|entry:162932": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 16:00:00|1|PLAIN|entry:162932",
+    "setup_entry:USD/JPY|1|2027-01-01 16:00|163.00782|162.93153|entry:162932": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 16:00:00|1|PLAIN|entry:162932",
+    "setup_core:USD/JPY|1|2027-01-01 16:00": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 16:00:00|1|PLAIN|entry:162932"
   },
   "pending": [
     {
@@ -2098,7 +2101,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:50:00"
+      "last_checked_time": "2027-01-01 16:55:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2140,7 +2143,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:45:00"
+      "last_checked_time": "2027-01-01 16:50:00"
     },
     {
       "stream": "CRT 4H\u21925m CLASSIC TS",
@@ -2182,7 +2185,7 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:45:00"
+      "last_checked_time": "2027-01-01 16:50:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC PLAIN",
@@ -2224,14 +2227,56 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:50:00"
+      "last_checked_time": "2027-01-01 16:55:00"
+    },
+    {
+      "stream": "CRT 1H\u219215m DOUBLE_PURGE PLAIN",
+      "pair": "USD/JPY",
+      "ticket_id": "#TTD-0176",
+      "message_id": 2841,
+      "message_ids": {
+        "-1004423692487": 2841,
+        "6937879685": 5363,
+        "7080941387": 5364
+      },
+      "edit_chat_id": "-1004423692487",
+      "direction": 1,
+      "side": "BUY",
+      "entry": 162.93153,
+      "stop": 162.91653000000002,
+      "tp1": 162.969675,
+      "tp2": 163.00782,
+      "rr1": 2.543000000001372,
+      "rr2": 5.086000000004638,
+      "risk_pips": 1.4999999999986358,
+      "tp1_pips": 3.8144999999985885,
+      "tp2_pips": 7.629000000000019,
+      "prop_stop": 162.87653000000003,
+      "prop_risk_pips": 5.49999999999784,
+      "prop_buffer_pips": 4.0,
+      "crh": 163.00782,
+      "crl": 162.93153,
+      "mid": 162.969675,
+      "candle_time": "2027-01-01 16:15:00",
+      "c2_time": "2027-01-01 16:00:00",
+      "signal_sent": "2027-01-01T17:02:33.978303+00:00",
+      "session": "New York",
+      "c1_tf": "1h",
+      "ltf": "15min",
+      "entry_model": "PLAIN",
+      "candle_key": "CRT 1H\u219215m DOUBLE_PURGE PLAIN|USD/JPY|2027-01-01 16:00:00|1|PLAIN",
+      "setup_uid": "USD/JPY|1|2027-01-01 16:00|163.00782|162.93153",
+      "status": "ACTIVE",
+      "tp1_hit": false,
+      "last_checked_index": 396,
+      "last_checked_time": "2027-01-01 16:15:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T16:59:21.912682+00:00",
+  "last_scan_utc": "2027-01-01T17:02:36.161357+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
