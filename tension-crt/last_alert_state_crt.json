@@ -2101,7 +2101,7 @@
       "status": "TP1_HIT",
       "tp1_hit": true,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:55:00"
+      "last_checked_time": "2027-01-01 17:00:00"
     },
     {
       "stream": "CRT 1H\u21925m CLASSIC TS",
@@ -2227,14 +2227,14 @@
       "status": "ACTIVE",
       "tp1_hit": false,
       "last_checked_index": 498,
-      "last_checked_time": "2027-01-01 16:55:00"
+      "last_checked_time": "2027-01-01 17:00:00"
     }
   ],
   "weekly_report_id": "2026-W50",
   "monthly_report_id": "2026-12",
   "yearly_report_id": "Y2026",
   "strategy_start": "2026-11-15",
-  "last_scan_utc": "2027-01-01T17:05:25.774559+00:00",
+  "last_scan_utc": "2027-01-01T17:08:29.843201+00:00",
   "last_scan_ok": true,
   "scan_fail_streak": 0,
   "last_update_id": 367135455,
